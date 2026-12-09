@@ -18,7 +18,6 @@ VSWorkspaceState.json
 # ReSharper Settings
 *.DotSettings.user
 
-
 # User-specific files (MonoDevelop/Xamarin Studio)
 *.userprefs
 
@@ -398,18 +397,11 @@ FodyWeavers.xsd
 **/*/*.vsix
 !/VSCodeExtension/ncqa-cql-engine/tools/**/*.*
 /Ncqa.IMAS.MeasureCompiler/Fhir.R4.Test/Input/bcse-9583-store/*.json
-/Demo/Cql/Build/target/**/*.*
 
 # We don't include Resources, because compiling the same C# code does not generate a deterministic binary, so it becomes very noise when they are included in the Resources
 /LibrarySets/**/Resources/**/*.*
 *.bak
 *.dat
-
-#remove results generated from vs-code CQL extension
-/Demo/**/input/tests/results/*.*
-
-#remove resources generated measures projects
-/Demo/**/Resources/*.*
 
 #remove global.json files made for testing dotnet sdk updates; the root one pins the SDK and is tracked
 global.json
