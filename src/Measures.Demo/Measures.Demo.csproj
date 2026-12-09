@@ -29,6 +29,8 @@
 	</ItemGroup>
 
 
+	<Import Project="..\..\packaging-tooling.props" />
+
 	<PropertyGroup>
 		<LibrarySet>Demo</LibrarySet>
 		<LibrarySetRoot>$(CqlSolutionDir)LibrarySets/$(LibrarySet)</LibrarySetRoot>
@@ -62,5 +64,7 @@
 		</Content>
 	</ItemGroup>
 
+
+	<Import Project="..\..\packaging-tooling.Targets.xml" />
 
 </Project>

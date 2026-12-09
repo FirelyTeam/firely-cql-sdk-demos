@@ -24,6 +24,8 @@
 	</ItemGroup>
 
 
+	<Import Project="..\..\packaging-tooling.props" />
+
 	<PropertyGroup>
 		<LibrarySet>dqm-content-qicore-2025</LibrarySet>
 		<Profile>dqm-content-qicore-2025</Profile>
@@ -54,5 +56,7 @@
 		</Content>
 	</ItemGroup>
 
+
+	<Import Project="..\..\packaging-tooling.Targets.xml" />
 
 </Project>
