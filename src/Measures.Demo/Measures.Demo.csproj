@@ -1,0 +1,66 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+
+	<PropertyGroup>
+		<Configurations>Debug;Release</Configurations>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Hl7.Cql.Abstractions" />
+		<PackageReference Include="Hl7.Cql.Runtime" />
+		<ProjectReference Include="..\CLI\CLI.csproj" />
+		<PackageReference Include="Hl7.Fhir.R4" />
+	</ItemGroup>
+
+	<PropertyGroup>
+		<TestResultsDirectory>$(MSBuildProjectDirectory)/input/tests/results</TestResultsDirectory>
+		<OutputType>Exe</OutputType>
+	</PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Shared\DirectoryInfoExtensions.cs" Link="Helpers\DirectoryInfoExtensions.cs" />
+  </ItemGroup>
+
+	<ItemGroup>
+		<Content Include="input/**">
+			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
+		</Content>
+		<Content Remove="input/tests/results" />
+	</ItemGroup>
+
+
+	<PropertyGroup>
+		<LibrarySet>Demo</LibrarySet>
+		<LibrarySetRoot>$(CqlSolutionDir)LibrarySets/$(LibrarySet)</LibrarySetRoot>
+		<CqlDirectory>$(LibrarySetRoot)/Cql</CqlDirectory>
+		<ElmDirectory>$(LibrarySetRoot)/Elm</ElmDirectory>
+		<CSharpDirectory>$(MSBuildProjectDirectory)/CSharp</CSharpDirectory>
+		<ResourcesDirectory>$(LibrarySetRoot)/Resources</ResourcesDirectory>
+		<!--
+			ElmToolingEnabled: This must always be true on the build server,
+			so that resources (that are not checked in), can be build, in order
+			for the MeasureTest.BCSEHEDIS2022_Numerator_FromResource_Passed to run.
+		-->
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Content Include="$(CqlDirectory)/*">
+			<Link>input/cql/%(Filename)%(Extension)</Link>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+		<Content Include="$(ElmDirectory)/*">
+			<Link>Elm/%(Filename)%(Extension)</Link>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+		<Content Include="$(ResourcesDirectory)/*">
+			<Link>Resources/%(Filename)%(Extension)</Link>
+			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+
+
+</Project>

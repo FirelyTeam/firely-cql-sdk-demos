@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="src/CLI/CLI.csproj" />
+  <Project Path="src/Measures.Authoring/Measures.Authoring.csproj" />
+  <Project Path="src/Measures.Demo/Measures.Demo.csproj" />
+  <Project Path="src/Measures.dqm-content-qicore-2025/Measures.dqm-content-qicore-2025.csproj" />
+  <Project Path="src/Test.Measures.Demo/Test.Measures.Demo.csproj" />
+</Solution>

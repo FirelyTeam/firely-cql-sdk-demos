@@ -1,0 +1,2371 @@
+{
+   "library" : {
+      "annotation" : [ {
+         "type" : "CqlToElmInfo",
+         "translatorVersion" : "5.0.0",
+         "translatorOptions" : "EnableLocators,EnableResultTypes",
+         "signatureLevel" : "All"
+      } ],
+      "identifier" : {
+         "id" : "TJCOverallFHIR",
+         "version" : "1.8.000"
+      },
+      "schemaIdentifier" : {
+         "id" : "urn:hl7-org:elm",
+         "version" : "r1"
+      },
+      "usings" : {
+         "def" : [ {
+            "localIdentifier" : "System",
+            "uri" : "urn:hl7-org:elm-types:r1",
+            "annotation" : [ ]
+         }, {
+            "locator" : "12:1-12:26",
+            "localIdentifier" : "FHIR",
+            "uri" : "http://hl7.org/fhir",
+            "version" : "4.0.1",
+            "annotation" : [ {
+               "type" : "Annotation",
+               "t" : [ {
+                  "name" : "update"
+               }, {
+                  "name" : "update"
+               } ]
+            } ]
+         } ]
+      },
+      "includes" : {
+         "def" : [ {
+            "locator" : "14:1-14:69",
+            "localIdentifier" : "Global",
+            "path" : "MATGlobalCommonFunctionsFHIR4",
+            "version" : "6.1.000",
+            "annotation" : [ ]
+         }, {
+            "locator" : "15:1-15:56",
+            "localIdentifier" : "FHIRHelpers",
+            "path" : "FHIRHelpers",
+            "version" : "4.0.001",
+            "annotation" : [ ]
+         } ]
+      },
+      "parameters" : {
+         "def" : [ {
+            "locator" : "35:1-36:66",
+            "name" : "Measurement Period",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "IntervalTypeSpecifier",
+               "annotation" : [ ],
+               "pointType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                  "annotation" : [ ]
+               }
+            },
+            "default" : {
+               "type" : "Interval",
+               "locator" : "36:11-36:66",
+               "lowClosed" : true,
+               "highClosed" : false,
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "IntervalTypeSpecifier",
+                  "annotation" : [ ],
+                  "pointType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                     "annotation" : [ ]
+                  }
+               },
+               "low" : {
+                  "type" : "DateTime",
+                  "locator" : "36:20-36:41",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                  "annotation" : [ ],
+                  "signature" : [ ],
+                  "year" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "2019",
+                     "annotation" : [ ]
+                  },
+                  "month" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "1",
+                     "annotation" : [ ]
+                  },
+                  "day" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "1",
+                     "annotation" : [ ]
+                  },
+                  "hour" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  },
+                  "minute" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  },
+                  "second" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  },
+                  "millisecond" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  }
+               },
+               "high" : {
+                  "type" : "DateTime",
+                  "locator" : "36:44-36:65",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                  "annotation" : [ ],
+                  "signature" : [ ],
+                  "year" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "2020",
+                     "annotation" : [ ]
+                  },
+                  "month" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "1",
+                     "annotation" : [ ]
+                  },
+                  "day" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "1",
+                     "annotation" : [ ]
+                  },
+                  "hour" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  },
+                  "minute" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  },
+                  "second" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  },
+                  "millisecond" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  }
+               }
+            },
+            "parameterTypeSpecifier" : {
+               "type" : "IntervalTypeSpecifier",
+               "locator" : "35:32-35:49",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "IntervalTypeSpecifier",
+                  "localId" : "265",
+                  "annotation" : [ ],
+                  "pointType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "localId" : "266",
+                     "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                     "annotation" : [ ]
+                  }
+               },
+               "pointType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "locator" : "35:41-35:48",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                  "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                  "annotation" : [ ]
+               }
+            }
+         } ]
+      },
+      "codeSystems" : {
+         "def" : [ {
+            "locator" : "17:1-17:38",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}CodeSystem",
+            "name" : "LOINC",
+            "id" : "http://loinc.org",
+            "accessLevel" : "Public",
+            "annotation" : [ ]
+         } ]
+      },
+      "valueSets" : {
+         "def" : [ {
+            "locator" : "19:1-19:94",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Comfort Measures",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/1.3.6.1.4.1.33895.1.3.0.45",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "20:1-20:116",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Discharge To Acute Care Facility",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.87",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "21:1-21:136",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Discharged to Health Care Facility for Hospice Care",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.207",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "22:1-22:120",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Discharged to Home for Hospice Care",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.209",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "23:1-23:111",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Emergency Department Visit",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.292",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "24:1-24:100",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Encounter Inpatient",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.666.5.307",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "25:1-25:103",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Hemorrhagic Stroke",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.212",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "26:1-26:100",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Ischemic Stroke",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.247",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "27:1-27:112",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Left Against Medical Advice",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.308",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "28:1-28:107",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Non-Elective Inpatient",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.424",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "29:1-29:102",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Observation Services",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1111.143",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "30:1-30:100",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Patient Expired",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.309",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "31:1-31:99",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Ticagrelor Therapy",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1110.39",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         } ]
+      },
+      "codes" : {
+         "def" : [ {
+            "locator" : "33:1-33:62",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}Code",
+            "name" : "Birth date",
+            "id" : "21112-8",
+            "display" : "Birth date",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : {
+               "locator" : "33:35-33:41",
+               "resultTypeName" : "{urn:hl7-org:elm-types:r1}CodeSystem",
+               "name" : "LOINC",
+               "annotation" : [ ]
+            }
+         } ]
+      },
+      "contexts" : {
+         "def" : [ {
+            "locator" : "38:1-38:15",
+            "name" : "Patient",
+            "annotation" : [ ]
+         } ]
+      },
+      "statements" : {
+         "def" : [ {
+            "locator" : "38:1-38:15",
+            "name" : "Patient",
+            "context" : "Patient",
+            "annotation" : [ ],
+            "expression" : {
+               "type" : "SingletonFrom",
+               "annotation" : [ ],
+               "signature" : [ ],
+               "operand" : {
+                  "type" : "Retrieve",
+                  "locator" : "38:1-38:15",
+                  "dataType" : "{http://hl7.org/fhir}Patient",
+                  "templateId" : "http://hl7.org/fhir/StructureDefinition/Patient",
+                  "annotation" : [ ],
+                  "include" : [ ],
+                  "codeFilter" : [ ],
+                  "dateFilter" : [ ],
+                  "otherFilter" : [ ]
+               }
+            }
+         }, {
+            "locator" : "59:1-62:92",
+            "name" : "Non Elective Inpatient Encounter",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "60:3-62:92",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "60:3-60:62",
+                  "alias" : "NonElectiveEncounter",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "Retrieve",
+                     "locator" : "60:3-60:41",
+                     "dataType" : "{http://hl7.org/fhir}Encounter",
+                     "templateId" : "http://hl7.org/fhir/StructureDefinition/Encounter",
+                     "codeProperty" : "type",
+                     "codeComparator" : "in",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        }
+                     },
+                     "codes" : {
+                        "type" : "ValueSetRef",
+                        "locator" : "60:17-60:40",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                        "name" : "Non-Elective Inpatient",
+                        "preserve" : true,
+                        "annotation" : [ ]
+                     },
+                     "include" : [ ],
+                     "codeFilter" : [ ],
+                     "dateFilter" : [ ],
+                     "otherFilter" : [ ]
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ ],
+               "where" : {
+                  "type" : "And",
+                  "locator" : "61:21-62:92",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                  "annotation" : [ ],
+                  "signature" : [ {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  }, {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  } ],
+                  "operand" : [ {
+                     "type" : "LessOrEqual",
+                     "locator" : "61:27-61:83",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Integer",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Integer",
+                        "annotation" : [ ]
+                     } ],
+                     "operand" : [ {
+                        "type" : "FunctionRef",
+                        "locator" : "61:27-61:76",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Integer",
+                        "name" : "LengthInDays",
+                        "libraryName" : "Global",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "IntervalTypeSpecifier",
+                           "annotation" : [ ],
+                           "pointType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                              "annotation" : [ ]
+                           }
+                        } ],
+                        "operand" : [ {
+                           "type" : "FunctionRef",
+                           "name" : "ToInterval",
+                           "libraryName" : "FHIRHelpers",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}Period",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "Property",
+                              "locator" : "61:49-61:75",
+                              "resultTypeName" : "{http://hl7.org/fhir}Period",
+                              "path" : "period",
+                              "scope" : "NonElectiveEncounter",
+                              "annotation" : [ ]
+                           } ]
+                        } ]
+                     }, {
+                        "type" : "Literal",
+                        "locator" : "61:81-61:83",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Integer",
+                        "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                        "value" : "120",
+                        "annotation" : [ ]
+                     } ]
+                  }, {
+                     "type" : "In",
+                     "locator" : "62:26-62:92",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "precision" : "Day",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "IntervalTypeSpecifier",
+                        "annotation" : [ ],
+                        "pointType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                           "annotation" : [ ]
+                        }
+                     } ],
+                     "operand" : [ {
+                        "type" : "End",
+                        "locator" : "62:54-62:57",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "IntervalTypeSpecifier",
+                           "annotation" : [ ],
+                           "pointType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                              "annotation" : [ ]
+                           }
+                        } ],
+                        "operand" : {
+                           "type" : "FunctionRef",
+                           "name" : "ToInterval",
+                           "libraryName" : "FHIRHelpers",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}Period",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "Property",
+                              "locator" : "62:26-62:52",
+                              "resultTypeName" : "{http://hl7.org/fhir}Period",
+                              "path" : "period",
+                              "scope" : "NonElectiveEncounter",
+                              "annotation" : [ ]
+                           } ]
+                        }
+                     }, {
+                        "type" : "ParameterRef",
+                        "locator" : "62:73-62:92",
+                        "name" : "Measurement Period",
+                        "annotation" : [ ],
+                        "resultTypeSpecifier" : {
+                           "type" : "IntervalTypeSpecifier",
+                           "annotation" : [ ],
+                           "pointType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                              "annotation" : [ ]
+                           }
+                        }
+                     } ]
+                  } ]
+               }
+            }
+         }, {
+            "locator" : "40:1-43:100",
+            "name" : "All Stroke Encounter",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "41:3-43:100",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "41:3-41:57",
+                  "alias" : "NonElectiveEncounter",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "41:3-41:36",
+                     "name" : "Non Elective Inpatient Encounter",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        }
+                     }
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ ],
+               "where" : {
+                  "type" : "Or",
+                  "locator" : "42:23-43:100",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                  "annotation" : [ ],
+                  "signature" : [ {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  }, {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  } ],
+                  "operand" : [ {
+                     "type" : "InValueSet",
+                     "locator" : "42:29-42:104",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                        "annotation" : [ ]
+                     } ],
+                     "code" : {
+                        "type" : "FunctionRef",
+                        "name" : "ToConcept",
+                        "libraryName" : "FHIRHelpers",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}CodeableConcept",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Property",
+                           "locator" : "42:29-42:80",
+                           "resultTypeName" : "{http://hl7.org/fhir}CodeableConcept",
+                           "path" : "code",
+                           "annotation" : [ ],
+                           "source" : {
+                              "type" : "FunctionRef",
+                              "locator" : "42:29-42:75",
+                              "resultTypeName" : "{http://hl7.org/fhir}Condition",
+                              "name" : "PrincipalDiagnosis",
+                              "libraryName" : "Global",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}Encounter",
+                                 "annotation" : [ ]
+                              } ],
+                              "operand" : [ {
+                                 "type" : "AliasRef",
+                                 "locator" : "42:55-42:74",
+                                 "resultTypeName" : "{http://hl7.org/fhir}Encounter",
+                                 "name" : "NonElectiveEncounter",
+                                 "annotation" : [ ]
+                              } ]
+                           }
+                        } ]
+                     },
+                     "valueset" : {
+                        "locator" : "42:85-42:104",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                        "name" : "Hemorrhagic Stroke",
+                        "preserve" : true,
+                        "annotation" : [ ]
+                     }
+                  }, {
+                     "type" : "InValueSet",
+                     "locator" : "43:28-43:100",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                        "annotation" : [ ]
+                     } ],
+                     "code" : {
+                        "type" : "FunctionRef",
+                        "name" : "ToConcept",
+                        "libraryName" : "FHIRHelpers",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}CodeableConcept",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Property",
+                           "locator" : "43:28-43:79",
+                           "resultTypeName" : "{http://hl7.org/fhir}CodeableConcept",
+                           "path" : "code",
+                           "annotation" : [ ],
+                           "source" : {
+                              "type" : "FunctionRef",
+                              "locator" : "43:28-43:74",
+                              "resultTypeName" : "{http://hl7.org/fhir}Condition",
+                              "name" : "PrincipalDiagnosis",
+                              "libraryName" : "Global",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}Encounter",
+                                 "annotation" : [ ]
+                              } ],
+                              "operand" : [ {
+                                 "type" : "AliasRef",
+                                 "locator" : "43:54-43:73",
+                                 "resultTypeName" : "{http://hl7.org/fhir}Encounter",
+                                 "name" : "NonElectiveEncounter",
+                                 "annotation" : [ ]
+                              } ]
+                           }
+                        } ]
+                     },
+                     "valueset" : {
+                        "locator" : "43:84-43:100",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                        "name" : "Ischemic Stroke",
+                        "preserve" : true,
+                        "annotation" : [ ]
+                     }
+                  } ]
+               }
+            }
+         }, {
+            "locator" : "64:1-67:85",
+            "name" : "Encounter with Principal Diagnosis and Age",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "65:3-67:85",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "65:3-65:43",
+                  "alias" : "AllStrokeEncounter",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "65:3-65:24",
+                     "name" : "All Stroke Encounter",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        }
+                     }
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ {
+                  "type" : "With",
+                  "locator" : "66:21-67:85",
+                  "alias" : "BirthDate",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Patient",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "Retrieve",
+                     "locator" : "66:26-66:36",
+                     "dataType" : "{http://hl7.org/fhir}Patient",
+                     "templateId" : "http://hl7.org/fhir/StructureDefinition/Patient",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Patient",
+                           "annotation" : [ ]
+                        }
+                     },
+                     "include" : [ ],
+                     "codeFilter" : [ ],
+                     "dateFilter" : [ ],
+                     "otherFilter" : [ ]
+                  },
+                  "suchThat" : {
+                     "type" : "GreaterOrEqual",
+                     "locator" : "67:32-67:85",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Integer",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Integer",
+                        "annotation" : [ ]
+                     } ],
+                     "operand" : [ {
+                        "type" : "CalculateAgeAt",
+                        "locator" : "67:32-67:79",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Integer",
+                        "precision" : "Year",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "ToDateTime",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}Date",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : {
+                              "type" : "Property",
+                              "path" : "birthDate.value",
+                              "annotation" : [ ],
+                              "source" : {
+                                 "type" : "ExpressionRef",
+                                 "name" : "Patient",
+                                 "annotation" : [ ]
+                              }
+                           }
+                        }, {
+                           "type" : "Start",
+                           "locator" : "67:45-67:78",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "IntervalTypeSpecifier",
+                              "annotation" : [ ],
+                              "pointType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                 "annotation" : [ ]
+                              }
+                           } ],
+                           "operand" : {
+                              "type" : "FunctionRef",
+                              "name" : "ToInterval",
+                              "libraryName" : "FHIRHelpers",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}Period",
+                                 "annotation" : [ ]
+                              } ],
+                              "operand" : [ {
+                                 "type" : "Property",
+                                 "locator" : "67:54-67:78",
+                                 "resultTypeName" : "{http://hl7.org/fhir}Period",
+                                 "path" : "period",
+                                 "scope" : "AllStrokeEncounter",
+                                 "annotation" : [ ]
+                              } ]
+                           }
+                        } ]
+                     }, {
+                        "type" : "Literal",
+                        "locator" : "67:84-67:85",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Integer",
+                        "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                        "value" : "18",
+                        "annotation" : [ ]
+                     } ]
+                  }
+               } ]
+            }
+         }, {
+            "locator" : "45:1-47:95",
+            "name" : "Ischemic Stroke Encounter",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "46:3-47:95",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "46:3-46:63",
+                  "alias" : "EncounterWithAge",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "46:3-46:46",
+                     "name" : "Encounter with Principal Diagnosis and Age",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        }
+                     }
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ ],
+               "where" : {
+                  "type" : "InValueSet",
+                  "locator" : "47:21-47:95",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                  "annotation" : [ ],
+                  "signature" : [ {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                     "annotation" : [ ]
+                  } ],
+                  "code" : {
+                     "type" : "FunctionRef",
+                     "name" : "ToConcept",
+                     "libraryName" : "FHIRHelpers",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}CodeableConcept",
+                        "annotation" : [ ]
+                     } ],
+                     "operand" : [ {
+                        "type" : "Property",
+                        "locator" : "47:27-47:74",
+                        "resultTypeName" : "{http://hl7.org/fhir}CodeableConcept",
+                        "path" : "code",
+                        "annotation" : [ ],
+                        "source" : {
+                           "type" : "FunctionRef",
+                           "locator" : "47:27-47:69",
+                           "resultTypeName" : "{http://hl7.org/fhir}Condition",
+                           "name" : "PrincipalDiagnosis",
+                           "libraryName" : "Global",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}Encounter",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "AliasRef",
+                              "locator" : "47:53-47:68",
+                              "resultTypeName" : "{http://hl7.org/fhir}Encounter",
+                              "name" : "EncounterWithAge",
+                              "annotation" : [ ]
+                           } ]
+                        }
+                     } ]
+                  },
+                  "valueset" : {
+                     "locator" : "47:79-47:95",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                     "name" : "Ischemic Stroke",
+                     "preserve" : true,
+                     "annotation" : [ ]
+                  }
+               }
+            }
+         }, {
+            "locator" : "49:1-55:141",
+            "name" : "Ischemic Stroke Encounters with Discharge Disposition",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "50:3-55:141",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "50:3-50:53",
+                  "alias" : "IschemicStrokeEncounter",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "50:3-50:29",
+                     "name" : "Ischemic Stroke Encounter",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        }
+                     }
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ ],
+               "where" : {
+                  "type" : "Or",
+                  "locator" : "51:21-55:141",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                  "annotation" : [ ],
+                  "signature" : [ {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  }, {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  } ],
+                  "operand" : [ {
+                     "type" : "Or",
+                     "locator" : "51:27-54:125",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ]
+                     } ],
+                     "operand" : [ {
+                        "type" : "Or",
+                        "locator" : "51:27-53:105",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Or",
+                           "locator" : "51:27-52:117",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ]
+                           }, {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "InValueSet",
+                              "locator" : "51:27-51:124",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                 "annotation" : [ ]
+                              } ],
+                              "code" : {
+                                 "type" : "FunctionRef",
+                                 "name" : "ToConcept",
+                                 "libraryName" : "FHIRHelpers",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "operand" : [ {
+                                    "type" : "Property",
+                                    "locator" : "51:27-51:86",
+                                    "resultTypeName" : "{http://hl7.org/fhir}CodeableConcept",
+                                    "path" : "dischargeDisposition",
+                                    "annotation" : [ ],
+                                    "source" : {
+                                       "type" : "Property",
+                                       "locator" : "51:27-51:65",
+                                       "resultTypeName" : "{http://hl7.org/fhir}Encounter.Hospitalization",
+                                       "path" : "hospitalization",
+                                       "scope" : "IschemicStrokeEncounter",
+                                       "annotation" : [ ]
+                                    }
+                                 } ]
+                              },
+                              "valueset" : {
+                                 "locator" : "51:91-51:124",
+                                 "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                                 "name" : "Discharge To Acute Care Facility",
+                                 "preserve" : true,
+                                 "annotation" : [ ]
+                              }
+                           }, {
+                              "type" : "InValueSet",
+                              "locator" : "52:25-52:117",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                 "annotation" : [ ]
+                              } ],
+                              "code" : {
+                                 "type" : "FunctionRef",
+                                 "name" : "ToConcept",
+                                 "libraryName" : "FHIRHelpers",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "operand" : [ {
+                                    "type" : "Property",
+                                    "locator" : "52:25-52:84",
+                                    "resultTypeName" : "{http://hl7.org/fhir}CodeableConcept",
+                                    "path" : "dischargeDisposition",
+                                    "annotation" : [ ],
+                                    "source" : {
+                                       "type" : "Property",
+                                       "locator" : "52:25-52:63",
+                                       "resultTypeName" : "{http://hl7.org/fhir}Encounter.Hospitalization",
+                                       "path" : "hospitalization",
+                                       "scope" : "IschemicStrokeEncounter",
+                                       "annotation" : [ ]
+                                    }
+                                 } ]
+                              },
+                              "valueset" : {
+                                 "locator" : "52:89-52:117",
+                                 "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                                 "name" : "Left Against Medical Advice",
+                                 "preserve" : true,
+                                 "annotation" : [ ]
+                              }
+                           } ]
+                        }, {
+                           "type" : "InValueSet",
+                           "locator" : "53:25-53:105",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                              "annotation" : [ ]
+                           } ],
+                           "code" : {
+                              "type" : "FunctionRef",
+                              "name" : "ToConcept",
+                              "libraryName" : "FHIRHelpers",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                 "annotation" : [ ]
+                              } ],
+                              "operand" : [ {
+                                 "type" : "Property",
+                                 "locator" : "53:25-53:84",
+                                 "resultTypeName" : "{http://hl7.org/fhir}CodeableConcept",
+                                 "path" : "dischargeDisposition",
+                                 "annotation" : [ ],
+                                 "source" : {
+                                    "type" : "Property",
+                                    "locator" : "53:25-53:63",
+                                    "resultTypeName" : "{http://hl7.org/fhir}Encounter.Hospitalization",
+                                    "path" : "hospitalization",
+                                    "scope" : "IschemicStrokeEncounter",
+                                    "annotation" : [ ]
+                                 }
+                              } ]
+                           },
+                           "valueset" : {
+                              "locator" : "53:89-53:105",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                              "name" : "Patient Expired",
+                              "preserve" : true,
+                              "annotation" : [ ]
+                           }
+                        } ]
+                     }, {
+                        "type" : "InValueSet",
+                        "locator" : "54:25-54:125",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                           "annotation" : [ ]
+                        } ],
+                        "code" : {
+                           "type" : "FunctionRef",
+                           "name" : "ToConcept",
+                           "libraryName" : "FHIRHelpers",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}CodeableConcept",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "Property",
+                              "locator" : "54:25-54:84",
+                              "resultTypeName" : "{http://hl7.org/fhir}CodeableConcept",
+                              "path" : "dischargeDisposition",
+                              "annotation" : [ ],
+                              "source" : {
+                                 "type" : "Property",
+                                 "locator" : "54:25-54:63",
+                                 "resultTypeName" : "{http://hl7.org/fhir}Encounter.Hospitalization",
+                                 "path" : "hospitalization",
+                                 "scope" : "IschemicStrokeEncounter",
+                                 "annotation" : [ ]
+                              }
+                           } ]
+                        },
+                        "valueset" : {
+                           "locator" : "54:89-54:125",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                           "name" : "Discharged to Home for Hospice Care",
+                           "preserve" : true,
+                           "annotation" : [ ]
+                        }
+                     } ]
+                  }, {
+                     "type" : "InValueSet",
+                     "locator" : "55:25-55:141",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                        "annotation" : [ ]
+                     } ],
+                     "code" : {
+                        "type" : "FunctionRef",
+                        "name" : "ToConcept",
+                        "libraryName" : "FHIRHelpers",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}CodeableConcept",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Property",
+                           "locator" : "55:25-55:84",
+                           "resultTypeName" : "{http://hl7.org/fhir}CodeableConcept",
+                           "path" : "dischargeDisposition",
+                           "annotation" : [ ],
+                           "source" : {
+                              "type" : "Property",
+                              "locator" : "55:25-55:63",
+                              "resultTypeName" : "{http://hl7.org/fhir}Encounter.Hospitalization",
+                              "path" : "hospitalization",
+                              "scope" : "IschemicStrokeEncounter",
+                              "annotation" : [ ]
+                           }
+                        } ]
+                     },
+                     "valueset" : {
+                        "locator" : "55:89-55:141",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                        "name" : "Discharged to Health Care Facility for Hospice Care",
+                        "preserve" : true,
+                        "annotation" : [ ]
+                     }
+                  } ]
+               }
+            }
+         }, {
+            "locator" : "79:1-85:9",
+            "name" : "Intervention Comfort Measures",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "ChoiceTypeSpecifier",
+                  "annotation" : [ ],
+                  "choice" : [ {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Procedure",
+                     "annotation" : [ ]
+                  }, {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}ServiceRequest",
+                     "annotation" : [ ]
+                  } ]
+               }
+            },
+            "expression" : {
+               "type" : "Union",
+               "locator" : "80:3-85:9",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "ChoiceTypeSpecifier",
+                     "annotation" : [ ],
+                     "choice" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Procedure",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}ServiceRequest",
+                        "annotation" : [ ]
+                     } ]
+                  }
+               },
+               "signature" : [ {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "ChoiceTypeSpecifier",
+                     "annotation" : [ ],
+                     "choice" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Procedure",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}ServiceRequest",
+                        "annotation" : [ ]
+                     } ]
+                  }
+               }, {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "ChoiceTypeSpecifier",
+                     "annotation" : [ ],
+                     "choice" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Procedure",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}ServiceRequest",
+                        "annotation" : [ ]
+                     } ]
+                  }
+               } ],
+               "operand" : [ {
+                  "type" : "As",
+                  "annotation" : [ ],
+                  "signature" : [ ],
+                  "operand" : {
+                     "type" : "Query",
+                     "locator" : "80:3-82:7",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}ServiceRequest",
+                           "annotation" : [ ]
+                        }
+                     },
+                     "source" : [ {
+                        "locator" : "80:5-80:44",
+                        "alias" : "P",
+                        "annotation" : [ ],
+                        "resultTypeSpecifier" : {
+                           "type" : "ListTypeSpecifier",
+                           "annotation" : [ ],
+                           "elementType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}ServiceRequest",
+                              "annotation" : [ ]
+                           }
+                        },
+                        "expression" : {
+                           "type" : "Retrieve",
+                           "locator" : "80:5-80:42",
+                           "dataType" : "{http://hl7.org/fhir}ServiceRequest",
+                           "templateId" : "http://hl7.org/fhir/StructureDefinition/ServiceRequest",
+                           "codeProperty" : "code",
+                           "codeComparator" : "in",
+                           "annotation" : [ ],
+                           "resultTypeSpecifier" : {
+                              "type" : "ListTypeSpecifier",
+                              "annotation" : [ ],
+                              "elementType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}ServiceRequest",
+                                 "annotation" : [ ]
+                              }
+                           },
+                           "codes" : {
+                              "type" : "ValueSetRef",
+                              "locator" : "80:24-80:41",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                              "name" : "Comfort Measures",
+                              "preserve" : true,
+                              "annotation" : [ ]
+                           },
+                           "include" : [ ],
+                           "codeFilter" : [ ],
+                           "dateFilter" : [ ],
+                           "otherFilter" : [ ]
+                        }
+                     } ],
+                     "let" : [ ],
+                     "relationship" : [ ],
+                     "where" : {
+                        "type" : "Equal",
+                        "locator" : "81:11-81:34",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}String",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}String",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "FunctionRef",
+                           "name" : "ToString",
+                           "libraryName" : "FHIRHelpers",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}ServiceRequestIntent",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "Property",
+                              "locator" : "81:17-81:24",
+                              "resultTypeName" : "{http://hl7.org/fhir}ServiceRequestIntent",
+                              "path" : "intent",
+                              "scope" : "P",
+                              "annotation" : [ ]
+                           } ]
+                        }, {
+                           "type" : "Literal",
+                           "locator" : "81:28-81:34",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                           "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                           "value" : "order",
+                           "annotation" : [ ]
+                        } ]
+                     }
+                  },
+                  "asTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "ChoiceTypeSpecifier",
+                        "annotation" : [ ],
+                        "choice" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Procedure",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}ServiceRequest",
+                           "annotation" : [ ]
+                        } ]
+                     }
+                  }
+               }, {
+                  "type" : "As",
+                  "annotation" : [ ],
+                  "signature" : [ ],
+                  "operand" : {
+                     "type" : "Query",
+                     "locator" : "83:15-85:9",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Procedure",
+                           "annotation" : [ ]
+                        }
+                     },
+                     "source" : [ {
+                        "locator" : "83:17-83:71",
+                        "alias" : "InterventionPerformed",
+                        "annotation" : [ ],
+                        "resultTypeSpecifier" : {
+                           "type" : "ListTypeSpecifier",
+                           "annotation" : [ ],
+                           "elementType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}Procedure",
+                              "annotation" : [ ]
+                           }
+                        },
+                        "expression" : {
+                           "type" : "Retrieve",
+                           "locator" : "83:17-83:49",
+                           "dataType" : "{http://hl7.org/fhir}Procedure",
+                           "templateId" : "http://hl7.org/fhir/StructureDefinition/Procedure",
+                           "codeProperty" : "code",
+                           "codeComparator" : "in",
+                           "annotation" : [ ],
+                           "resultTypeSpecifier" : {
+                              "type" : "ListTypeSpecifier",
+                              "annotation" : [ ],
+                              "elementType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}Procedure",
+                                 "annotation" : [ ]
+                              }
+                           },
+                           "codes" : {
+                              "type" : "ValueSetRef",
+                              "locator" : "83:31-83:48",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                              "name" : "Comfort Measures",
+                              "preserve" : true,
+                              "annotation" : [ ]
+                           },
+                           "include" : [ ],
+                           "codeFilter" : [ ],
+                           "dateFilter" : [ ],
+                           "otherFilter" : [ ]
+                        }
+                     } ],
+                     "let" : [ ],
+                     "relationship" : [ ],
+                     "where" : {
+                        "type" : "In",
+                        "locator" : "84:13-84:80",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}String",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "ListTypeSpecifier",
+                           "annotation" : [ ],
+                           "elementType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}String",
+                              "annotation" : [ ]
+                           }
+                        } ],
+                        "operand" : [ {
+                           "type" : "FunctionRef",
+                           "name" : "ToString",
+                           "libraryName" : "FHIRHelpers",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}ProcedureStatus",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "Property",
+                              "locator" : "84:19-84:46",
+                              "resultTypeName" : "{http://hl7.org/fhir}ProcedureStatus",
+                              "path" : "status",
+                              "scope" : "InterventionPerformed",
+                              "annotation" : [ ]
+                           } ]
+                        }, {
+                           "type" : "List",
+                           "locator" : "84:51-84:80",
+                           "annotation" : [ ],
+                           "resultTypeSpecifier" : {
+                              "type" : "ListTypeSpecifier",
+                              "annotation" : [ ],
+                              "elementType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}String",
+                                 "annotation" : [ ]
+                              }
+                           },
+                           "element" : [ {
+                              "type" : "Literal",
+                              "locator" : "84:53-84:63",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                              "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                              "value" : "completed",
+                              "annotation" : [ ]
+                           }, {
+                              "type" : "Literal",
+                              "locator" : "84:66-84:78",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                              "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                              "value" : "in-progress",
+                              "annotation" : [ ]
+                           } ]
+                        } ]
+                     }
+                  },
+                  "asTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "ChoiceTypeSpecifier",
+                        "annotation" : [ ],
+                        "choice" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Procedure",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}ServiceRequest",
+                           "annotation" : [ ]
+                        } ]
+                     }
+                  }
+               } ]
+            }
+         }, {
+            "locator" : "69:1-72:192",
+            "name" : "Comfort Measures during Hospitalization",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "70:3-72:192",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "70:3-70:53",
+                  "alias" : "IschemicStrokeEncounter",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "70:3-70:29",
+                     "name" : "Ischemic Stroke Encounter",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        }
+                     }
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ {
+                  "type" : "With",
+                  "locator" : "71:15-72:192",
+                  "alias" : "ComfortMeasure",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "ChoiceTypeSpecifier",
+                        "annotation" : [ ],
+                        "choice" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Procedure",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}ServiceRequest",
+                           "annotation" : [ ]
+                        } ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "71:20-71:50",
+                     "name" : "Intervention Comfort Measures",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "ChoiceTypeSpecifier",
+                           "annotation" : [ ],
+                           "choice" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}Procedure",
+                              "annotation" : [ ]
+                           }, {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}ServiceRequest",
+                              "annotation" : [ ]
+                           } ]
+                        }
+                     }
+                  },
+                  "suchThat" : {
+                     "type" : "In",
+                     "locator" : "72:25-72:192",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "IntervalTypeSpecifier",
+                        "annotation" : [ ],
+                        "pointType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                           "annotation" : [ ]
+                        }
+                     } ],
+                     "operand" : [ {
+                        "type" : "FunctionRef",
+                        "locator" : "72:25-72:120",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                        "name" : "ToDateTime",
+                        "libraryName" : "FHIRHelpers",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}dateTime",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Coalesce",
+                           "locator" : "72:48-72:119",
+                           "resultTypeName" : "{http://hl7.org/fhir}dateTime",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}dateTime",
+                              "annotation" : [ ]
+                           }, {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}dateTime",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "As",
+                              "locator" : "72:57-72:92",
+                              "resultTypeName" : "{http://hl7.org/fhir}dateTime",
+                              "strict" : false,
+                              "annotation" : [ ],
+                              "signature" : [ ],
+                              "operand" : {
+                                 "type" : "Property",
+                                 "locator" : "72:57-72:80",
+                                 "path" : "performed",
+                                 "scope" : "ComfortMeasure",
+                                 "annotation" : [ ],
+                                 "resultTypeSpecifier" : {
+                                    "type" : "ChoiceTypeSpecifier",
+                                    "annotation" : [ ],
+                                    "choice" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}Age",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}Period",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}Range",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}dateTime",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}string",
+                                       "annotation" : [ ]
+                                    } ]
+                                 }
+                              },
+                              "asTypeSpecifier" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "locator" : "72:85-72:92",
+                                 "resultTypeName" : "{http://hl7.org/fhir}dateTime",
+                                 "name" : "{http://hl7.org/fhir}dateTime",
+                                 "annotation" : [ ]
+                              }
+                           }, {
+                              "type" : "Property",
+                              "locator" : "72:94-72:118",
+                              "resultTypeName" : "{http://hl7.org/fhir}dateTime",
+                              "path" : "authoredOn",
+                              "scope" : "ComfortMeasure",
+                              "annotation" : [ ]
+                           } ]
+                        } ]
+                     }, {
+                        "type" : "FunctionRef",
+                        "locator" : "72:129-72:192",
+                        "name" : "HospitalizationWithObservation",
+                        "libraryName" : "Global",
+                        "annotation" : [ ],
+                        "resultTypeSpecifier" : {
+                           "type" : "IntervalTypeSpecifier",
+                           "annotation" : [ ],
+                           "pointType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                              "annotation" : [ ]
+                           }
+                        },
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "AliasRef",
+                           "locator" : "72:169-72:191",
+                           "resultTypeName" : "{http://hl7.org/fhir}Encounter",
+                           "name" : "IschemicStrokeEncounter",
+                           "annotation" : [ ]
+                        } ]
+                     } ]
+                  }
+               } ]
+            }
+         }, {
+            "locator" : "74:1-77:195",
+            "name" : "Encounter with Comfort Measures during Hospitalization",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "75:3-77:195",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "75:3-75:53",
+                  "alias" : "IschemicStrokeEncounter",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "75:3-75:29",
+                     "name" : "Ischemic Stroke Encounter",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        }
+                     }
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ {
+                  "type" : "With",
+                  "locator" : "76:9-77:195",
+                  "alias" : "ComfortMeasure",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "ChoiceTypeSpecifier",
+                        "annotation" : [ ],
+                        "choice" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Procedure",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}ServiceRequest",
+                           "annotation" : [ ]
+                        } ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "76:14-76:44",
+                     "name" : "Intervention Comfort Measures",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "ChoiceTypeSpecifier",
+                           "annotation" : [ ],
+                           "choice" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}Procedure",
+                              "annotation" : [ ]
+                           }, {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}ServiceRequest",
+                              "annotation" : [ ]
+                           } ]
+                        }
+                     }
+                  },
+                  "suchThat" : {
+                     "type" : "In",
+                     "locator" : "77:21-77:195",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "IntervalTypeSpecifier",
+                        "annotation" : [ ],
+                        "pointType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                           "annotation" : [ ]
+                        }
+                     } ],
+                     "operand" : [ {
+                        "type" : "Coalesce",
+                        "locator" : "77:21-77:121",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Start",
+                           "locator" : "77:30-77:93",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "IntervalTypeSpecifier",
+                              "annotation" : [ ],
+                              "pointType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                 "annotation" : [ ]
+                              }
+                           } ],
+                           "operand" : {
+                              "type" : "FunctionRef",
+                              "locator" : "77:40-77:92",
+                              "name" : "Normalize Interval",
+                              "libraryName" : "Global",
+                              "annotation" : [ ],
+                              "resultTypeSpecifier" : {
+                                 "type" : "IntervalTypeSpecifier",
+                                 "annotation" : [ ],
+                                 "pointType" : {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                    "annotation" : [ ]
+                                 }
+                              },
+                              "signature" : [ {
+                                 "type" : "ChoiceTypeSpecifier",
+                                 "annotation" : [ ],
+                                 "choice" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}Age",
+                                    "annotation" : [ ]
+                                 }, {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}Period",
+                                    "annotation" : [ ]
+                                 }, {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}Range",
+                                    "annotation" : [ ]
+                                 }, {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}Timing",
+                                    "annotation" : [ ]
+                                 }, {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}dateTime",
+                                    "annotation" : [ ]
+                                 }, {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}instant",
+                                    "annotation" : [ ]
+                                 }, {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}string",
+                                    "annotation" : [ ]
+                                 } ]
+                              } ],
+                              "operand" : [ {
+                                 "type" : "Property",
+                                 "locator" : "77:68-77:91",
+                                 "path" : "performed",
+                                 "scope" : "ComfortMeasure",
+                                 "annotation" : [ ],
+                                 "resultTypeSpecifier" : {
+                                    "type" : "ChoiceTypeSpecifier",
+                                    "annotation" : [ ],
+                                    "choice" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}Age",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}Period",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}Range",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}dateTime",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}string",
+                                       "annotation" : [ ]
+                                    } ]
+                                 }
+                              } ]
+                           }
+                        }, {
+                           "type" : "FunctionRef",
+                           "name" : "ToDateTime",
+                           "libraryName" : "FHIRHelpers",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}dateTime",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "Property",
+                              "locator" : "77:96-77:120",
+                              "resultTypeName" : "{http://hl7.org/fhir}dateTime",
+                              "path" : "authoredOn",
+                              "scope" : "ComfortMeasure",
+                              "annotation" : [ ]
+                           } ]
+                        } ]
+                     }, {
+                        "type" : "FunctionRef",
+                        "locator" : "77:129-77:195",
+                        "name" : "HospitalizationWithObservation",
+                        "libraryName" : "Global",
+                        "annotation" : [ ],
+                        "resultTypeSpecifier" : {
+                           "type" : "IntervalTypeSpecifier",
+                           "annotation" : [ ],
+                           "pointType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                              "annotation" : [ ]
+                           }
+                        },
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "AliasRef",
+                           "locator" : "77:171-77:193",
+                           "resultTypeName" : "{http://hl7.org/fhir}Encounter",
+                           "name" : "IschemicStrokeEncounter",
+                           "annotation" : [ ]
+                        } ]
+                     } ]
+                  }
+               } ]
+            }
+         }, {
+            "type" : "FunctionDef",
+            "locator" : "87:1-88:71",
+            "name" : "CalendarDayOfOrDayAfter",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "IntervalTypeSpecifier",
+               "annotation" : [ ],
+               "pointType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{urn:hl7-org:elm-types:r1}Date",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Interval",
+               "locator" : "88:3-88:71",
+               "lowClosed" : true,
+               "highClosed" : true,
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "IntervalTypeSpecifier",
+                  "annotation" : [ ],
+                  "pointType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Date",
+                     "annotation" : [ ]
+                  }
+               },
+               "low" : {
+                  "type" : "DateFrom",
+                  "locator" : "88:12-88:35",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}Date",
+                  "annotation" : [ ],
+                  "signature" : [ {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                     "annotation" : [ ]
+                  } ],
+                  "operand" : {
+                     "type" : "OperandRef",
+                     "locator" : "88:22-88:35",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                     "name" : "StartValue",
+                     "annotation" : [ ]
+                  }
+               },
+               "high" : {
+                  "type" : "DateFrom",
+                  "locator" : "88:38-88:69",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}Date",
+                  "annotation" : [ ],
+                  "signature" : [ {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                     "annotation" : [ ]
+                  } ],
+                  "operand" : {
+                     "type" : "Add",
+                     "locator" : "88:48-88:69",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Quantity",
+                        "annotation" : [ ]
+                     } ],
+                     "operand" : [ {
+                        "type" : "OperandRef",
+                        "locator" : "88:50-88:59",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                        "name" : "StartValue",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "Quantity",
+                        "locator" : "88:63-88:67",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Quantity",
+                        "value" : 1,
+                        "unit" : "day",
+                        "annotation" : [ ]
+                     } ]
+                  }
+               }
+            },
+            "operand" : [ {
+               "name" : "StartValue",
+               "annotation" : [ ],
+               "operandTypeSpecifier" : {
+                  "type" : "NamedTypeSpecifier",
+                  "locator" : "87:54-87:61",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                  "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                  "annotation" : [ ]
+               }
+            } ]
+         } ]
+      }
+   }
+}
+

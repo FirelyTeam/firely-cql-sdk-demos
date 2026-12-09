@@ -1,0 +1,2516 @@
+{
+   "library" : {
+      "annotation" : [ {
+         "type" : "CqlToElmInfo",
+         "translatorVersion" : "5.0.0",
+         "translatorOptions" : "EnableLocators,EnableResultTypes",
+         "signatureLevel" : "All"
+      } ],
+      "identifier" : {
+         "id" : "DischargedonAntithromboticTherapyFHIR",
+         "version" : "0.0.010"
+      },
+      "schemaIdentifier" : {
+         "id" : "urn:hl7-org:elm",
+         "version" : "r1"
+      },
+      "usings" : {
+         "def" : [ {
+            "localIdentifier" : "System",
+            "uri" : "urn:hl7-org:elm-types:r1",
+            "annotation" : [ ]
+         }, {
+            "locator" : "3:1-3:26",
+            "localIdentifier" : "FHIR",
+            "uri" : "http://hl7.org/fhir",
+            "version" : "4.0.1",
+            "annotation" : [ ]
+         } ]
+      },
+      "includes" : {
+         "def" : [ {
+            "locator" : "5:1-5:56",
+            "localIdentifier" : "FHIRHelpers",
+            "path" : "FHIRHelpers",
+            "version" : "4.0.001",
+            "annotation" : [ ]
+         }, {
+            "locator" : "6:1-6:66",
+            "localIdentifier" : "SDE",
+            "path" : "SupplementalDataElementsFHIR4",
+            "version" : "2.0.000",
+            "annotation" : [ ]
+         }, {
+            "locator" : "7:1-7:69",
+            "localIdentifier" : "Global",
+            "path" : "MATGlobalCommonFunctionsFHIR4",
+            "version" : "6.1.000",
+            "annotation" : [ ]
+         }, {
+            "locator" : "8:1-8:51",
+            "localIdentifier" : "TJC",
+            "path" : "TJCOverallFHIR",
+            "version" : "1.8.000",
+            "annotation" : [ ]
+         } ]
+      },
+      "parameters" : {
+         "def" : [ {
+            "locator" : "25:1-25:49",
+            "name" : "Measurement Period",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "IntervalTypeSpecifier",
+               "annotation" : [ ],
+               "pointType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                  "annotation" : [ ]
+               }
+            },
+            "parameterTypeSpecifier" : {
+               "type" : "IntervalTypeSpecifier",
+               "locator" : "25:32-25:49",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "IntervalTypeSpecifier",
+                  "localId" : "247",
+                  "annotation" : [ ],
+                  "pointType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "localId" : "248",
+                     "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                     "annotation" : [ ]
+                  }
+               },
+               "pointType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "locator" : "25:41-25:48",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                  "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                  "annotation" : [ ]
+               }
+            }
+         } ]
+      },
+      "valueSets" : {
+         "def" : [ {
+            "locator" : "10:1-10:107",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Antithrombotic Therapy",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.201",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "11:1-11:94",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Comfort Measures",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/1.3.6.1.4.1.33895.1.3.0.45",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "12:1-12:116",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Discharge To Acute Care Facility",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.87",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "13:1-13:136",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Discharged to Health Care Facility for Hospice Care",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.207",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "14:1-14:120",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Discharged to Home for Hospice Care",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.209",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "15:1-15:111",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Emergency Department Visit",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.292",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "16:1-16:103",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Hemorrhagic Stroke",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.212",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "17:1-17:100",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Ischemic Stroke",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.247",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "18:1-18:112",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Left Against Medical Advice",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.308",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "19:1-19:99",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Medical Reason",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.473",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "20:1-20:117",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Non-Elective Inpatient Encounter",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.424",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "21:1-21:100",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Patient Expired",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.309",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "22:1-22:99",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Patient Refusal",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.93",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "23:1-23:141",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Pharmacological Contraindications For Antithrombotic Therapy",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1110.52",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         } ]
+      },
+      "contexts" : {
+         "def" : [ {
+            "locator" : "27:1-27:15",
+            "name" : "Patient",
+            "annotation" : [ ]
+         } ]
+      },
+      "statements" : {
+         "def" : [ {
+            "locator" : "27:1-27:15",
+            "name" : "Patient",
+            "context" : "Patient",
+            "annotation" : [ ],
+            "expression" : {
+               "type" : "SingletonFrom",
+               "annotation" : [ ],
+               "signature" : [ ],
+               "operand" : {
+                  "type" : "Retrieve",
+                  "locator" : "27:1-27:15",
+                  "dataType" : "{http://hl7.org/fhir}Patient",
+                  "templateId" : "http://hl7.org/fhir/StructureDefinition/Patient",
+                  "annotation" : [ ],
+                  "include" : [ ],
+                  "codeFilter" : [ ],
+                  "dateFilter" : [ ],
+                  "otherFilter" : [ ]
+               }
+            }
+         }, {
+            "locator" : "29:1-30:33",
+            "name" : "Denominator",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "ExpressionRef",
+               "locator" : "30:3-30:33",
+               "name" : "Ischemic Stroke Encounter",
+               "libraryName" : "TJC",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               }
+            }
+         }, {
+            "locator" : "80:1-91:52",
+            "name" : "Antithrombotic Not Given at Discharge",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}MedicationRequest",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "81:3-91:52",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}MedicationRequest",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "81:3-81:89",
+                  "alias" : "NoAntithromboticDischarge",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}MedicationRequest",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "Retrieve",
+                     "locator" : "81:3-81:63",
+                     "dataType" : "{http://hl7.org/fhir}MedicationRequest",
+                     "templateId" : "http://hl7.org/fhir/StructureDefinition/MedicationRequest",
+                     "codeProperty" : "medication",
+                     "codeComparator" : "in",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}MedicationRequest",
+                           "annotation" : [ ]
+                        }
+                     },
+                     "codes" : {
+                        "type" : "ValueSetRef",
+                        "locator" : "81:39-81:62",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                        "name" : "Antithrombotic Therapy",
+                        "preserve" : true,
+                        "annotation" : [ ]
+                     },
+                     "include" : [ ],
+                     "codeFilter" : [ ],
+                     "dateFilter" : [ ],
+                     "otherFilter" : [ ]
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ ],
+               "where" : {
+                  "type" : "And",
+                  "locator" : "82:5-91:52",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                  "annotation" : [ ],
+                  "signature" : [ {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  }, {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  } ],
+                  "operand" : [ {
+                     "type" : "And",
+                     "locator" : "82:11-90:74",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ]
+                     } ],
+                     "operand" : [ {
+                        "type" : "And",
+                        "locator" : "82:11-89:7",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "And",
+                           "locator" : "82:11-85:7",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ]
+                           }, {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "IsTrue",
+                              "locator" : "82:11-82:56",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ]
+                              } ],
+                              "operand" : {
+                                 "type" : "FunctionRef",
+                                 "name" : "ToBoolean",
+                                 "libraryName" : "FHIRHelpers",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}boolean",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "operand" : [ {
+                                    "type" : "Property",
+                                    "locator" : "82:11-82:48",
+                                    "resultTypeName" : "{http://hl7.org/fhir}boolean",
+                                    "path" : "doNotPerform",
+                                    "scope" : "NoAntithromboticDischarge",
+                                    "annotation" : [ ]
+                                 } ]
+                              }
+                           }, {
+                              "type" : "Or",
+                              "locator" : "83:11-85:7",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ]
+                              }, {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ]
+                              } ],
+                              "operand" : [ {
+                                 "type" : "AnyInValueSet",
+                                 "locator" : "83:13-83:68",
+                                 "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "ListTypeSpecifier",
+                                    "annotation" : [ ],
+                                    "elementType" : {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "annotation" : [ ]
+                                    }
+                                 } ],
+                                 "codes" : {
+                                    "type" : "Query",
+                                    "annotation" : [ ],
+                                    "source" : [ {
+                                       "alias" : "X",
+                                       "annotation" : [ ],
+                                       "expression" : {
+                                          "type" : "Property",
+                                          "locator" : "83:13-83:48",
+                                          "path" : "reasonCode",
+                                          "scope" : "NoAntithromboticDischarge",
+                                          "annotation" : [ ],
+                                          "resultTypeSpecifier" : {
+                                             "type" : "ListTypeSpecifier",
+                                             "annotation" : [ ],
+                                             "elementType" : {
+                                                "type" : "NamedTypeSpecifier",
+                                                "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                                "annotation" : [ ]
+                                             }
+                                          }
+                                       }
+                                    } ],
+                                    "let" : [ ],
+                                    "relationship" : [ ],
+                                    "return" : {
+                                       "distinct" : false,
+                                       "annotation" : [ ],
+                                       "expression" : {
+                                          "type" : "FunctionRef",
+                                          "name" : "ToConcept",
+                                          "libraryName" : "FHIRHelpers",
+                                          "annotation" : [ ],
+                                          "signature" : [ {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                             "annotation" : [ ]
+                                          } ],
+                                          "operand" : [ {
+                                             "type" : "AliasRef",
+                                             "name" : "X",
+                                             "annotation" : [ ]
+                                          } ]
+                                       }
+                                    }
+                                 },
+                                 "valueset" : {
+                                    "locator" : "83:53-83:68",
+                                    "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                                    "name" : "Medical Reason",
+                                    "preserve" : true,
+                                    "annotation" : [ ]
+                                 }
+                              }, {
+                                 "type" : "AnyInValueSet",
+                                 "locator" : "84:14-84:70",
+                                 "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "ListTypeSpecifier",
+                                    "annotation" : [ ],
+                                    "elementType" : {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "annotation" : [ ]
+                                    }
+                                 } ],
+                                 "codes" : {
+                                    "type" : "Query",
+                                    "annotation" : [ ],
+                                    "source" : [ {
+                                       "alias" : "X",
+                                       "annotation" : [ ],
+                                       "expression" : {
+                                          "type" : "Property",
+                                          "locator" : "84:14-84:49",
+                                          "path" : "reasonCode",
+                                          "scope" : "NoAntithromboticDischarge",
+                                          "annotation" : [ ],
+                                          "resultTypeSpecifier" : {
+                                             "type" : "ListTypeSpecifier",
+                                             "annotation" : [ ],
+                                             "elementType" : {
+                                                "type" : "NamedTypeSpecifier",
+                                                "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                                "annotation" : [ ]
+                                             }
+                                          }
+                                       }
+                                    } ],
+                                    "let" : [ ],
+                                    "relationship" : [ ],
+                                    "return" : {
+                                       "distinct" : false,
+                                       "annotation" : [ ],
+                                       "expression" : {
+                                          "type" : "FunctionRef",
+                                          "name" : "ToConcept",
+                                          "libraryName" : "FHIRHelpers",
+                                          "annotation" : [ ],
+                                          "signature" : [ {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                             "annotation" : [ ]
+                                          } ],
+                                          "operand" : [ {
+                                             "type" : "AliasRef",
+                                             "name" : "X",
+                                             "annotation" : [ ]
+                                          } ]
+                                       }
+                                    }
+                                 },
+                                 "valueset" : {
+                                    "locator" : "84:54-84:70",
+                                    "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                                    "name" : "Patient Refusal",
+                                    "preserve" : true,
+                                    "annotation" : [ ]
+                                 }
+                              } ]
+                           } ]
+                        }, {
+                           "type" : "Exists",
+                           "locator" : "86:11-89:7",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "ListTypeSpecifier",
+                              "annotation" : [ ],
+                              "elementType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                 "annotation" : [ ]
+                              }
+                           } ],
+                           "operand" : {
+                              "type" : "Query",
+                              "locator" : "86:18-89:7",
+                              "annotation" : [ ],
+                              "resultTypeSpecifier" : {
+                                 "type" : "ListTypeSpecifier",
+                                 "annotation" : [ ],
+                                 "elementType" : {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                    "annotation" : [ ]
+                                 }
+                              },
+                              "source" : [ {
+                                 "locator" : "86:20-86:55",
+                                 "alias" : "C",
+                                 "annotation" : [ ],
+                                 "resultTypeSpecifier" : {
+                                    "type" : "ListTypeSpecifier",
+                                    "annotation" : [ ],
+                                    "elementType" : {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                       "annotation" : [ ]
+                                    }
+                                 },
+                                 "expression" : {
+                                    "type" : "Property",
+                                    "locator" : "86:20-86:53",
+                                    "path" : "category",
+                                    "scope" : "NoAntithromboticDischarge",
+                                    "annotation" : [ ],
+                                    "resultTypeSpecifier" : {
+                                       "type" : "ListTypeSpecifier",
+                                       "annotation" : [ ],
+                                       "elementType" : {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "annotation" : [ ]
+                                       }
+                                    }
+                                 }
+                              } ],
+                              "let" : [ ],
+                              "relationship" : [ ],
+                              "where" : {
+                                 "type" : "Or",
+                                 "locator" : "87:11-88:63",
+                                 "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ]
+                                 }, {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "operand" : [ {
+                                    "type" : "Equivalent",
+                                    "locator" : "87:17-87:64",
+                                    "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ],
+                                    "signature" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "annotation" : [ ]
+                                    } ],
+                                    "operand" : [ {
+                                       "type" : "FunctionRef",
+                                       "locator" : "87:17-87:43",
+                                       "resultTypeName" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "name" : "ToConcept",
+                                       "libraryName" : "FHIRHelpers",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : [ {
+                                          "type" : "AliasRef",
+                                          "locator" : "87:41",
+                                          "resultTypeName" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "name" : "C",
+                                          "annotation" : [ ]
+                                       } ]
+                                    }, {
+                                       "type" : "ToConcept",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{urn:hl7-org:elm-types:r1}Code",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : {
+                                          "type" : "CodeRef",
+                                          "locator" : "87:47-87:64",
+                                          "resultTypeName" : "{urn:hl7-org:elm-types:r1}Code",
+                                          "name" : "Community",
+                                          "libraryName" : "Global",
+                                          "annotation" : [ ]
+                                       }
+                                    } ]
+                                 }, {
+                                    "type" : "Equivalent",
+                                    "locator" : "88:16-88:63",
+                                    "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ],
+                                    "signature" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "annotation" : [ ]
+                                    } ],
+                                    "operand" : [ {
+                                       "type" : "FunctionRef",
+                                       "locator" : "88:16-88:42",
+                                       "resultTypeName" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "name" : "ToConcept",
+                                       "libraryName" : "FHIRHelpers",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : [ {
+                                          "type" : "AliasRef",
+                                          "locator" : "88:40",
+                                          "resultTypeName" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "name" : "C",
+                                          "annotation" : [ ]
+                                       } ]
+                                    }, {
+                                       "type" : "ToConcept",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{urn:hl7-org:elm-types:r1}Code",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : {
+                                          "type" : "CodeRef",
+                                          "locator" : "88:46-88:63",
+                                          "resultTypeName" : "{urn:hl7-org:elm-types:r1}Code",
+                                          "name" : "Discharge",
+                                          "libraryName" : "Global",
+                                          "annotation" : [ ]
+                                       }
+                                    } ]
+                                 } ]
+                              }
+                           }
+                        } ]
+                     }, {
+                        "type" : "In",
+                        "locator" : "90:11-90:74",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}String",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "ListTypeSpecifier",
+                           "annotation" : [ ],
+                           "elementType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}String",
+                              "annotation" : [ ]
+                           }
+                        } ],
+                        "operand" : [ {
+                           "type" : "FunctionRef",
+                           "name" : "ToString",
+                           "libraryName" : "FHIRHelpers",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}MedicationRequestStatus",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "Property",
+                              "locator" : "90:11-90:42",
+                              "resultTypeName" : "{http://hl7.org/fhir}MedicationRequestStatus",
+                              "path" : "status",
+                              "scope" : "NoAntithromboticDischarge",
+                              "annotation" : [ ]
+                           } ]
+                        }, {
+                           "type" : "List",
+                           "locator" : "90:47-90:74",
+                           "annotation" : [ ],
+                           "resultTypeSpecifier" : {
+                              "type" : "ListTypeSpecifier",
+                              "annotation" : [ ],
+                              "elementType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}String",
+                                 "annotation" : [ ]
+                              }
+                           },
+                           "element" : [ {
+                              "type" : "Literal",
+                              "locator" : "90:49-90:59",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                              "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                              "value" : "completed",
+                              "annotation" : [ ]
+                           }, {
+                              "type" : "Literal",
+                              "locator" : "90:62-90:72",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                              "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                              "value" : "cancelled",
+                              "annotation" : [ ]
+                           } ]
+                        } ]
+                     } ]
+                  }, {
+                     "type" : "Equal",
+                     "locator" : "91:11-91:52",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}String",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}String",
+                        "annotation" : [ ]
+                     } ],
+                     "operand" : [ {
+                        "type" : "FunctionRef",
+                        "name" : "ToString",
+                        "libraryName" : "FHIRHelpers",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}MedicationRequestIntent",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Property",
+                           "locator" : "91:11-91:42",
+                           "resultTypeName" : "{http://hl7.org/fhir}MedicationRequestIntent",
+                           "path" : "intent",
+                           "scope" : "NoAntithromboticDischarge",
+                           "annotation" : [ ]
+                        } ]
+                     }, {
+                        "type" : "Literal",
+                        "locator" : "91:46-91:52",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                        "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                        "value" : "order",
+                        "annotation" : [ ]
+                     } ]
+                  } ]
+               }
+            }
+         }, {
+            "locator" : "40:1-43:101",
+            "name" : "Encounter With No Antithrombotic At Discharge",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "41:3-43:101",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "41:3-41:57",
+                  "alias" : "IschemicStrokeEncounter",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "41:3-41:33",
+                     "name" : "Ischemic Stroke Encounter",
+                     "libraryName" : "TJC",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        }
+                     }
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ {
+                  "type" : "With",
+                  "locator" : "42:18-43:101",
+                  "alias" : "NoDischargeAntithrombotic",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}MedicationRequest",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "42:23-42:61",
+                     "name" : "Antithrombotic Not Given at Discharge",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}MedicationRequest",
+                           "annotation" : [ ]
+                        }
+                     }
+                  },
+                  "suchThat" : {
+                     "type" : "In",
+                     "locator" : "43:28-43:101",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "IntervalTypeSpecifier",
+                        "annotation" : [ ],
+                        "pointType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                           "annotation" : [ ]
+                        }
+                     } ],
+                     "operand" : [ {
+                        "type" : "FunctionRef",
+                        "name" : "ToDateTime",
+                        "libraryName" : "FHIRHelpers",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}dateTime",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Property",
+                           "locator" : "43:28-43:63",
+                           "resultTypeName" : "{http://hl7.org/fhir}dateTime",
+                           "path" : "authoredOn",
+                           "scope" : "NoDischargeAntithrombotic",
+                           "annotation" : [ ]
+                        } ]
+                     }, {
+                        "type" : "FunctionRef",
+                        "name" : "ToInterval",
+                        "libraryName" : "FHIRHelpers",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Period",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Property",
+                           "locator" : "43:72-43:101",
+                           "resultTypeName" : "{http://hl7.org/fhir}Period",
+                           "path" : "period",
+                           "scope" : "IschemicStrokeEncounter",
+                           "annotation" : [ ]
+                        } ]
+                     } ]
+                  }
+               } ]
+            }
+         }, {
+            "locator" : "93:1-101:42",
+            "name" : "Pharmacological Contraindications for Antithrombotic Therapy at Discharge",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}MedicationRequest",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "94:3-101:42",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}MedicationRequest",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "94:3-94:117",
+                  "alias" : "Pharmacological",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}MedicationRequest",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "Retrieve",
+                     "locator" : "94:3-94:101",
+                     "dataType" : "{http://hl7.org/fhir}MedicationRequest",
+                     "templateId" : "http://hl7.org/fhir/StructureDefinition/MedicationRequest",
+                     "codeProperty" : "medication",
+                     "codeComparator" : "in",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}MedicationRequest",
+                           "annotation" : [ ]
+                        }
+                     },
+                     "codes" : {
+                        "type" : "ValueSetRef",
+                        "locator" : "94:39-94:100",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                        "name" : "Pharmacological Contraindications For Antithrombotic Therapy",
+                        "preserve" : true,
+                        "annotation" : [ ]
+                     },
+                     "include" : [ ],
+                     "codeFilter" : [ ],
+                     "dateFilter" : [ ],
+                     "otherFilter" : [ ]
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ ],
+               "where" : {
+                  "type" : "And",
+                  "locator" : "95:5-101:42",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                  "annotation" : [ ],
+                  "signature" : [ {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  }, {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  } ],
+                  "operand" : [ {
+                     "type" : "And",
+                     "locator" : "95:11-100:61",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ]
+                     } ],
+                     "operand" : [ {
+                        "type" : "And",
+                        "locator" : "95:11-99:7",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Not",
+                           "locator" : "95:11-95:50",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : {
+                              "type" : "IsTrue",
+                              "locator" : "95:11-95:50",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ]
+                              } ],
+                              "operand" : {
+                                 "type" : "FunctionRef",
+                                 "name" : "ToBoolean",
+                                 "libraryName" : "FHIRHelpers",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}boolean",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "operand" : [ {
+                                    "type" : "Property",
+                                    "locator" : "95:11-95:38",
+                                    "resultTypeName" : "{http://hl7.org/fhir}boolean",
+                                    "path" : "doNotPerform",
+                                    "scope" : "Pharmacological",
+                                    "annotation" : [ ]
+                                 } ]
+                              }
+                           }
+                        }, {
+                           "type" : "Exists",
+                           "locator" : "96:11-99:7",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "ListTypeSpecifier",
+                              "annotation" : [ ],
+                              "elementType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                 "annotation" : [ ]
+                              }
+                           } ],
+                           "operand" : {
+                              "type" : "Query",
+                              "locator" : "96:18-99:7",
+                              "annotation" : [ ],
+                              "resultTypeSpecifier" : {
+                                 "type" : "ListTypeSpecifier",
+                                 "annotation" : [ ],
+                                 "elementType" : {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                    "annotation" : [ ]
+                                 }
+                              },
+                              "source" : [ {
+                                 "locator" : "96:20-96:45",
+                                 "alias" : "C",
+                                 "annotation" : [ ],
+                                 "resultTypeSpecifier" : {
+                                    "type" : "ListTypeSpecifier",
+                                    "annotation" : [ ],
+                                    "elementType" : {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                       "annotation" : [ ]
+                                    }
+                                 },
+                                 "expression" : {
+                                    "type" : "Property",
+                                    "locator" : "96:20-96:43",
+                                    "path" : "category",
+                                    "scope" : "Pharmacological",
+                                    "annotation" : [ ],
+                                    "resultTypeSpecifier" : {
+                                       "type" : "ListTypeSpecifier",
+                                       "annotation" : [ ],
+                                       "elementType" : {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "annotation" : [ ]
+                                       }
+                                    }
+                                 }
+                              } ],
+                              "let" : [ ],
+                              "relationship" : [ ],
+                              "where" : {
+                                 "type" : "Or",
+                                 "locator" : "97:11-98:63",
+                                 "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ]
+                                 }, {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "operand" : [ {
+                                    "type" : "Equivalent",
+                                    "locator" : "97:17-97:64",
+                                    "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ],
+                                    "signature" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "annotation" : [ ]
+                                    } ],
+                                    "operand" : [ {
+                                       "type" : "FunctionRef",
+                                       "locator" : "97:17-97:43",
+                                       "resultTypeName" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "name" : "ToConcept",
+                                       "libraryName" : "FHIRHelpers",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : [ {
+                                          "type" : "AliasRef",
+                                          "locator" : "97:41",
+                                          "resultTypeName" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "name" : "C",
+                                          "annotation" : [ ]
+                                       } ]
+                                    }, {
+                                       "type" : "ToConcept",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{urn:hl7-org:elm-types:r1}Code",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : {
+                                          "type" : "CodeRef",
+                                          "locator" : "97:47-97:64",
+                                          "resultTypeName" : "{urn:hl7-org:elm-types:r1}Code",
+                                          "name" : "Community",
+                                          "libraryName" : "Global",
+                                          "annotation" : [ ]
+                                       }
+                                    } ]
+                                 }, {
+                                    "type" : "Equivalent",
+                                    "locator" : "98:16-98:63",
+                                    "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ],
+                                    "signature" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "annotation" : [ ]
+                                    } ],
+                                    "operand" : [ {
+                                       "type" : "FunctionRef",
+                                       "locator" : "98:16-98:42",
+                                       "resultTypeName" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "name" : "ToConcept",
+                                       "libraryName" : "FHIRHelpers",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : [ {
+                                          "type" : "AliasRef",
+                                          "locator" : "98:40",
+                                          "resultTypeName" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "name" : "C",
+                                          "annotation" : [ ]
+                                       } ]
+                                    }, {
+                                       "type" : "ToConcept",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{urn:hl7-org:elm-types:r1}Code",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : {
+                                          "type" : "CodeRef",
+                                          "locator" : "98:46-98:63",
+                                          "resultTypeName" : "{urn:hl7-org:elm-types:r1}Code",
+                                          "name" : "Discharge",
+                                          "libraryName" : "Global",
+                                          "annotation" : [ ]
+                                       }
+                                    } ]
+                                 } ]
+                              }
+                           }
+                        } ]
+                     }, {
+                        "type" : "In",
+                        "locator" : "100:11-100:61",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}String",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "ListTypeSpecifier",
+                           "annotation" : [ ],
+                           "elementType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}String",
+                              "annotation" : [ ]
+                           }
+                        } ],
+                        "operand" : [ {
+                           "type" : "FunctionRef",
+                           "name" : "ToString",
+                           "libraryName" : "FHIRHelpers",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}MedicationRequestStatus",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "Property",
+                              "locator" : "100:11-100:32",
+                              "resultTypeName" : "{http://hl7.org/fhir}MedicationRequestStatus",
+                              "path" : "status",
+                              "scope" : "Pharmacological",
+                              "annotation" : [ ]
+                           } ]
+                        }, {
+                           "type" : "List",
+                           "locator" : "100:37-100:61",
+                           "annotation" : [ ],
+                           "resultTypeSpecifier" : {
+                              "type" : "ListTypeSpecifier",
+                              "annotation" : [ ],
+                              "elementType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}String",
+                                 "annotation" : [ ]
+                              }
+                           },
+                           "element" : [ {
+                              "type" : "Literal",
+                              "locator" : "100:39-100:46",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                              "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                              "value" : "active",
+                              "annotation" : [ ]
+                           }, {
+                              "type" : "Literal",
+                              "locator" : "100:49-100:59",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                              "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                              "value" : "completed",
+                              "annotation" : [ ]
+                           } ]
+                        } ]
+                     } ]
+                  }, {
+                     "type" : "Equal",
+                     "locator" : "101:11-101:42",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}String",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}String",
+                        "annotation" : [ ]
+                     } ],
+                     "operand" : [ {
+                        "type" : "FunctionRef",
+                        "name" : "ToString",
+                        "libraryName" : "FHIRHelpers",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}MedicationRequestIntent",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Property",
+                           "locator" : "101:11-101:32",
+                           "resultTypeName" : "{http://hl7.org/fhir}MedicationRequestIntent",
+                           "path" : "intent",
+                           "scope" : "Pharmacological",
+                           "annotation" : [ ]
+                        } ]
+                     }, {
+                        "type" : "Literal",
+                        "locator" : "101:36-101:42",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                        "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                        "value" : "order",
+                        "annotation" : [ ]
+                     } ]
+                  } ]
+               }
+            }
+         }, {
+            "locator" : "45:1-48:105",
+            "name" : "Encounter With Pharmacological Contraindications for Antithrombotic Therapy at Discharge",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "46:3-48:105",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "46:3-46:57",
+                  "alias" : "IschemicStrokeEncounter",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "46:3-46:33",
+                     "name" : "Ischemic Stroke Encounter",
+                     "libraryName" : "TJC",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        }
+                     }
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ {
+                  "type" : "With",
+                  "locator" : "47:21-48:105",
+                  "alias" : "DischargePharmacological",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}MedicationRequest",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "47:26-47:100",
+                     "name" : "Pharmacological Contraindications for Antithrombotic Therapy at Discharge",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}MedicationRequest",
+                           "annotation" : [ ]
+                        }
+                     }
+                  },
+                  "suchThat" : {
+                     "type" : "In",
+                     "locator" : "48:33-48:105",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "IntervalTypeSpecifier",
+                        "annotation" : [ ],
+                        "pointType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                           "annotation" : [ ]
+                        }
+                     } ],
+                     "operand" : [ {
+                        "type" : "FunctionRef",
+                        "name" : "ToDateTime",
+                        "libraryName" : "FHIRHelpers",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}dateTime",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Property",
+                           "locator" : "48:33-48:67",
+                           "resultTypeName" : "{http://hl7.org/fhir}dateTime",
+                           "path" : "authoredOn",
+                           "scope" : "DischargePharmacological",
+                           "annotation" : [ ]
+                        } ]
+                     }, {
+                        "type" : "FunctionRef",
+                        "name" : "ToInterval",
+                        "libraryName" : "FHIRHelpers",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Period",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Property",
+                           "locator" : "48:76-48:105",
+                           "resultTypeName" : "{http://hl7.org/fhir}Period",
+                           "path" : "period",
+                           "scope" : "IschemicStrokeEncounter",
+                           "annotation" : [ ]
+                        } ]
+                     } ]
+                  }
+               } ]
+            }
+         }, {
+            "locator" : "32:1-34:114",
+            "name" : "Denominator Exceptions",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Union",
+               "locator" : "33:3-34:114",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "signature" : [ {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               }, {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               } ],
+               "operand" : [ {
+                  "type" : "ExpressionRef",
+                  "locator" : "33:3-33:49",
+                  "name" : "Encounter With No Antithrombotic At Discharge",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  }
+               }, {
+                  "type" : "ExpressionRef",
+                  "locator" : "34:25-34:114",
+                  "name" : "Encounter With Pharmacological Contraindications for Antithrombotic Therapy at Discharge",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  }
+               } ]
+            }
+         }, {
+            "locator" : "36:1-38:84",
+            "name" : "Denominator Exclusions",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Union",
+               "locator" : "37:3-38:84",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "signature" : [ {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               }, {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               } ],
+               "operand" : [ {
+                  "type" : "ExpressionRef",
+                  "locator" : "37:3-37:61",
+                  "name" : "Ischemic Stroke Encounters with Discharge Disposition",
+                  "libraryName" : "TJC",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  }
+               }, {
+                  "type" : "ExpressionRef",
+                  "locator" : "38:25-38:84",
+                  "name" : "Encounter with Comfort Measures during Hospitalization",
+                  "libraryName" : "TJC",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  }
+               } ]
+            }
+         }, {
+            "locator" : "50:1-51:50",
+            "name" : "Initial Population",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "ExpressionRef",
+               "locator" : "51:3-51:50",
+               "name" : "Encounter with Principal Diagnosis and Age",
+               "libraryName" : "TJC",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               }
+            }
+         }, {
+            "locator" : "70:1-78:41",
+            "name" : "Antithrombotic Therapy at Discharge",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}MedicationRequest",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "71:3-78:41",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}MedicationRequest",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "71:3-71:78",
+                  "alias" : "Antithrombotic",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}MedicationRequest",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "Retrieve",
+                     "locator" : "71:3-71:63",
+                     "dataType" : "{http://hl7.org/fhir}MedicationRequest",
+                     "templateId" : "http://hl7.org/fhir/StructureDefinition/MedicationRequest",
+                     "codeProperty" : "medication",
+                     "codeComparator" : "in",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}MedicationRequest",
+                           "annotation" : [ ]
+                        }
+                     },
+                     "codes" : {
+                        "type" : "ValueSetRef",
+                        "locator" : "71:39-71:62",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                        "name" : "Antithrombotic Therapy",
+                        "preserve" : true,
+                        "annotation" : [ ]
+                     },
+                     "include" : [ ],
+                     "codeFilter" : [ ],
+                     "dateFilter" : [ ],
+                     "otherFilter" : [ ]
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ ],
+               "where" : {
+                  "type" : "And",
+                  "locator" : "72:5-78:41",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                  "annotation" : [ ],
+                  "signature" : [ {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  }, {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  } ],
+                  "operand" : [ {
+                     "type" : "And",
+                     "locator" : "72:11-77:60",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ]
+                     } ],
+                     "operand" : [ {
+                        "type" : "And",
+                        "locator" : "72:11-76:7",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Not",
+                           "locator" : "72:11-72:49",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : {
+                              "type" : "IsTrue",
+                              "locator" : "72:11-72:49",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ]
+                              } ],
+                              "operand" : {
+                                 "type" : "FunctionRef",
+                                 "name" : "ToBoolean",
+                                 "libraryName" : "FHIRHelpers",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}boolean",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "operand" : [ {
+                                    "type" : "Property",
+                                    "locator" : "72:11-72:37",
+                                    "resultTypeName" : "{http://hl7.org/fhir}boolean",
+                                    "path" : "doNotPerform",
+                                    "scope" : "Antithrombotic",
+                                    "annotation" : [ ]
+                                 } ]
+                              }
+                           }
+                        }, {
+                           "type" : "Exists",
+                           "locator" : "73:11-76:7",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "ListTypeSpecifier",
+                              "annotation" : [ ],
+                              "elementType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                 "annotation" : [ ]
+                              }
+                           } ],
+                           "operand" : {
+                              "type" : "Query",
+                              "locator" : "73:18-76:7",
+                              "annotation" : [ ],
+                              "resultTypeSpecifier" : {
+                                 "type" : "ListTypeSpecifier",
+                                 "annotation" : [ ],
+                                 "elementType" : {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                    "annotation" : [ ]
+                                 }
+                              },
+                              "source" : [ {
+                                 "locator" : "73:20-73:44",
+                                 "alias" : "C",
+                                 "annotation" : [ ],
+                                 "resultTypeSpecifier" : {
+                                    "type" : "ListTypeSpecifier",
+                                    "annotation" : [ ],
+                                    "elementType" : {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                       "annotation" : [ ]
+                                    }
+                                 },
+                                 "expression" : {
+                                    "type" : "Property",
+                                    "locator" : "73:20-73:42",
+                                    "path" : "category",
+                                    "scope" : "Antithrombotic",
+                                    "annotation" : [ ],
+                                    "resultTypeSpecifier" : {
+                                       "type" : "ListTypeSpecifier",
+                                       "annotation" : [ ],
+                                       "elementType" : {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "annotation" : [ ]
+                                       }
+                                    }
+                                 }
+                              } ],
+                              "let" : [ ],
+                              "relationship" : [ ],
+                              "where" : {
+                                 "type" : "Or",
+                                 "locator" : "74:11-75:63",
+                                 "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ]
+                                 }, {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "operand" : [ {
+                                    "type" : "Equivalent",
+                                    "locator" : "74:17-74:64",
+                                    "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ],
+                                    "signature" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "annotation" : [ ]
+                                    } ],
+                                    "operand" : [ {
+                                       "type" : "FunctionRef",
+                                       "locator" : "74:17-74:43",
+                                       "resultTypeName" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "name" : "ToConcept",
+                                       "libraryName" : "FHIRHelpers",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : [ {
+                                          "type" : "AliasRef",
+                                          "locator" : "74:41",
+                                          "resultTypeName" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "name" : "C",
+                                          "annotation" : [ ]
+                                       } ]
+                                    }, {
+                                       "type" : "ToConcept",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{urn:hl7-org:elm-types:r1}Code",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : {
+                                          "type" : "CodeRef",
+                                          "locator" : "74:47-74:64",
+                                          "resultTypeName" : "{urn:hl7-org:elm-types:r1}Code",
+                                          "name" : "Community",
+                                          "libraryName" : "Global",
+                                          "annotation" : [ ]
+                                       }
+                                    } ]
+                                 }, {
+                                    "type" : "Equivalent",
+                                    "locator" : "75:16-75:63",
+                                    "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ],
+                                    "signature" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "annotation" : [ ]
+                                    } ],
+                                    "operand" : [ {
+                                       "type" : "FunctionRef",
+                                       "locator" : "75:16-75:42",
+                                       "resultTypeName" : "{urn:hl7-org:elm-types:r1}Concept",
+                                       "name" : "ToConcept",
+                                       "libraryName" : "FHIRHelpers",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : [ {
+                                          "type" : "AliasRef",
+                                          "locator" : "75:40",
+                                          "resultTypeName" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "name" : "C",
+                                          "annotation" : [ ]
+                                       } ]
+                                    }, {
+                                       "type" : "ToConcept",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{urn:hl7-org:elm-types:r1}Code",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : {
+                                          "type" : "CodeRef",
+                                          "locator" : "75:46-75:63",
+                                          "resultTypeName" : "{urn:hl7-org:elm-types:r1}Code",
+                                          "name" : "Discharge",
+                                          "libraryName" : "Global",
+                                          "annotation" : [ ]
+                                       }
+                                    } ]
+                                 } ]
+                              }
+                           }
+                        } ]
+                     }, {
+                        "type" : "In",
+                        "locator" : "77:11-77:60",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}String",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "ListTypeSpecifier",
+                           "annotation" : [ ],
+                           "elementType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}String",
+                              "annotation" : [ ]
+                           }
+                        } ],
+                        "operand" : [ {
+                           "type" : "FunctionRef",
+                           "name" : "ToString",
+                           "libraryName" : "FHIRHelpers",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}MedicationRequestStatus",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "Property",
+                              "locator" : "77:11-77:31",
+                              "resultTypeName" : "{http://hl7.org/fhir}MedicationRequestStatus",
+                              "path" : "status",
+                              "scope" : "Antithrombotic",
+                              "annotation" : [ ]
+                           } ]
+                        }, {
+                           "type" : "List",
+                           "locator" : "77:36-77:60",
+                           "annotation" : [ ],
+                           "resultTypeSpecifier" : {
+                              "type" : "ListTypeSpecifier",
+                              "annotation" : [ ],
+                              "elementType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}String",
+                                 "annotation" : [ ]
+                              }
+                           },
+                           "element" : [ {
+                              "type" : "Literal",
+                              "locator" : "77:38-77:45",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                              "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                              "value" : "active",
+                              "annotation" : [ ]
+                           }, {
+                              "type" : "Literal",
+                              "locator" : "77:48-77:58",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                              "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                              "value" : "completed",
+                              "annotation" : [ ]
+                           } ]
+                        } ]
+                     } ]
+                  }, {
+                     "type" : "Equal",
+                     "locator" : "78:11-78:41",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}String",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}String",
+                        "annotation" : [ ]
+                     } ],
+                     "operand" : [ {
+                        "type" : "FunctionRef",
+                        "name" : "ToString",
+                        "libraryName" : "FHIRHelpers",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}MedicationRequestIntent",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Property",
+                           "locator" : "78:11-78:31",
+                           "resultTypeName" : "{http://hl7.org/fhir}MedicationRequestIntent",
+                           "path" : "intent",
+                           "scope" : "Antithrombotic",
+                           "annotation" : [ ]
+                        } ]
+                     }, {
+                        "type" : "Literal",
+                        "locator" : "78:35-78:41",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                        "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                        "value" : "order",
+                        "annotation" : [ ]
+                     } ]
+                  } ]
+               }
+            }
+         }, {
+            "locator" : "53:1-56:90",
+            "name" : "Numerator",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "54:3-56:90",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "54:3-54:57",
+                  "alias" : "IschemicStrokeEncounter",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "54:3-54:33",
+                     "name" : "Ischemic Stroke Encounter",
+                     "libraryName" : "TJC",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        }
+                     }
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ {
+                  "type" : "With",
+                  "locator" : "55:7-56:90",
+                  "alias" : "DischargeAntithrombotic",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}MedicationRequest",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "55:12-55:48",
+                     "name" : "Antithrombotic Therapy at Discharge",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}MedicationRequest",
+                           "annotation" : [ ]
+                        }
+                     }
+                  },
+                  "suchThat" : {
+                     "type" : "In",
+                     "locator" : "56:19-56:90",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "IntervalTypeSpecifier",
+                        "annotation" : [ ],
+                        "pointType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                           "annotation" : [ ]
+                        }
+                     } ],
+                     "operand" : [ {
+                        "type" : "FunctionRef",
+                        "name" : "ToDateTime",
+                        "libraryName" : "FHIRHelpers",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}dateTime",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Property",
+                           "locator" : "56:19-56:52",
+                           "resultTypeName" : "{http://hl7.org/fhir}dateTime",
+                           "path" : "authoredOn",
+                           "scope" : "DischargeAntithrombotic",
+                           "annotation" : [ ]
+                        } ]
+                     }, {
+                        "type" : "FunctionRef",
+                        "name" : "ToInterval",
+                        "libraryName" : "FHIRHelpers",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Period",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Property",
+                           "locator" : "56:61-56:90",
+                           "resultTypeName" : "{http://hl7.org/fhir}Period",
+                           "path" : "period",
+                           "scope" : "IschemicStrokeEncounter",
+                           "annotation" : [ ]
+                        } ]
+                     } ]
+                  }
+               } ]
+            }
+         }, {
+            "locator" : "58:1-59:21",
+            "name" : "SDE Ethnicity",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Coding",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "ExpressionRef",
+               "locator" : "59:3-59:21",
+               "name" : "SDE Ethnicity",
+               "libraryName" : "SDE",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Coding",
+                     "annotation" : [ ]
+                  }
+               }
+            }
+         }, {
+            "locator" : "61:1-62:17",
+            "name" : "SDE Payer",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "TupleTypeSpecifier",
+                  "annotation" : [ ],
+                  "element" : [ {
+                     "name" : "code",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}CodeableConcept",
+                        "annotation" : [ ]
+                     }
+                  }, {
+                     "name" : "period",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Period",
+                        "annotation" : [ ]
+                     }
+                  } ]
+               }
+            },
+            "expression" : {
+               "type" : "ExpressionRef",
+               "locator" : "62:3-62:17",
+               "name" : "SDE Payer",
+               "libraryName" : "SDE",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "TupleTypeSpecifier",
+                     "annotation" : [ ],
+                     "element" : [ {
+                        "name" : "code",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}CodeableConcept",
+                           "annotation" : [ ]
+                        }
+                     }, {
+                        "name" : "period",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Period",
+                           "annotation" : [ ]
+                        }
+                     } ]
+                  }
+               }
+            }
+         }, {
+            "locator" : "64:1-65:16",
+            "name" : "SDE Race",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Coding",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "ExpressionRef",
+               "locator" : "65:3-65:16",
+               "name" : "SDE Race",
+               "libraryName" : "SDE",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Coding",
+                     "annotation" : [ ]
+                  }
+               }
+            }
+         }, {
+            "locator" : "67:1-68:15",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}Code",
+            "name" : "SDE Sex",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "expression" : {
+               "type" : "ExpressionRef",
+               "locator" : "68:3-68:15",
+               "resultTypeName" : "{urn:hl7-org:elm-types:r1}Code",
+               "name" : "SDE Sex",
+               "libraryName" : "SDE",
+               "annotation" : [ ]
+            }
+         } ]
+      }
+   }
+}
+

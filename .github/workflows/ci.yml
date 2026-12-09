@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Mondays 06:00 UTC: build against the latest released CQL SDK, so a release that breaks the demos shows up.
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Choose the CQL SDK version
+        id: sdk
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            latest=$(curl -s https://api.nuget.org/v3-flatcontainer/hl7.cql/index.json \
+              | python3 -c "import json,sys; print([v for v in json.load(sys.stdin)['versions'] if '-' not in v][-1])")
+            echo "args=-p:CqlSdkVersion=$latest" >> "$GITHUB_OUTPUT"
+            echo "Building against Hl7.Cql $latest"
+          else
+            echo "args=" >> "$GITHUB_OUTPUT"
+            echo "Building against the version in Directory.Packages.props"
+          fi
+
+      - name: Build
+        run: dotnet build firely-cql-sdk-demos.slnx -c Release ${{ steps.sdk.outputs.args }}
+
+      - name: Test
+        run: dotnet test firely-cql-sdk-demos.slnx -c Release --no-build
+
+      - name: Report a failure to Slack
+        if: failure() && github.event_name != 'pull_request'
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        shell: bash
+        run: |
+          if [ -z "$SLACK_WEBHOOK_URL" ]; then
+            echo "SLACK_WEBHOOK_URL is not set; skipping the Slack message."
+            exit 0
+          fi
+          run_url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          payload=$(printf '{"text":"firely-cql-sdk-demos: the %s build on %s failed. %s"}' "${{ github.event_name }}" "${{ github.ref_name }}" "$run_url")
+          curl -sS -X POST -H 'Content-type: application/json' --data "$payload" "$SLACK_WEBHOOK_URL"

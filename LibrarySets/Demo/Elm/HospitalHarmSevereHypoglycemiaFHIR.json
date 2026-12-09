@@ -1,0 +1,3499 @@
+{
+   "library" : {
+      "annotation" : [ {
+         "type" : "CqlToElmInfo",
+         "translatorVersion" : "5.0.0",
+         "translatorOptions" : "EnableLocators,EnableResultTypes",
+         "signatureLevel" : "All"
+      } ],
+      "identifier" : {
+         "id" : "HospitalHarmSevereHypoglycemiaFHIR",
+         "version" : "0.0.012"
+      },
+      "schemaIdentifier" : {
+         "id" : "urn:hl7-org:elm",
+         "version" : "r1"
+      },
+      "usings" : {
+         "def" : [ {
+            "localIdentifier" : "System",
+            "uri" : "urn:hl7-org:elm-types:r1",
+            "annotation" : [ ]
+         }, {
+            "locator" : "3:1-3:26",
+            "localIdentifier" : "FHIR",
+            "uri" : "http://hl7.org/fhir",
+            "version" : "4.0.1",
+            "annotation" : [ ]
+         } ]
+      },
+      "includes" : {
+         "def" : [ {
+            "locator" : "5:1-5:56",
+            "localIdentifier" : "FHIRHelpers",
+            "path" : "FHIRHelpers",
+            "version" : "4.0.001",
+            "annotation" : [ ]
+         }, {
+            "locator" : "6:1-6:66",
+            "localIdentifier" : "SDE",
+            "path" : "SupplementalDataElementsFHIR4",
+            "version" : "2.0.000",
+            "annotation" : [ ]
+         }, {
+            "locator" : "7:1-7:69",
+            "localIdentifier" : "Global",
+            "path" : "MATGlobalCommonFunctionsFHIR4",
+            "version" : "6.1.000",
+            "annotation" : [ ]
+         } ]
+      },
+      "parameters" : {
+         "def" : [ {
+            "locator" : "21:1-22:66",
+            "name" : "Measurement Period",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "IntervalTypeSpecifier",
+               "annotation" : [ ],
+               "pointType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                  "annotation" : [ ]
+               }
+            },
+            "default" : {
+               "type" : "Interval",
+               "locator" : "22:11-22:66",
+               "lowClosed" : true,
+               "highClosed" : false,
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "IntervalTypeSpecifier",
+                  "annotation" : [ ],
+                  "pointType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                     "annotation" : [ ]
+                  }
+               },
+               "low" : {
+                  "type" : "DateTime",
+                  "locator" : "22:20-22:41",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                  "annotation" : [ ],
+                  "signature" : [ ],
+                  "year" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "2019",
+                     "annotation" : [ ]
+                  },
+                  "month" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "1",
+                     "annotation" : [ ]
+                  },
+                  "day" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "1",
+                     "annotation" : [ ]
+                  },
+                  "hour" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  },
+                  "minute" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  },
+                  "second" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  },
+                  "millisecond" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  }
+               },
+               "high" : {
+                  "type" : "DateTime",
+                  "locator" : "22:44-22:65",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                  "annotation" : [ ],
+                  "signature" : [ ],
+                  "year" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "2020",
+                     "annotation" : [ ]
+                  },
+                  "month" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "1",
+                     "annotation" : [ ]
+                  },
+                  "day" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "1",
+                     "annotation" : [ ]
+                  },
+                  "hour" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  },
+                  "minute" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  },
+                  "second" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  },
+                  "millisecond" : {
+                     "type" : "Literal",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "0",
+                     "annotation" : [ ]
+                  }
+               }
+            },
+            "parameterTypeSpecifier" : {
+               "type" : "IntervalTypeSpecifier",
+               "locator" : "21:32-21:49",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "IntervalTypeSpecifier",
+                  "localId" : "255",
+                  "annotation" : [ ],
+                  "pointType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "localId" : "256",
+                     "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                     "annotation" : [ ]
+                  }
+               },
+               "pointType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "locator" : "21:41-21:48",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                  "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                  "annotation" : [ ]
+               }
+            }
+         } ]
+      },
+      "codeSystems" : {
+         "def" : [ {
+            "locator" : "9:1-9:38",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}CodeSystem",
+            "name" : "LOINC",
+            "id" : "http://loinc.org",
+            "accessLevel" : "Public",
+            "annotation" : [ ]
+         } ]
+      },
+      "valueSets" : {
+         "def" : [ {
+            "locator" : "11:1-11:91",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "birth date",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.560.100.4",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "12:1-12:111",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Emergency Department Visit",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.292",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "13:1-13:100",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Encounter Inpatient",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.666.5.307",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "14:1-14:98",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Glucose lab test",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1045.134",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "15:1-15:93",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Hypoglycemics",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1179.3",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "16:1-16:115",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Hypoglycemics Severe Hypoglycemia",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1196.393",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         }, {
+            "locator" : "17:1-17:102",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+            "name" : "Observation Services",
+            "id" : "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1111.143",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : [ ]
+         } ]
+      },
+      "codes" : {
+         "def" : [ {
+            "locator" : "19:1-19:62",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}Code",
+            "name" : "Birth date",
+            "id" : "21112-8",
+            "display" : "Birth date",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "codeSystem" : {
+               "locator" : "19:35-19:41",
+               "resultTypeName" : "{urn:hl7-org:elm-types:r1}CodeSystem",
+               "name" : "LOINC",
+               "annotation" : [ ]
+            }
+         } ]
+      },
+      "contexts" : {
+         "def" : [ {
+            "locator" : "24:1-24:15",
+            "name" : "Patient",
+            "annotation" : [ ]
+         } ]
+      },
+      "statements" : {
+         "def" : [ {
+            "locator" : "24:1-24:15",
+            "name" : "Patient",
+            "context" : "Patient",
+            "annotation" : [ ],
+            "expression" : {
+               "type" : "SingletonFrom",
+               "annotation" : [ ],
+               "signature" : [ ],
+               "operand" : {
+                  "type" : "Retrieve",
+                  "locator" : "24:1-24:15",
+                  "dataType" : "{http://hl7.org/fhir}Patient",
+                  "templateId" : "http://hl7.org/fhir/StructureDefinition/Patient",
+                  "annotation" : [ ],
+                  "include" : [ ],
+                  "codeFilter" : [ ],
+                  "dateFilter" : [ ],
+                  "otherFilter" : [ ]
+               }
+            }
+         }, {
+            "locator" : "26:1-27:17",
+            "name" : "SDE Payer",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "TupleTypeSpecifier",
+                  "annotation" : [ ],
+                  "element" : [ {
+                     "name" : "code",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}CodeableConcept",
+                        "annotation" : [ ]
+                     }
+                  }, {
+                     "name" : "period",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Period",
+                        "annotation" : [ ]
+                     }
+                  } ]
+               }
+            },
+            "expression" : {
+               "type" : "ExpressionRef",
+               "locator" : "27:3-27:17",
+               "name" : "SDE Payer",
+               "libraryName" : "SDE",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "TupleTypeSpecifier",
+                     "annotation" : [ ],
+                     "element" : [ {
+                        "name" : "code",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}CodeableConcept",
+                           "annotation" : [ ]
+                        }
+                     }, {
+                        "name" : "period",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Period",
+                           "annotation" : [ ]
+                        }
+                     } ]
+                  }
+               }
+            }
+         }, {
+            "locator" : "29:1-30:16",
+            "name" : "SDE Race",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Coding",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "ExpressionRef",
+               "locator" : "30:3-30:16",
+               "name" : "SDE Race",
+               "libraryName" : "SDE",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Coding",
+                     "annotation" : [ ]
+                  }
+               }
+            }
+         }, {
+            "locator" : "32:1-33:15",
+            "resultTypeName" : "{urn:hl7-org:elm-types:r1}Code",
+            "name" : "SDE Sex",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "expression" : {
+               "type" : "ExpressionRef",
+               "locator" : "33:3-33:15",
+               "resultTypeName" : "{urn:hl7-org:elm-types:r1}Code",
+               "name" : "SDE Sex",
+               "libraryName" : "SDE",
+               "annotation" : [ ]
+            }
+         }, {
+            "locator" : "38:1-41:90",
+            "name" : "Inpatient Encounter During Measurement Period",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "39:3-41:90",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "39:3-39:55",
+                  "alias" : "EncounterInpatient",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "Retrieve",
+                     "locator" : "39:3-39:36",
+                     "dataType" : "{http://hl7.org/fhir}Encounter",
+                     "templateId" : "http://hl7.org/fhir/StructureDefinition/Encounter",
+                     "codeProperty" : "type",
+                     "codeComparator" : "in",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        }
+                     },
+                     "codes" : {
+                        "type" : "ValueSetRef",
+                        "locator" : "39:15-39:35",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                        "name" : "Encounter Inpatient",
+                        "preserve" : true,
+                        "annotation" : [ ]
+                     },
+                     "include" : [ ],
+                     "codeFilter" : [ ],
+                     "dateFilter" : [ ],
+                     "otherFilter" : [ ]
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ ],
+               "where" : {
+                  "type" : "And",
+                  "locator" : "40:19-41:90",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                  "annotation" : [ ],
+                  "signature" : [ {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  }, {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  } ],
+                  "operand" : [ {
+                     "type" : "Equal",
+                     "locator" : "40:25-40:62",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}String",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}String",
+                        "annotation" : [ ]
+                     } ],
+                     "operand" : [ {
+                        "type" : "FunctionRef",
+                        "name" : "ToString",
+                        "libraryName" : "FHIRHelpers",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}EncounterStatus",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Property",
+                           "locator" : "40:25-40:49",
+                           "resultTypeName" : "{http://hl7.org/fhir}EncounterStatus",
+                           "path" : "status",
+                           "scope" : "EncounterInpatient",
+                           "annotation" : [ ]
+                        } ]
+                     }, {
+                        "type" : "Literal",
+                        "locator" : "40:53-40:62",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                        "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                        "value" : "finished",
+                        "annotation" : [ ]
+                     } ]
+                  }, {
+                     "type" : "In",
+                     "locator" : "41:33-41:90",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "IntervalTypeSpecifier",
+                        "annotation" : [ ],
+                        "pointType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                           "annotation" : [ ]
+                        }
+                     } ],
+                     "operand" : [ {
+                        "type" : "End",
+                        "locator" : "41:59-41:62",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "IntervalTypeSpecifier",
+                           "annotation" : [ ],
+                           "pointType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                              "annotation" : [ ]
+                           }
+                        } ],
+                        "operand" : {
+                           "type" : "FunctionRef",
+                           "name" : "ToInterval",
+                           "libraryName" : "FHIRHelpers",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}Period",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "Property",
+                              "locator" : "41:33-41:57",
+                              "resultTypeName" : "{http://hl7.org/fhir}Period",
+                              "path" : "period",
+                              "scope" : "EncounterInpatient",
+                              "annotation" : [ ]
+                           } ]
+                        }
+                     }, {
+                        "type" : "ParameterRef",
+                        "locator" : "41:71-41:90",
+                        "name" : "Measurement Period",
+                        "annotation" : [ ],
+                        "resultTypeSpecifier" : {
+                           "type" : "IntervalTypeSpecifier",
+                           "annotation" : [ ],
+                           "pointType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                              "annotation" : [ ]
+                           }
+                        }
+                     } ]
+                  } ]
+               }
+            }
+         }, {
+            "locator" : "46:1-48:95",
+            "name" : "Qualifying Encounter",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "47:3-48:95",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "47:3-47:68",
+                  "alias" : "InpatientEncounter",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "47:3-47:49",
+                     "name" : "Inpatient Encounter During Measurement Period",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        }
+                     }
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ ],
+               "where" : {
+                  "type" : "GreaterOrEqual",
+                  "locator" : "48:3-48:95",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                  "annotation" : [ ],
+                  "signature" : [ {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "annotation" : [ ]
+                  }, {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "annotation" : [ ]
+                  } ],
+                  "operand" : [ {
+                     "type" : "CalculateAgeAt",
+                     "locator" : "48:9-48:91",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "precision" : "Year",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                        "annotation" : [ ]
+                     } ],
+                     "operand" : [ {
+                        "type" : "ToDateTime",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}Date",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : {
+                           "type" : "Property",
+                           "path" : "birthDate.value",
+                           "annotation" : [ ],
+                           "source" : {
+                              "type" : "ExpressionRef",
+                              "name" : "Patient",
+                              "annotation" : [ ]
+                           }
+                        }
+                     }, {
+                        "type" : "Start",
+                        "locator" : "48:23-48:90",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "IntervalTypeSpecifier",
+                           "annotation" : [ ],
+                           "pointType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                              "annotation" : [ ]
+                           }
+                        } ],
+                        "operand" : {
+                           "type" : "FunctionRef",
+                           "locator" : "48:32-48:90",
+                           "name" : "HospitalizationWithObservation",
+                           "libraryName" : "Global",
+                           "annotation" : [ ],
+                           "resultTypeSpecifier" : {
+                              "type" : "IntervalTypeSpecifier",
+                              "annotation" : [ ],
+                              "pointType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                 "annotation" : [ ]
+                              }
+                           },
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}Encounter",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "AliasRef",
+                              "locator" : "48:72-48:89",
+                              "resultTypeName" : "{http://hl7.org/fhir}Encounter",
+                              "name" : "InpatientEncounter",
+                              "annotation" : [ ]
+                           } ]
+                        }
+                     } ]
+                  }, {
+                     "type" : "Literal",
+                     "locator" : "48:94-48:95",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "valueType" : "{urn:hl7-org:elm-types:r1}Integer",
+                     "value" : "18",
+                     "annotation" : [ ]
+                  } ]
+               }
+            }
+         }, {
+            "locator" : "61:1-64:45",
+            "name" : "Hypoglycemic Medication Administration",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}MedicationAdministration",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "62:3-64:45",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}MedicationAdministration",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "62:3-62:82",
+                  "alias" : "HypoMedication",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}MedicationAdministration",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "Union",
+                     "locator" : "62:3-62:67",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}MedicationAdministration",
+                           "annotation" : [ ]
+                        }
+                     },
+                     "signature" : [ {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}MedicationAdministration",
+                           "annotation" : [ ]
+                        }
+                     }, {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}MedicationAdministration",
+                           "annotation" : [ ]
+                        }
+                     } ],
+                     "operand" : [ {
+                        "type" : "Retrieve",
+                        "dataType" : "{http://hl7.org/fhir}MedicationAdministration",
+                        "templateId" : "http://hl7.org/fhir/StructureDefinition/MedicationAdministration",
+                        "codeProperty" : "medication",
+                        "codeComparator" : "in",
+                        "annotation" : [ ],
+                        "codes" : {
+                           "type" : "ValueSetRef",
+                           "locator" : "62:32-62:66",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                           "name" : "Hypoglycemics Severe Hypoglycemia",
+                           "preserve" : true,
+                           "annotation" : [ ]
+                        },
+                        "include" : [ ],
+                        "codeFilter" : [ ],
+                        "dateFilter" : [ ],
+                        "otherFilter" : [ ]
+                     }, {
+                        "type" : "Query",
+                        "locator" : "62:3-62:67",
+                        "annotation" : [ ],
+                        "resultTypeSpecifier" : {
+                           "type" : "ListTypeSpecifier",
+                           "annotation" : [ ],
+                           "elementType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}MedicationAdministration",
+                              "annotation" : [ ]
+                           }
+                        },
+                        "source" : [ {
+                           "locator" : "62:3-62:67",
+                           "alias" : "MR",
+                           "annotation" : [ ],
+                           "expression" : {
+                              "type" : "Retrieve",
+                              "dataType" : "{http://hl7.org/fhir}MedicationAdministration",
+                              "templateId" : "http://hl7.org/fhir/StructureDefinition/MedicationAdministration",
+                              "annotation" : [ ],
+                              "include" : [ ],
+                              "codeFilter" : [ ],
+                              "dateFilter" : [ ],
+                              "otherFilter" : [ ]
+                           }
+                        } ],
+                        "let" : [ ],
+                        "relationship" : [ {
+                           "type" : "With",
+                           "locator" : "62:3-62:67",
+                           "alias" : "M",
+                           "annotation" : [ ],
+                           "expression" : {
+                              "type" : "Retrieve",
+                              "dataType" : "{http://hl7.org/fhir}Medication",
+                              "templateId" : "http://hl7.org/fhir/StructureDefinition/Medication",
+                              "annotation" : [ ],
+                              "include" : [ ],
+                              "codeFilter" : [ ],
+                              "dateFilter" : [ ],
+                              "otherFilter" : [ ]
+                           },
+                           "suchThat" : {
+                              "type" : "And",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ]
+                              }, {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ]
+                              } ],
+                              "operand" : [ {
+                                 "type" : "Equal",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}String",
+                                    "annotation" : [ ]
+                                 }, {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}String",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "operand" : [ {
+                                    "type" : "FunctionRef",
+                                    "name" : "ToString",
+                                    "libraryName" : "FHIRHelpers",
+                                    "annotation" : [ ],
+                                    "signature" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}id",
+                                       "annotation" : [ ]
+                                    } ],
+                                    "operand" : [ {
+                                       "type" : "Property",
+                                       "path" : "id",
+                                       "scope" : "M",
+                                       "annotation" : [ ]
+                                    } ]
+                                 }, {
+                                    "type" : "Last",
+                                    "annotation" : [ ],
+                                    "signature" : [ {
+                                       "type" : "ListTypeSpecifier",
+                                       "annotation" : [ ],
+                                       "elementType" : {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{urn:hl7-org:elm-types:r1}String",
+                                          "annotation" : [ ]
+                                       }
+                                    } ],
+                                    "source" : {
+                                       "type" : "Split",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{urn:hl7-org:elm-types:r1}String",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{urn:hl7-org:elm-types:r1}String",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "stringToSplit" : {
+                                          "type" : "FunctionRef",
+                                          "name" : "ToString",
+                                          "libraryName" : "FHIRHelpers",
+                                          "annotation" : [ ],
+                                          "signature" : [ {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}string",
+                                             "annotation" : [ ]
+                                          } ],
+                                          "operand" : [ {
+                                             "type" : "Property",
+                                             "path" : "medication.reference",
+                                             "scope" : "MR",
+                                             "annotation" : [ ]
+                                          } ]
+                                       },
+                                       "separator" : {
+                                          "type" : "Literal",
+                                          "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                                          "value" : "/",
+                                          "annotation" : [ ]
+                                       }
+                                    }
+                                 } ]
+                              }, {
+                                 "type" : "InValueSet",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}Concept",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "code" : {
+                                    "type" : "FunctionRef",
+                                    "name" : "ToConcept",
+                                    "libraryName" : "FHIRHelpers",
+                                    "annotation" : [ ],
+                                    "signature" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                       "annotation" : [ ]
+                                    } ],
+                                    "operand" : [ {
+                                       "type" : "Property",
+                                       "path" : "code",
+                                       "scope" : "M",
+                                       "annotation" : [ ]
+                                    } ]
+                                 },
+                                 "valueset" : {
+                                    "locator" : "62:32-62:66",
+                                    "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                                    "name" : "Hypoglycemics Severe Hypoglycemia",
+                                    "preserve" : true,
+                                    "annotation" : [ ]
+                                 }
+                              } ]
+                           }
+                        } ]
+                     } ]
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ ],
+               "where" : {
+                  "type" : "And",
+                  "locator" : "63:5-64:45",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                  "annotation" : [ ],
+                  "signature" : [ {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  }, {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ]
+                  } ],
+                  "operand" : [ {
+                     "type" : "Equal",
+                     "locator" : "63:11-63:45",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}String",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}String",
+                        "annotation" : [ ]
+                     } ],
+                     "operand" : [ {
+                        "type" : "FunctionRef",
+                        "name" : "ToString",
+                        "libraryName" : "FHIRHelpers",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}MedicationAdministrationStatus",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "Property",
+                           "locator" : "63:11-63:31",
+                           "resultTypeName" : "{http://hl7.org/fhir}MedicationAdministrationStatus",
+                           "path" : "status",
+                           "scope" : "HypoMedication",
+                           "annotation" : [ ]
+                        } ]
+                     }, {
+                        "type" : "Literal",
+                        "locator" : "63:35-63:45",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                        "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                        "value" : "completed",
+                        "annotation" : [ ]
+                     } ]
+                  }, {
+                     "type" : "Not",
+                     "locator" : "64:11-64:45",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ]
+                     } ],
+                     "operand" : {
+                        "type" : "Equal",
+                        "locator" : "64:11-64:45",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}String",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}String",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "FunctionRef",
+                           "name" : "ToString",
+                           "libraryName" : "FHIRHelpers",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}MedicationAdministrationStatus",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "Property",
+                              "locator" : "64:11-64:31",
+                              "resultTypeName" : "{http://hl7.org/fhir}MedicationAdministrationStatus",
+                              "path" : "status",
+                              "scope" : "HypoMedication",
+                              "annotation" : [ ]
+                           } ]
+                        }, {
+                           "type" : "Literal",
+                           "locator" : "64:36-64:45",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                           "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                           "value" : "not-done",
+                           "annotation" : [ ]
+                        } ]
+                     }
+                  } ]
+               }
+            }
+         }, {
+            "locator" : "50:1-53:175",
+            "name" : "Qualifying Encounter with Hypoglycemic Medication Administration",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "51:3-53:175",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "51:3-51:44",
+                  "alias" : "QualifyingEncounter",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "51:3-51:24",
+                     "name" : "Qualifying Encounter",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        }
+                     }
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ {
+                  "type" : "With",
+                  "locator" : "52:28-53:175",
+                  "alias" : "HypoglycemicMedication",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}MedicationAdministration",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "52:33-52:72",
+                     "name" : "Hypoglycemic Medication Administration",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}MedicationAdministration",
+                           "annotation" : [ ]
+                        }
+                     }
+                  },
+                  "suchThat" : {
+                     "type" : "In",
+                     "locator" : "53:40-53:175",
+                     "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                     "annotation" : [ ],
+                     "signature" : [ {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                        "annotation" : [ ]
+                     }, {
+                        "type" : "IntervalTypeSpecifier",
+                        "annotation" : [ ],
+                        "pointType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                           "annotation" : [ ]
+                        }
+                     } ],
+                     "operand" : [ {
+                        "type" : "Start",
+                        "locator" : "53:102-53:107",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "IntervalTypeSpecifier",
+                           "annotation" : [ ],
+                           "pointType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                              "annotation" : [ ]
+                           }
+                        } ],
+                        "operand" : {
+                           "type" : "FunctionRef",
+                           "locator" : "53:40-53:100",
+                           "name" : "Normalize Interval",
+                           "libraryName" : "Global",
+                           "annotation" : [ ],
+                           "resultTypeSpecifier" : {
+                              "type" : "IntervalTypeSpecifier",
+                              "annotation" : [ ],
+                              "pointType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                 "annotation" : [ ]
+                              }
+                           },
+                           "signature" : [ {
+                              "type" : "ChoiceTypeSpecifier",
+                              "annotation" : [ ],
+                              "choice" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}Age",
+                                 "annotation" : [ ]
+                              }, {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}Period",
+                                 "annotation" : [ ]
+                              }, {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}Range",
+                                 "annotation" : [ ]
+                              }, {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}Timing",
+                                 "annotation" : [ ]
+                              }, {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}dateTime",
+                                 "annotation" : [ ]
+                              }, {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}instant",
+                                 "annotation" : [ ]
+                              }, {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}string",
+                                 "annotation" : [ ]
+                              } ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "Property",
+                              "locator" : "53:68-53:99",
+                              "path" : "effective",
+                              "scope" : "HypoglycemicMedication",
+                              "annotation" : [ ],
+                              "resultTypeSpecifier" : {
+                                 "type" : "ChoiceTypeSpecifier",
+                                 "annotation" : [ ],
+                                 "choice" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}Period",
+                                    "annotation" : [ ]
+                                 }, {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}dateTime",
+                                    "annotation" : [ ]
+                                 } ]
+                              }
+                           } ]
+                        }
+                     }, {
+                        "type" : "FunctionRef",
+                        "locator" : "53:116-53:175",
+                        "name" : "HospitalizationWithObservation",
+                        "libraryName" : "Global",
+                        "annotation" : [ ],
+                        "resultTypeSpecifier" : {
+                           "type" : "IntervalTypeSpecifier",
+                           "annotation" : [ ],
+                           "pointType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                              "annotation" : [ ]
+                           }
+                        },
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "AliasRef",
+                           "locator" : "53:156-53:174",
+                           "resultTypeName" : "{http://hl7.org/fhir}Encounter",
+                           "name" : "QualifyingEncounter",
+                           "annotation" : [ ]
+                        } ]
+                     } ]
+                  }
+               } ]
+            }
+         }, {
+            "locator" : "35:1-36:68",
+            "name" : "Initial Population",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "ExpressionRef",
+               "locator" : "36:3-36:68",
+               "name" : "Qualifying Encounter with Hypoglycemic Medication Administration",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               }
+            }
+         }, {
+            "locator" : "58:1-59:22",
+            "name" : "Denominator",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "ExpressionRef",
+               "locator" : "59:3-59:22",
+               "name" : "Initial Population",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               }
+            }
+         }, {
+            "locator" : "66:1-82:5",
+            "name" : "Severe Hypoglycemic Harm Event",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "Query",
+               "locator" : "67:3-82:5",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               },
+               "source" : [ {
+                  "locator" : "67:3-67:35",
+                  "alias" : "QualifyingEncounter",
+                  "annotation" : [ ],
+                  "resultTypeSpecifier" : {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Encounter",
+                        "annotation" : [ ]
+                     }
+                  },
+                  "expression" : {
+                     "type" : "ExpressionRef",
+                     "locator" : "67:3-67:15",
+                     "name" : "Denominator",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Encounter",
+                           "annotation" : [ ]
+                        }
+                     }
+                  }
+               } ],
+               "let" : [ ],
+               "relationship" : [ ],
+               "where" : {
+                  "type" : "Exists",
+                  "locator" : "68:5-82:5",
+                  "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                  "annotation" : [ ],
+                  "signature" : [ {
+                     "type" : "ListTypeSpecifier",
+                     "annotation" : [ ],
+                     "elementType" : {
+                        "type" : "NamedTypeSpecifier",
+                        "name" : "{http://hl7.org/fhir}Observation",
+                        "annotation" : [ ]
+                     }
+                  } ],
+                  "operand" : {
+                     "type" : "Query",
+                     "locator" : "68:18-82:5",
+                     "annotation" : [ ],
+                     "resultTypeSpecifier" : {
+                        "type" : "ListTypeSpecifier",
+                        "annotation" : [ ],
+                        "elementType" : {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{http://hl7.org/fhir}Observation",
+                           "annotation" : [ ]
+                        }
+                     },
+                     "source" : [ {
+                        "locator" : "68:20-68:70",
+                        "alias" : "BloodGlucoseLab",
+                        "annotation" : [ ],
+                        "resultTypeSpecifier" : {
+                           "type" : "ListTypeSpecifier",
+                           "annotation" : [ ],
+                           "elementType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}Observation",
+                              "annotation" : [ ]
+                           }
+                        },
+                        "expression" : {
+                           "type" : "Retrieve",
+                           "locator" : "68:20-68:54",
+                           "dataType" : "{http://hl7.org/fhir}Observation",
+                           "templateId" : "http://hl7.org/fhir/StructureDefinition/Observation",
+                           "codeProperty" : "code",
+                           "codeComparator" : "in",
+                           "annotation" : [ ],
+                           "resultTypeSpecifier" : {
+                              "type" : "ListTypeSpecifier",
+                              "annotation" : [ ],
+                              "elementType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}Observation",
+                                 "annotation" : [ ]
+                              }
+                           },
+                           "codes" : {
+                              "type" : "ValueSetRef",
+                              "locator" : "68:36-68:53",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                              "name" : "Glucose lab test",
+                              "preserve" : true,
+                              "annotation" : [ ]
+                           },
+                           "include" : [ ],
+                           "codeFilter" : [ ],
+                           "dateFilter" : [ ],
+                           "otherFilter" : [ ]
+                        }
+                     } ],
+                     "let" : [ ],
+                     "relationship" : [ {
+                        "type" : "With",
+                        "locator" : "69:9-73:152",
+                        "alias" : "HypoglycemicMeds",
+                        "annotation" : [ ],
+                        "resultTypeSpecifier" : {
+                           "type" : "ListTypeSpecifier",
+                           "annotation" : [ ],
+                           "elementType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}MedicationAdministration",
+                              "annotation" : [ ]
+                           }
+                        },
+                        "expression" : {
+                           "type" : "ExpressionRef",
+                           "locator" : "69:14-69:53",
+                           "name" : "Hypoglycemic Medication Administration",
+                           "annotation" : [ ],
+                           "resultTypeSpecifier" : {
+                              "type" : "ListTypeSpecifier",
+                              "annotation" : [ ],
+                              "elementType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}MedicationAdministration",
+                                 "annotation" : [ ]
+                              }
+                           }
+                        },
+                        "suchThat" : {
+                           "type" : "And",
+                           "locator" : "70:21-73:152",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ]
+                           }, {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "And",
+                              "locator" : "70:21-72:53",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ]
+                              }, {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ]
+                              } ],
+                              "operand" : [ {
+                                 "type" : "And",
+                                 "locator" : "70:21-71:48",
+                                 "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ]
+                                 }, {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "operand" : [ {
+                                    "type" : "And",
+                                    "locator" : "70:21-70:182",
+                                    "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ],
+                                    "signature" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                       "annotation" : [ ]
+                                    } ],
+                                    "operand" : [ {
+                                       "type" : "In",
+                                       "locator" : "70:87-70:102",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "IntervalTypeSpecifier",
+                                          "annotation" : [ ],
+                                          "pointType" : {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                             "annotation" : [ ]
+                                          }
+                                       } ],
+                                       "operand" : [ {
+                                          "type" : "Start",
+                                          "locator" : "70:80-70:85",
+                                          "annotation" : [ ],
+                                          "signature" : [ {
+                                             "type" : "IntervalTypeSpecifier",
+                                             "annotation" : [ ],
+                                             "pointType" : {
+                                                "type" : "NamedTypeSpecifier",
+                                                "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                "annotation" : [ ]
+                                             }
+                                          } ],
+                                          "operand" : {
+                                             "type" : "FunctionRef",
+                                             "locator" : "70:21-70:78",
+                                             "name" : "Normalize Interval",
+                                             "libraryName" : "Global",
+                                             "annotation" : [ ],
+                                             "resultTypeSpecifier" : {
+                                                "type" : "IntervalTypeSpecifier",
+                                                "annotation" : [ ],
+                                                "pointType" : {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                   "annotation" : [ ]
+                                                }
+                                             },
+                                             "signature" : [ {
+                                                "type" : "ChoiceTypeSpecifier",
+                                                "annotation" : [ ],
+                                                "choice" : [ {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{http://hl7.org/fhir}Age",
+                                                   "annotation" : [ ]
+                                                }, {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{http://hl7.org/fhir}Period",
+                                                   "annotation" : [ ]
+                                                }, {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{http://hl7.org/fhir}Range",
+                                                   "annotation" : [ ]
+                                                }, {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{http://hl7.org/fhir}Timing",
+                                                   "annotation" : [ ]
+                                                }, {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{http://hl7.org/fhir}dateTime",
+                                                   "annotation" : [ ]
+                                                }, {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{http://hl7.org/fhir}instant",
+                                                   "annotation" : [ ]
+                                                }, {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{http://hl7.org/fhir}string",
+                                                   "annotation" : [ ]
+                                                } ]
+                                             } ],
+                                             "operand" : [ {
+                                                "type" : "Property",
+                                                "locator" : "70:51-70:76",
+                                                "path" : "effective",
+                                                "scope" : "HypoglycemicMeds",
+                                                "annotation" : [ ],
+                                                "resultTypeSpecifier" : {
+                                                   "type" : "ChoiceTypeSpecifier",
+                                                   "annotation" : [ ],
+                                                   "choice" : [ {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}Period",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}dateTime",
+                                                      "annotation" : [ ]
+                                                   } ]
+                                                }
+                                             } ]
+                                          }
+                                       }, {
+                                          "type" : "Interval",
+                                          "locator" : "70:87-70:102",
+                                          "lowClosed" : true,
+                                          "highClosed" : true,
+                                          "annotation" : [ ],
+                                          "resultTypeSpecifier" : {
+                                             "type" : "IntervalTypeSpecifier",
+                                             "annotation" : [ ],
+                                             "pointType" : {
+                                                "type" : "NamedTypeSpecifier",
+                                                "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                "annotation" : [ ]
+                                             }
+                                          },
+                                          "low" : {
+                                             "type" : "Subtract",
+                                             "locator" : "70:117-70:182",
+                                             "annotation" : [ ],
+                                             "signature" : [ {
+                                                "type" : "NamedTypeSpecifier",
+                                                "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                "annotation" : [ ]
+                                             }, {
+                                                "type" : "NamedTypeSpecifier",
+                                                "name" : "{urn:hl7-org:elm-types:r1}Quantity",
+                                                "annotation" : [ ]
+                                             } ],
+                                             "operand" : [ {
+                                                "type" : "Start",
+                                                "locator" : "70:117-70:182",
+                                                "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                "annotation" : [ ],
+                                                "signature" : [ {
+                                                   "type" : "IntervalTypeSpecifier",
+                                                   "annotation" : [ ],
+                                                   "pointType" : {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                      "annotation" : [ ]
+                                                   }
+                                                } ],
+                                                "operand" : {
+                                                   "type" : "FunctionRef",
+                                                   "locator" : "70:126-70:182",
+                                                   "name" : "Normalize Interval",
+                                                   "libraryName" : "Global",
+                                                   "annotation" : [ ],
+                                                   "resultTypeSpecifier" : {
+                                                      "type" : "IntervalTypeSpecifier",
+                                                      "annotation" : [ ],
+                                                      "pointType" : {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                         "annotation" : [ ]
+                                                      }
+                                                   },
+                                                   "signature" : [ {
+                                                      "type" : "ChoiceTypeSpecifier",
+                                                      "annotation" : [ ],
+                                                      "choice" : [ {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Age",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Period",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Range",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Timing",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}dateTime",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}instant",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}string",
+                                                         "annotation" : [ ]
+                                                      } ]
+                                                   } ],
+                                                   "operand" : [ {
+                                                      "type" : "Property",
+                                                      "locator" : "70:156-70:180",
+                                                      "path" : "effective",
+                                                      "scope" : "BloodGlucoseLab",
+                                                      "annotation" : [ ],
+                                                      "resultTypeSpecifier" : {
+                                                         "type" : "ChoiceTypeSpecifier",
+                                                         "annotation" : [ ],
+                                                         "choice" : [ {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}Period",
+                                                            "annotation" : [ ]
+                                                         }, {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}Timing",
+                                                            "annotation" : [ ]
+                                                         }, {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}dateTime",
+                                                            "annotation" : [ ]
+                                                         }, {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}instant",
+                                                            "annotation" : [ ]
+                                                         } ]
+                                                      }
+                                                   } ]
+                                                }
+                                             }, {
+                                                "type" : "Quantity",
+                                                "locator" : "70:87-70:94",
+                                                "resultTypeName" : "{urn:hl7-org:elm-types:r1}Quantity",
+                                                "value" : 24,
+                                                "unit" : "hours",
+                                                "annotation" : [ ]
+                                             } ]
+                                          },
+                                          "high" : {
+                                             "type" : "Start",
+                                             "locator" : "70:117-70:182",
+                                             "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                             "annotation" : [ ],
+                                             "signature" : [ {
+                                                "type" : "IntervalTypeSpecifier",
+                                                "annotation" : [ ],
+                                                "pointType" : {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                   "annotation" : [ ]
+                                                }
+                                             } ],
+                                             "operand" : {
+                                                "type" : "FunctionRef",
+                                                "locator" : "70:126-70:182",
+                                                "name" : "Normalize Interval",
+                                                "libraryName" : "Global",
+                                                "annotation" : [ ],
+                                                "resultTypeSpecifier" : {
+                                                   "type" : "IntervalTypeSpecifier",
+                                                   "annotation" : [ ],
+                                                   "pointType" : {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                      "annotation" : [ ]
+                                                   }
+                                                },
+                                                "signature" : [ {
+                                                   "type" : "ChoiceTypeSpecifier",
+                                                   "annotation" : [ ],
+                                                   "choice" : [ {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}Age",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}Period",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}Range",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}Timing",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}dateTime",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}instant",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}string",
+                                                      "annotation" : [ ]
+                                                   } ]
+                                                } ],
+                                                "operand" : [ {
+                                                   "type" : "Property",
+                                                   "locator" : "70:156-70:180",
+                                                   "path" : "effective",
+                                                   "scope" : "BloodGlucoseLab",
+                                                   "annotation" : [ ],
+                                                   "resultTypeSpecifier" : {
+                                                      "type" : "ChoiceTypeSpecifier",
+                                                      "annotation" : [ ],
+                                                      "choice" : [ {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Period",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Timing",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}dateTime",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}instant",
+                                                         "annotation" : [ ]
+                                                      } ]
+                                                   }
+                                                } ]
+                                             }
+                                          }
+                                       } ]
+                                    }, {
+                                       "type" : "Not",
+                                       "locator" : "70:87-70:102",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : {
+                                          "type" : "IsNull",
+                                          "locator" : "70:87-70:102",
+                                          "annotation" : [ ],
+                                          "signature" : [ {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{urn:hl7-org:elm-types:r1}Any",
+                                             "annotation" : [ ]
+                                          } ],
+                                          "operand" : {
+                                             "type" : "Start",
+                                             "locator" : "70:117-70:182",
+                                             "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                             "annotation" : [ ],
+                                             "signature" : [ {
+                                                "type" : "IntervalTypeSpecifier",
+                                                "annotation" : [ ],
+                                                "pointType" : {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                   "annotation" : [ ]
+                                                }
+                                             } ],
+                                             "operand" : {
+                                                "type" : "FunctionRef",
+                                                "locator" : "70:126-70:182",
+                                                "name" : "Normalize Interval",
+                                                "libraryName" : "Global",
+                                                "annotation" : [ ],
+                                                "resultTypeSpecifier" : {
+                                                   "type" : "IntervalTypeSpecifier",
+                                                   "annotation" : [ ],
+                                                   "pointType" : {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                      "annotation" : [ ]
+                                                   }
+                                                },
+                                                "signature" : [ {
+                                                   "type" : "ChoiceTypeSpecifier",
+                                                   "annotation" : [ ],
+                                                   "choice" : [ {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}Age",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}Period",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}Range",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}Timing",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}dateTime",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}instant",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}string",
+                                                      "annotation" : [ ]
+                                                   } ]
+                                                } ],
+                                                "operand" : [ {
+                                                   "type" : "Property",
+                                                   "locator" : "70:156-70:180",
+                                                   "path" : "effective",
+                                                   "scope" : "BloodGlucoseLab",
+                                                   "annotation" : [ ],
+                                                   "resultTypeSpecifier" : {
+                                                      "type" : "ChoiceTypeSpecifier",
+                                                      "annotation" : [ ],
+                                                      "choice" : [ {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Period",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Timing",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}dateTime",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}instant",
+                                                         "annotation" : [ ]
+                                                      } ]
+                                                   }
+                                                } ]
+                                             }
+                                          }
+                                       }
+                                    } ]
+                                 }, {
+                                    "type" : "Equal",
+                                    "locator" : "71:17-71:48",
+                                    "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ],
+                                    "signature" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}String",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}String",
+                                       "annotation" : [ ]
+                                    } ],
+                                    "operand" : [ {
+                                       "type" : "FunctionRef",
+                                       "name" : "ToString",
+                                       "libraryName" : "FHIRHelpers",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}ObservationStatus",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : [ {
+                                          "type" : "Property",
+                                          "locator" : "71:17-71:38",
+                                          "resultTypeName" : "{http://hl7.org/fhir}ObservationStatus",
+                                          "path" : "status",
+                                          "scope" : "BloodGlucoseLab",
+                                          "annotation" : [ ]
+                                       } ]
+                                    }, {
+                                       "type" : "Literal",
+                                       "locator" : "71:42-71:48",
+                                       "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                                       "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                                       "value" : "final",
+                                       "annotation" : [ ]
+                                    } ]
+                                 } ]
+                              }, {
+                                 "type" : "Not",
+                                 "locator" : "72:17-72:53",
+                                 "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "operand" : {
+                                    "type" : "Equal",
+                                    "locator" : "72:17-72:53",
+                                    "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ],
+                                    "signature" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}String",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}String",
+                                       "annotation" : [ ]
+                                    } ],
+                                    "operand" : [ {
+                                       "type" : "FunctionRef",
+                                       "name" : "ToString",
+                                       "libraryName" : "FHIRHelpers",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}ObservationStatus",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : [ {
+                                          "type" : "Property",
+                                          "locator" : "72:17-72:38",
+                                          "resultTypeName" : "{http://hl7.org/fhir}ObservationStatus",
+                                          "path" : "status",
+                                          "scope" : "BloodGlucoseLab",
+                                          "annotation" : [ ]
+                                       } ]
+                                    }, {
+                                       "type" : "Literal",
+                                       "locator" : "72:43-72:53",
+                                       "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                                       "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                                       "value" : "cancelled",
+                                       "annotation" : [ ]
+                                    } ]
+                                 }
+                              } ]
+                           }, {
+                              "type" : "In",
+                              "locator" : "73:17-73:152",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                 "annotation" : [ ]
+                              }, {
+                                 "type" : "IntervalTypeSpecifier",
+                                 "annotation" : [ ],
+                                 "pointType" : {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                    "annotation" : [ ]
+                                 }
+                              } ],
+                              "operand" : [ {
+                                 "type" : "Start",
+                                 "locator" : "73:76-73:81",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "IntervalTypeSpecifier",
+                                    "annotation" : [ ],
+                                    "pointType" : {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                       "annotation" : [ ]
+                                    }
+                                 } ],
+                                 "operand" : {
+                                    "type" : "FunctionRef",
+                                    "locator" : "73:17-73:74",
+                                    "name" : "Normalize Interval",
+                                    "libraryName" : "Global",
+                                    "annotation" : [ ],
+                                    "resultTypeSpecifier" : {
+                                       "type" : "IntervalTypeSpecifier",
+                                       "annotation" : [ ],
+                                       "pointType" : {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                          "annotation" : [ ]
+                                       }
+                                    },
+                                    "signature" : [ {
+                                       "type" : "ChoiceTypeSpecifier",
+                                       "annotation" : [ ],
+                                       "choice" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}Age",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}Period",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}Range",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}Timing",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}dateTime",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}instant",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}string",
+                                          "annotation" : [ ]
+                                       } ]
+                                    } ],
+                                    "operand" : [ {
+                                       "type" : "Property",
+                                       "locator" : "73:47-73:72",
+                                       "path" : "effective",
+                                       "scope" : "HypoglycemicMeds",
+                                       "annotation" : [ ],
+                                       "resultTypeSpecifier" : {
+                                          "type" : "ChoiceTypeSpecifier",
+                                          "annotation" : [ ],
+                                          "choice" : [ {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}Period",
+                                             "annotation" : [ ]
+                                          }, {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}dateTime",
+                                             "annotation" : [ ]
+                                          } ]
+                                       }
+                                    } ]
+                                 }
+                              }, {
+                                 "type" : "FunctionRef",
+                                 "locator" : "73:90-73:152",
+                                 "name" : "HospitalizationWithObservation",
+                                 "libraryName" : "Global",
+                                 "annotation" : [ ],
+                                 "resultTypeSpecifier" : {
+                                    "type" : "IntervalTypeSpecifier",
+                                    "annotation" : [ ],
+                                    "pointType" : {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                       "annotation" : [ ]
+                                    }
+                                 },
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}Encounter",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "operand" : [ {
+                                    "type" : "AliasRef",
+                                    "locator" : "73:132-73:150",
+                                    "resultTypeName" : "{http://hl7.org/fhir}Encounter",
+                                    "name" : "QualifyingEncounter",
+                                    "annotation" : [ ]
+                                 } ]
+                              } ]
+                           } ]
+                        }
+                     }, {
+                        "type" : "Without",
+                        "locator" : "74:9-79:58",
+                        "alias" : "FollowupBloodGlucoseLab",
+                        "annotation" : [ ],
+                        "resultTypeSpecifier" : {
+                           "type" : "ListTypeSpecifier",
+                           "annotation" : [ ],
+                           "elementType" : {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{http://hl7.org/fhir}Observation",
+                              "annotation" : [ ]
+                           }
+                        },
+                        "expression" : {
+                           "type" : "Retrieve",
+                           "locator" : "74:17-74:51",
+                           "dataType" : "{http://hl7.org/fhir}Observation",
+                           "templateId" : "http://hl7.org/fhir/StructureDefinition/Observation",
+                           "codeProperty" : "code",
+                           "codeComparator" : "in",
+                           "annotation" : [ ],
+                           "resultTypeSpecifier" : {
+                              "type" : "ListTypeSpecifier",
+                              "annotation" : [ ],
+                              "elementType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}Observation",
+                                 "annotation" : [ ]
+                              }
+                           },
+                           "codes" : {
+                              "type" : "ValueSetRef",
+                              "locator" : "74:33-74:50",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}ValueSet",
+                              "name" : "Glucose lab test",
+                              "preserve" : true,
+                              "annotation" : [ ]
+                           },
+                           "include" : [ ],
+                           "codeFilter" : [ ],
+                           "dateFilter" : [ ],
+                           "otherFilter" : [ ]
+                        },
+                        "suchThat" : {
+                           "type" : "And",
+                           "locator" : "75:21-79:58",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ]
+                           }, {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "And",
+                              "locator" : "75:21-78:61",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ]
+                              }, {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ]
+                              } ],
+                              "operand" : [ {
+                                 "type" : "And",
+                                 "locator" : "75:21-77:56",
+                                 "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ]
+                                 }, {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "operand" : [ {
+                                    "type" : "And",
+                                    "locator" : "75:21-76:179",
+                                    "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ],
+                                    "signature" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                       "annotation" : [ ]
+                                    } ],
+                                    "operand" : [ {
+                                       "type" : "In",
+                                       "locator" : "75:21-75:163",
+                                       "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "IntervalTypeSpecifier",
+                                          "annotation" : [ ],
+                                          "pointType" : {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                             "annotation" : [ ]
+                                          }
+                                       } ],
+                                       "operand" : [ {
+                                          "type" : "Start",
+                                          "locator" : "75:87-75:92",
+                                          "annotation" : [ ],
+                                          "signature" : [ {
+                                             "type" : "IntervalTypeSpecifier",
+                                             "annotation" : [ ],
+                                             "pointType" : {
+                                                "type" : "NamedTypeSpecifier",
+                                                "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                "annotation" : [ ]
+                                             }
+                                          } ],
+                                          "operand" : {
+                                             "type" : "FunctionRef",
+                                             "locator" : "75:21-75:85",
+                                             "name" : "Normalize Interval",
+                                             "libraryName" : "Global",
+                                             "annotation" : [ ],
+                                             "resultTypeSpecifier" : {
+                                                "type" : "IntervalTypeSpecifier",
+                                                "annotation" : [ ],
+                                                "pointType" : {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                   "annotation" : [ ]
+                                                }
+                                             },
+                                             "signature" : [ {
+                                                "type" : "ChoiceTypeSpecifier",
+                                                "annotation" : [ ],
+                                                "choice" : [ {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{http://hl7.org/fhir}Age",
+                                                   "annotation" : [ ]
+                                                }, {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{http://hl7.org/fhir}Period",
+                                                   "annotation" : [ ]
+                                                }, {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{http://hl7.org/fhir}Range",
+                                                   "annotation" : [ ]
+                                                }, {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{http://hl7.org/fhir}Timing",
+                                                   "annotation" : [ ]
+                                                }, {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{http://hl7.org/fhir}dateTime",
+                                                   "annotation" : [ ]
+                                                }, {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{http://hl7.org/fhir}instant",
+                                                   "annotation" : [ ]
+                                                }, {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{http://hl7.org/fhir}string",
+                                                   "annotation" : [ ]
+                                                } ]
+                                             } ],
+                                             "operand" : [ {
+                                                "type" : "Property",
+                                                "locator" : "75:51-75:83",
+                                                "path" : "effective",
+                                                "scope" : "FollowupBloodGlucoseLab",
+                                                "annotation" : [ ],
+                                                "resultTypeSpecifier" : {
+                                                   "type" : "ChoiceTypeSpecifier",
+                                                   "annotation" : [ ],
+                                                   "choice" : [ {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}Period",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}Timing",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}dateTime",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}instant",
+                                                      "annotation" : [ ]
+                                                   } ]
+                                                }
+                                             } ]
+                                          }
+                                       }, {
+                                          "type" : "FunctionRef",
+                                          "locator" : "75:101-75:163",
+                                          "name" : "HospitalizationWithObservation",
+                                          "libraryName" : "Global",
+                                          "annotation" : [ ],
+                                          "resultTypeSpecifier" : {
+                                             "type" : "IntervalTypeSpecifier",
+                                             "annotation" : [ ],
+                                             "pointType" : {
+                                                "type" : "NamedTypeSpecifier",
+                                                "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                "annotation" : [ ]
+                                             }
+                                          },
+                                          "signature" : [ {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}Encounter",
+                                             "annotation" : [ ]
+                                          } ],
+                                          "operand" : [ {
+                                             "type" : "AliasRef",
+                                             "locator" : "75:143-75:161",
+                                             "resultTypeName" : "{http://hl7.org/fhir}Encounter",
+                                             "name" : "QualifyingEncounter",
+                                             "annotation" : [ ]
+                                          } ]
+                                       } ]
+                                    }, {
+                                       "type" : "And",
+                                       "locator" : "76:17-76:179",
+                                       "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : [ {
+                                          "type" : "In",
+                                          "locator" : "76:90-76:106",
+                                          "annotation" : [ ],
+                                          "signature" : [ {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                             "annotation" : [ ]
+                                          }, {
+                                             "type" : "IntervalTypeSpecifier",
+                                             "annotation" : [ ],
+                                             "pointType" : {
+                                                "type" : "NamedTypeSpecifier",
+                                                "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                "annotation" : [ ]
+                                             }
+                                          } ],
+                                          "operand" : [ {
+                                             "type" : "Start",
+                                             "locator" : "76:83-76:88",
+                                             "annotation" : [ ],
+                                             "signature" : [ {
+                                                "type" : "IntervalTypeSpecifier",
+                                                "annotation" : [ ],
+                                                "pointType" : {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                   "annotation" : [ ]
+                                                }
+                                             } ],
+                                             "operand" : {
+                                                "type" : "FunctionRef",
+                                                "locator" : "76:17-76:81",
+                                                "name" : "Normalize Interval",
+                                                "libraryName" : "Global",
+                                                "annotation" : [ ],
+                                                "resultTypeSpecifier" : {
+                                                   "type" : "IntervalTypeSpecifier",
+                                                   "annotation" : [ ],
+                                                   "pointType" : {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                      "annotation" : [ ]
+                                                   }
+                                                },
+                                                "signature" : [ {
+                                                   "type" : "ChoiceTypeSpecifier",
+                                                   "annotation" : [ ],
+                                                   "choice" : [ {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}Age",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}Period",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}Range",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}Timing",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}dateTime",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}instant",
+                                                      "annotation" : [ ]
+                                                   }, {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{http://hl7.org/fhir}string",
+                                                      "annotation" : [ ]
+                                                   } ]
+                                                } ],
+                                                "operand" : [ {
+                                                   "type" : "Property",
+                                                   "locator" : "76:47-76:79",
+                                                   "path" : "effective",
+                                                   "scope" : "FollowupBloodGlucoseLab",
+                                                   "annotation" : [ ],
+                                                   "resultTypeSpecifier" : {
+                                                      "type" : "ChoiceTypeSpecifier",
+                                                      "annotation" : [ ],
+                                                      "choice" : [ {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Period",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Timing",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}dateTime",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}instant",
+                                                         "annotation" : [ ]
+                                                      } ]
+                                                   }
+                                                } ]
+                                             }
+                                          }, {
+                                             "type" : "Interval",
+                                             "locator" : "76:90-76:106",
+                                             "lowClosed" : false,
+                                             "highClosed" : true,
+                                             "annotation" : [ ],
+                                             "resultTypeSpecifier" : {
+                                                "type" : "IntervalTypeSpecifier",
+                                                "annotation" : [ ],
+                                                "pointType" : {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                   "annotation" : [ ]
+                                                }
+                                             },
+                                             "low" : {
+                                                "type" : "Start",
+                                                "locator" : "76:114-76:179",
+                                                "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                "annotation" : [ ],
+                                                "signature" : [ {
+                                                   "type" : "IntervalTypeSpecifier",
+                                                   "annotation" : [ ],
+                                                   "pointType" : {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                      "annotation" : [ ]
+                                                   }
+                                                } ],
+                                                "operand" : {
+                                                   "type" : "FunctionRef",
+                                                   "locator" : "76:123-76:179",
+                                                   "name" : "Normalize Interval",
+                                                   "libraryName" : "Global",
+                                                   "annotation" : [ ],
+                                                   "resultTypeSpecifier" : {
+                                                      "type" : "IntervalTypeSpecifier",
+                                                      "annotation" : [ ],
+                                                      "pointType" : {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                         "annotation" : [ ]
+                                                      }
+                                                   },
+                                                   "signature" : [ {
+                                                      "type" : "ChoiceTypeSpecifier",
+                                                      "annotation" : [ ],
+                                                      "choice" : [ {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Age",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Period",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Range",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Timing",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}dateTime",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}instant",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}string",
+                                                         "annotation" : [ ]
+                                                      } ]
+                                                   } ],
+                                                   "operand" : [ {
+                                                      "type" : "Property",
+                                                      "locator" : "76:153-76:177",
+                                                      "path" : "effective",
+                                                      "scope" : "BloodGlucoseLab",
+                                                      "annotation" : [ ],
+                                                      "resultTypeSpecifier" : {
+                                                         "type" : "ChoiceTypeSpecifier",
+                                                         "annotation" : [ ],
+                                                         "choice" : [ {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}Period",
+                                                            "annotation" : [ ]
+                                                         }, {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}Timing",
+                                                            "annotation" : [ ]
+                                                         }, {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}dateTime",
+                                                            "annotation" : [ ]
+                                                         }, {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}instant",
+                                                            "annotation" : [ ]
+                                                         } ]
+                                                      }
+                                                   } ]
+                                                }
+                                             },
+                                             "high" : {
+                                                "type" : "Add",
+                                                "locator" : "76:114-76:179",
+                                                "annotation" : [ ],
+                                                "signature" : [ {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                   "annotation" : [ ]
+                                                }, {
+                                                   "type" : "NamedTypeSpecifier",
+                                                   "name" : "{urn:hl7-org:elm-types:r1}Quantity",
+                                                   "annotation" : [ ]
+                                                } ],
+                                                "operand" : [ {
+                                                   "type" : "Start",
+                                                   "locator" : "76:114-76:179",
+                                                   "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                   "annotation" : [ ],
+                                                   "signature" : [ {
+                                                      "type" : "IntervalTypeSpecifier",
+                                                      "annotation" : [ ],
+                                                      "pointType" : {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                         "annotation" : [ ]
+                                                      }
+                                                   } ],
+                                                   "operand" : {
+                                                      "type" : "FunctionRef",
+                                                      "locator" : "76:123-76:179",
+                                                      "name" : "Normalize Interval",
+                                                      "libraryName" : "Global",
+                                                      "annotation" : [ ],
+                                                      "resultTypeSpecifier" : {
+                                                         "type" : "IntervalTypeSpecifier",
+                                                         "annotation" : [ ],
+                                                         "pointType" : {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                            "annotation" : [ ]
+                                                         }
+                                                      },
+                                                      "signature" : [ {
+                                                         "type" : "ChoiceTypeSpecifier",
+                                                         "annotation" : [ ],
+                                                         "choice" : [ {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}Age",
+                                                            "annotation" : [ ]
+                                                         }, {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}Period",
+                                                            "annotation" : [ ]
+                                                         }, {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}Range",
+                                                            "annotation" : [ ]
+                                                         }, {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}Timing",
+                                                            "annotation" : [ ]
+                                                         }, {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}dateTime",
+                                                            "annotation" : [ ]
+                                                         }, {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}instant",
+                                                            "annotation" : [ ]
+                                                         }, {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}string",
+                                                            "annotation" : [ ]
+                                                         } ]
+                                                      } ],
+                                                      "operand" : [ {
+                                                         "type" : "Property",
+                                                         "locator" : "76:153-76:177",
+                                                         "path" : "effective",
+                                                         "scope" : "BloodGlucoseLab",
+                                                         "annotation" : [ ],
+                                                         "resultTypeSpecifier" : {
+                                                            "type" : "ChoiceTypeSpecifier",
+                                                            "annotation" : [ ],
+                                                            "choice" : [ {
+                                                               "type" : "NamedTypeSpecifier",
+                                                               "name" : "{http://hl7.org/fhir}Period",
+                                                               "annotation" : [ ]
+                                                            }, {
+                                                               "type" : "NamedTypeSpecifier",
+                                                               "name" : "{http://hl7.org/fhir}Timing",
+                                                               "annotation" : [ ]
+                                                            }, {
+                                                               "type" : "NamedTypeSpecifier",
+                                                               "name" : "{http://hl7.org/fhir}dateTime",
+                                                               "annotation" : [ ]
+                                                            }, {
+                                                               "type" : "NamedTypeSpecifier",
+                                                               "name" : "{http://hl7.org/fhir}instant",
+                                                               "annotation" : [ ]
+                                                            } ]
+                                                         }
+                                                      } ]
+                                                   }
+                                                }, {
+                                                   "type" : "Quantity",
+                                                   "locator" : "76:90-76:98",
+                                                   "resultTypeName" : "{urn:hl7-org:elm-types:r1}Quantity",
+                                                   "value" : 5,
+                                                   "unit" : "minutes",
+                                                   "annotation" : [ ]
+                                                } ]
+                                             }
+                                          } ]
+                                       }, {
+                                          "type" : "Not",
+                                          "locator" : "76:90-76:106",
+                                          "annotation" : [ ],
+                                          "signature" : [ {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                             "annotation" : [ ]
+                                          } ],
+                                          "operand" : {
+                                             "type" : "IsNull",
+                                             "locator" : "76:90-76:106",
+                                             "annotation" : [ ],
+                                             "signature" : [ {
+                                                "type" : "NamedTypeSpecifier",
+                                                "name" : "{urn:hl7-org:elm-types:r1}Any",
+                                                "annotation" : [ ]
+                                             } ],
+                                             "operand" : {
+                                                "type" : "Start",
+                                                "locator" : "76:114-76:179",
+                                                "resultTypeName" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                "annotation" : [ ],
+                                                "signature" : [ {
+                                                   "type" : "IntervalTypeSpecifier",
+                                                   "annotation" : [ ],
+                                                   "pointType" : {
+                                                      "type" : "NamedTypeSpecifier",
+                                                      "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                      "annotation" : [ ]
+                                                   }
+                                                } ],
+                                                "operand" : {
+                                                   "type" : "FunctionRef",
+                                                   "locator" : "76:123-76:179",
+                                                   "name" : "Normalize Interval",
+                                                   "libraryName" : "Global",
+                                                   "annotation" : [ ],
+                                                   "resultTypeSpecifier" : {
+                                                      "type" : "IntervalTypeSpecifier",
+                                                      "annotation" : [ ],
+                                                      "pointType" : {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                                         "annotation" : [ ]
+                                                      }
+                                                   },
+                                                   "signature" : [ {
+                                                      "type" : "ChoiceTypeSpecifier",
+                                                      "annotation" : [ ],
+                                                      "choice" : [ {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Age",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Period",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Range",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}Timing",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}dateTime",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}instant",
+                                                         "annotation" : [ ]
+                                                      }, {
+                                                         "type" : "NamedTypeSpecifier",
+                                                         "name" : "{http://hl7.org/fhir}string",
+                                                         "annotation" : [ ]
+                                                      } ]
+                                                   } ],
+                                                   "operand" : [ {
+                                                      "type" : "Property",
+                                                      "locator" : "76:153-76:177",
+                                                      "path" : "effective",
+                                                      "scope" : "BloodGlucoseLab",
+                                                      "annotation" : [ ],
+                                                      "resultTypeSpecifier" : {
+                                                         "type" : "ChoiceTypeSpecifier",
+                                                         "annotation" : [ ],
+                                                         "choice" : [ {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}Period",
+                                                            "annotation" : [ ]
+                                                         }, {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}Timing",
+                                                            "annotation" : [ ]
+                                                         }, {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}dateTime",
+                                                            "annotation" : [ ]
+                                                         }, {
+                                                            "type" : "NamedTypeSpecifier",
+                                                            "name" : "{http://hl7.org/fhir}instant",
+                                                            "annotation" : [ ]
+                                                         } ]
+                                                      }
+                                                   } ]
+                                                }
+                                             }
+                                          }
+                                       } ]
+                                    } ]
+                                 }, {
+                                    "type" : "Equal",
+                                    "locator" : "77:17-77:56",
+                                    "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ],
+                                    "signature" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}String",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}String",
+                                       "annotation" : [ ]
+                                    } ],
+                                    "operand" : [ {
+                                       "type" : "FunctionRef",
+                                       "name" : "ToString",
+                                       "libraryName" : "FHIRHelpers",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}ObservationStatus",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : [ {
+                                          "type" : "Property",
+                                          "locator" : "77:17-77:46",
+                                          "resultTypeName" : "{http://hl7.org/fhir}ObservationStatus",
+                                          "path" : "status",
+                                          "scope" : "FollowupBloodGlucoseLab",
+                                          "annotation" : [ ]
+                                       } ]
+                                    }, {
+                                       "type" : "Literal",
+                                       "locator" : "77:50-77:56",
+                                       "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                                       "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                                       "value" : "final",
+                                       "annotation" : [ ]
+                                    } ]
+                                 } ]
+                              }, {
+                                 "type" : "Not",
+                                 "locator" : "78:17-78:61",
+                                 "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "operand" : {
+                                    "type" : "Equal",
+                                    "locator" : "78:17-78:61",
+                                    "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                                    "annotation" : [ ],
+                                    "signature" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}String",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}String",
+                                       "annotation" : [ ]
+                                    } ],
+                                    "operand" : [ {
+                                       "type" : "FunctionRef",
+                                       "name" : "ToString",
+                                       "libraryName" : "FHIRHelpers",
+                                       "annotation" : [ ],
+                                       "signature" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}ObservationStatus",
+                                          "annotation" : [ ]
+                                       } ],
+                                       "operand" : [ {
+                                          "type" : "Property",
+                                          "locator" : "78:17-78:46",
+                                          "resultTypeName" : "{http://hl7.org/fhir}ObservationStatus",
+                                          "path" : "status",
+                                          "scope" : "FollowupBloodGlucoseLab",
+                                          "annotation" : [ ]
+                                       } ]
+                                    }, {
+                                       "type" : "Literal",
+                                       "locator" : "78:51-78:61",
+                                       "resultTypeName" : "{urn:hl7-org:elm-types:r1}String",
+                                       "valueType" : "{urn:hl7-org:elm-types:r1}String",
+                                       "value" : "cancelled",
+                                       "annotation" : [ ]
+                                    } ]
+                                 }
+                              } ]
+                           }, {
+                              "type" : "Greater",
+                              "locator" : "79:17-79:58",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}Quantity",
+                                 "annotation" : [ ]
+                              }, {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}Quantity",
+                                 "annotation" : [ ]
+                              } ],
+                              "operand" : [ {
+                                 "type" : "FunctionRef",
+                                 "name" : "ToQuantity",
+                                 "libraryName" : "FHIRHelpers",
+                                 "annotation" : [ ],
+                                 "signature" : [ {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{http://hl7.org/fhir}Quantity",
+                                    "annotation" : [ ]
+                                 } ],
+                                 "operand" : [ {
+                                    "type" : "As",
+                                    "asType" : "{http://hl7.org/fhir}Quantity",
+                                    "annotation" : [ ],
+                                    "signature" : [ ],
+                                    "operand" : {
+                                       "type" : "Property",
+                                       "locator" : "79:17-79:45",
+                                       "path" : "value",
+                                       "scope" : "FollowupBloodGlucoseLab",
+                                       "annotation" : [ ],
+                                       "resultTypeSpecifier" : {
+                                          "type" : "ChoiceTypeSpecifier",
+                                          "annotation" : [ ],
+                                          "choice" : [ {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                             "annotation" : [ ]
+                                          }, {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}Period",
+                                             "annotation" : [ ]
+                                          }, {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}Quantity",
+                                             "annotation" : [ ]
+                                          }, {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}Range",
+                                             "annotation" : [ ]
+                                          }, {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}Ratio",
+                                             "annotation" : [ ]
+                                          }, {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}SampledData",
+                                             "annotation" : [ ]
+                                          }, {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}boolean",
+                                             "annotation" : [ ]
+                                          }, {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}dateTime",
+                                             "annotation" : [ ]
+                                          }, {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}integer",
+                                             "annotation" : [ ]
+                                          }, {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}string",
+                                             "annotation" : [ ]
+                                          }, {
+                                             "type" : "NamedTypeSpecifier",
+                                             "name" : "{http://hl7.org/fhir}time",
+                                             "annotation" : [ ]
+                                          } ]
+                                       }
+                                    }
+                                 } ]
+                              }, {
+                                 "type" : "Quantity",
+                                 "locator" : "79:49-79:58",
+                                 "resultTypeName" : "{urn:hl7-org:elm-types:r1}Quantity",
+                                 "value" : 80,
+                                 "unit" : "mg/dL",
+                                 "annotation" : [ ]
+                              } ]
+                           } ]
+                        }
+                     } ],
+                     "where" : {
+                        "type" : "And",
+                        "locator" : "80:9-81:48",
+                        "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                        "annotation" : [ ],
+                        "signature" : [ {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ]
+                        }, {
+                           "type" : "NamedTypeSpecifier",
+                           "name" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ]
+                        } ],
+                        "operand" : [ {
+                           "type" : "In",
+                           "locator" : "80:15-80:149",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                              "annotation" : [ ]
+                           }, {
+                              "type" : "IntervalTypeSpecifier",
+                              "annotation" : [ ],
+                              "pointType" : {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                 "annotation" : [ ]
+                              }
+                           } ],
+                           "operand" : [ {
+                              "type" : "Start",
+                              "locator" : "80:73-80:78",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "IntervalTypeSpecifier",
+                                 "annotation" : [ ],
+                                 "pointType" : {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                    "annotation" : [ ]
+                                 }
+                              } ],
+                              "operand" : {
+                                 "type" : "FunctionRef",
+                                 "locator" : "80:15-80:71",
+                                 "name" : "Normalize Interval",
+                                 "libraryName" : "Global",
+                                 "annotation" : [ ],
+                                 "resultTypeSpecifier" : {
+                                    "type" : "IntervalTypeSpecifier",
+                                    "annotation" : [ ],
+                                    "pointType" : {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                       "annotation" : [ ]
+                                    }
+                                 },
+                                 "signature" : [ {
+                                    "type" : "ChoiceTypeSpecifier",
+                                    "annotation" : [ ],
+                                    "choice" : [ {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}Age",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}Period",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}Range",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}Timing",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}dateTime",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}instant",
+                                       "annotation" : [ ]
+                                    }, {
+                                       "type" : "NamedTypeSpecifier",
+                                       "name" : "{http://hl7.org/fhir}string",
+                                       "annotation" : [ ]
+                                    } ]
+                                 } ],
+                                 "operand" : [ {
+                                    "type" : "Property",
+                                    "locator" : "80:45-80:69",
+                                    "path" : "effective",
+                                    "scope" : "BloodGlucoseLab",
+                                    "annotation" : [ ],
+                                    "resultTypeSpecifier" : {
+                                       "type" : "ChoiceTypeSpecifier",
+                                       "annotation" : [ ],
+                                       "choice" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}Period",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}Timing",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}dateTime",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}instant",
+                                          "annotation" : [ ]
+                                       } ]
+                                    }
+                                 } ]
+                              }
+                           }, {
+                              "type" : "FunctionRef",
+                              "locator" : "80:87-80:149",
+                              "name" : "HospitalizationWithObservation",
+                              "libraryName" : "Global",
+                              "annotation" : [ ],
+                              "resultTypeSpecifier" : {
+                                 "type" : "IntervalTypeSpecifier",
+                                 "annotation" : [ ],
+                                 "pointType" : {
+                                    "type" : "NamedTypeSpecifier",
+                                    "name" : "{urn:hl7-org:elm-types:r1}DateTime",
+                                    "annotation" : [ ]
+                                 }
+                              },
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}Encounter",
+                                 "annotation" : [ ]
+                              } ],
+                              "operand" : [ {
+                                 "type" : "AliasRef",
+                                 "locator" : "80:129-80:147",
+                                 "resultTypeName" : "{http://hl7.org/fhir}Encounter",
+                                 "name" : "QualifyingEncounter",
+                                 "annotation" : [ ]
+                              } ]
+                           } ]
+                        }, {
+                           "type" : "Less",
+                           "locator" : "81:15-81:48",
+                           "resultTypeName" : "{urn:hl7-org:elm-types:r1}Boolean",
+                           "annotation" : [ ],
+                           "signature" : [ {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}Quantity",
+                              "annotation" : [ ]
+                           }, {
+                              "type" : "NamedTypeSpecifier",
+                              "name" : "{urn:hl7-org:elm-types:r1}Quantity",
+                              "annotation" : [ ]
+                           } ],
+                           "operand" : [ {
+                              "type" : "FunctionRef",
+                              "name" : "ToQuantity",
+                              "libraryName" : "FHIRHelpers",
+                              "annotation" : [ ],
+                              "signature" : [ {
+                                 "type" : "NamedTypeSpecifier",
+                                 "name" : "{http://hl7.org/fhir}Quantity",
+                                 "annotation" : [ ]
+                              } ],
+                              "operand" : [ {
+                                 "type" : "As",
+                                 "asType" : "{http://hl7.org/fhir}Quantity",
+                                 "annotation" : [ ],
+                                 "signature" : [ ],
+                                 "operand" : {
+                                    "type" : "Property",
+                                    "locator" : "81:15-81:35",
+                                    "path" : "value",
+                                    "scope" : "BloodGlucoseLab",
+                                    "annotation" : [ ],
+                                    "resultTypeSpecifier" : {
+                                       "type" : "ChoiceTypeSpecifier",
+                                       "annotation" : [ ],
+                                       "choice" : [ {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}CodeableConcept",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}Period",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}Quantity",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}Range",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}Ratio",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}SampledData",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}boolean",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}dateTime",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}integer",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}string",
+                                          "annotation" : [ ]
+                                       }, {
+                                          "type" : "NamedTypeSpecifier",
+                                          "name" : "{http://hl7.org/fhir}time",
+                                          "annotation" : [ ]
+                                       } ]
+                                    }
+                                 }
+                              } ]
+                           }, {
+                              "type" : "Quantity",
+                              "locator" : "81:39-81:48",
+                              "resultTypeName" : "{urn:hl7-org:elm-types:r1}Quantity",
+                              "value" : 40,
+                              "unit" : "mg/dL",
+                              "annotation" : [ ]
+                           } ]
+                        } ]
+                     }
+                  }
+               }
+            }
+         }, {
+            "locator" : "43:1-44:34",
+            "name" : "Numerator",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Encounter",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "ExpressionRef",
+               "locator" : "44:3-44:34",
+               "name" : "Severe Hypoglycemic Harm Event",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Encounter",
+                     "annotation" : [ ]
+                  }
+               }
+            }
+         }, {
+            "locator" : "55:1-56:21",
+            "name" : "SDE Ethnicity",
+            "context" : "Patient",
+            "accessLevel" : "Public",
+            "annotation" : [ ],
+            "resultTypeSpecifier" : {
+               "type" : "ListTypeSpecifier",
+               "annotation" : [ ],
+               "elementType" : {
+                  "type" : "NamedTypeSpecifier",
+                  "name" : "{http://hl7.org/fhir}Coding",
+                  "annotation" : [ ]
+               }
+            },
+            "expression" : {
+               "type" : "ExpressionRef",
+               "locator" : "56:3-56:21",
+               "name" : "SDE Ethnicity",
+               "libraryName" : "SDE",
+               "annotation" : [ ],
+               "resultTypeSpecifier" : {
+                  "type" : "ListTypeSpecifier",
+                  "annotation" : [ ],
+                  "elementType" : {
+                     "type" : "NamedTypeSpecifier",
+                     "name" : "{http://hl7.org/fhir}Coding",
+                     "annotation" : [ ]
+                  }
+               }
+            }
+         } ]
+      }
+   }
+}
+

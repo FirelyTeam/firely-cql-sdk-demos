@@ -1,0 +1,22 @@
+<Project>
+
+	<PropertyGroup>
+		<!-- The repository root; the measure projects find the library sets under it. -->
+		<CqlSolutionDir>$(MSBuildThisFileDirectory)</CqlSolutionDir>
+
+		<Authors>NCQA, Firely (info@fire.ly) and contributors</Authors>
+		<Copyright>Copyright 2013-2026 NCQA, Firely. Contains materials (C) HL7 International</Copyright>
+		<IsPackable>false</IsPackable>
+	</PropertyGroup>
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<LangVersion>Latest</LangVersion>
+		<GenerateDocumentationFile>True</GenerateDocumentationFile>
+		<NoWarn>$(NoWarn);CS1591;CS0618</NoWarn>
+		<TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+	</PropertyGroup>
+
+</Project>

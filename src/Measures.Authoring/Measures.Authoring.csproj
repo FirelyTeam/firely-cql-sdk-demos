@@ -1,0 +1,57 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<Configurations>Debug;Release</Configurations>
+		<TestResultsDirectory>$(MSBuildProjectDirectory)/Input/tests/results</TestResultsDirectory>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Hl7.Cql.Abstractions" />
+		<PackageReference Include="Hl7.Cql.Runtime" />
+		<ProjectReference Include="..\CLI\CLI.csproj" />
+		<PackageReference Include="Hl7.Fhir.R4" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Compile Include="..\Shared\DirectoryInfoExtensions.cs" Link="Helpers\DirectoryInfoExtensions.cs" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Content Include="Input/**">
+			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
+		</Content>
+		<Content Remove="Input/tests/results" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Content Include="Resources/*.*">
+			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Compile Remove="Resources\**" />
+	  <Content Remove="Resources\**" />
+	  <EmbeddedResource Remove="Resources\**" />
+	  <None Remove="Resources\**" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Folder Include="CSharp\" />
+	  <Folder Include="Elm\" />
+	  <Folder Include="Input\cql\" />
+	</ItemGroup>
+
+
+	<PropertyGroup>
+		<LibrarySet>Measures.Authoring</LibrarySet>
+		<CqlDirectory>$(MSBuildProjectDirectory)/Input/cql</CqlDirectory>
+		<ElmDirectory>$(MSBuildProjectDirectory)/Elm</ElmDirectory>
+		<CSharpDirectory>$(MSBuildProjectDirectory)/CSharp</CSharpDirectory>
+		<ResourcesDirectory>$(MSBuildProjectDirectory)/Resources</ResourcesDirectory>
+	</PropertyGroup>
+
+
+</Project>
