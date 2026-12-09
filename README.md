@@ -9,10 +9,9 @@ Demo projects for the [Firely CQL SDK](https://github.com/FirelyTeam/firely-cql-
 | `src/CLI` | A command-line runner: loads a measure's generated assembly, reads test patients and value sets, and prints or writes each definition's result. |
 | `src/Measures.Demo` | The demo measures (HEDIS and CMS samples), as checked-in generated C#. |
 | `src/Measures.Authoring` | A small set of example libraries for trying out CQL authoring. |
-| `src/Measures.dqm-content-qicore-2025` | The CMS dQM QI-Core 2025 measures, as checked-in generated C#. |
 | `src/Test.Measures.Demo` | MSTest tests that evaluate a demo measure from its assembly and from its ELM. |
 | `src/Shared` | Small helpers the projects share. |
-| `LibrarySets/Demo`, `LibrarySets/dqm-content-qicore-2025` | The CQL and ELM the measure projects were generated from. |
+| `LibrarySets/Demo` | The CQL and ELM the demo measures were generated from. |
 
 ## 2. Build and test
 
@@ -62,7 +61,6 @@ Each regenerated `.g.cs` file carries the generator's version in its `GeneratedC
 |---|---|---|---|
 | `Measures.Demo` | `LibrarySets/Demo/Cql` | `LibrarySets/Demo/Elm` | `LibrarySets/Demo/Resources` |
 | `Measures.Authoring` | `src/Measures.Authoring/Input/cql` | `src/Measures.Authoring/Elm` | `src/Measures.Authoring/Resources` |
-| `Measures.dqm-content-qicore-2025` | `LibrarySets/dqm-content-qicore-2025/Cql` | `LibrarySets/dqm-content-qicore-2025/Elm` | not generated |
 
 The FHIR resources are not checked in.
 
