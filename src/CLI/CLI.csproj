@@ -8,7 +8,7 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<InternalsVisibleTo Include="Test.Measures.Demo" />
+		<InternalsVisibleTo Include="Measures.Demo.Tests" />
 	</ItemGroup>
 
 	<ItemGroup>

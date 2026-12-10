@@ -7,5 +7,5 @@
   <Project Path="src/CLI/CLI.csproj" />
   <Project Path="src/Measures.Authoring/Measures.Authoring.csproj" />
   <Project Path="src/Measures.Demo/Measures.Demo.csproj" />
-  <Project Path="src/Test.Measures.Demo/Test.Measures.Demo.csproj" />
+  <Project Path="test/Measures.Demo.Tests/Measures.Demo.Tests.csproj" />
 </Solution>

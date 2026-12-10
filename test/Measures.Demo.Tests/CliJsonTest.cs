@@ -12,7 +12,7 @@ using Hl7.Cql.Fhir;
 using Hl7.Cql.Primitives;
 using Hl7.Fhir.Model;
 
-namespace Test
+namespace Measures.Demo.Tests
 {
     /// <summary>
     /// The CLI's JSON output, for the console and both output file formats.

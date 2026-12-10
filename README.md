@@ -9,8 +9,8 @@ Demo projects for the [Firely CQL SDK](https://github.com/FirelyTeam/firely-cql-
 | `src/CLI` | A command-line runner: loads a measure's generated assembly, reads test patients and value sets, and prints or writes each definition's result. |
 | `src/Measures.Demo` | The demo measures (HEDIS and CMS samples), as checked-in generated C#. |
 | `src/Measures.Authoring` | A small set of example libraries for trying out CQL authoring. |
-| `src/Test.Measures.Demo` | MSTest tests that evaluate a demo measure from its assembly and from its ELM. |
 | `src/Shared` | Small helpers the projects share. |
+| `test/Measures.Demo.Tests` | MSTest tests that evaluate a demo measure from its assembly and from its ELM, and check the CLI's JSON output. |
 | `LibrarySets/Demo` | The CQL and ELM the demo measures were generated from. |
 
 ## 2. Build and test
@@ -92,7 +92,7 @@ A file without a `manifest` parameter was expanded before this script existed, a
 
 ## 7. Continuous integration
 
-[The CI workflow](.github/workflows/ci.yml) builds and tests every pull request and every push to `main` against the SDK version in `Directory.Packages.props`. It first generates the demo's FHIR resources, which `Test.Measures.Demo` reads. Every Monday, it builds and tests against the latest SDK release on nuget.org, so a release that breaks the demos shows up. A failed run on `main` or on the schedule posts to Slack when the repository secret `SLACK_WEBHOOK_URL` is set.
+[The CI workflow](.github/workflows/ci.yml) builds and tests every pull request and every push to `main` against the SDK version in `Directory.Packages.props`. It first generates the demo's FHIR resources, which `Measures.Demo.Tests` reads. Every Monday, it builds and tests against the latest SDK release on nuget.org, so a release that breaks the demos shows up. A failed run on `main` or on the schedule posts to Slack when the repository secret `SLACK_WEBHOOK_URL` is set.
 
 ## 8. Known limitations
 
