@@ -35,7 +35,7 @@ The runners find their input relative to their own project folder, so start them
 ```sh
 dotnet build src/Measures.Demo
 cd src/Measures.Demo/bin/Debug/net10.0
-dotnet Measures.Demo.dll --l BCSEHEDISMY2022-1.0.0
+dotnet Measures.Demo.dll --l AdultOutpatientEncountersFHIR4-2.2.000
 ```
 
 `Properties/launchSettings.json` in each runner project lists the measures it is set up for; in Visual Studio or Rider, pick one as the launch profile.
@@ -71,15 +71,34 @@ The FHIR resources are not checked in.
 3. Add test data under the project's `input/tests` folder (`Input/tests` in `Measures.Authoring`), and value sets under `input/vocabulary/ValueSet`.
 4. Add a launch profile with `--l <library>-<version>` to the project's `Properties/launchSettings.json`, and run it as in section 3.
 
-## 6. Continuous integration
+## 6. Update value sets from VSAC
+
+Each measure project keeps its value sets in `input/vocabulary/ValueSet`, one FHIR ValueSet resource per file, expansion included. The SDK accepts only complete expansions. [tools/Vsac/vsac_expand.py](tools/Vsac/vsac_expand.py) refreshes a file's expansion from the [VSAC FHIR terminology service](https://www.nlm.nih.gov/vsac/support/usingvsac/vsacfhirapi.html).
+
+1. **Get a UMLS API key.** Sign in at [uts.nlm.nih.gov](https://uts.nlm.nih.gov), which needs a UMLS license, and choose "Generate new API Key" under My Profile. The key is personal: keep it in the `UMLS_API_KEY` environment variable, never in a file in this repository.
+2. **Run the script on the file, with a VSAC release:**
+
+   ```sh
+   python tools/Vsac/vsac_expand.py src/Measures.Demo/input/vocabulary/ValueSet/<oid>.json ecqm-update-2025-05-08
+   ```
+
+   The script keeps the file's `ValueSet.version`, so the definition stays the one the measures were written against. It fetches every page of the expansion and writes the file only if it got all the concepts. It records the release as a `manifest` parameter in `expansion.parameter`, so anyone can fetch the same expansion again.
+
+   Leave the release out to expand against VSAC's latest code systems. That result changes with every VSAC update, so use a release unless you mean to move to the latest codes.
+3. **Check the result.** Build and test as in section 2, and run the measures that use the value set as in section 3. A newer expansion adds and drops codes, so check whether the test patients' codes are still in it.
+4. **Commit the file.** In the pull request, give the release and the number of concepts before and after.
+
+A file without a `manifest` parameter was expanded before this script existed, and its release is unknown.
+
+## 7. Continuous integration
 
 [The CI workflow](.github/workflows/ci.yml) builds and tests every pull request and every push to `main` against the SDK version in `Directory.Packages.props`. It first generates the demo's FHIR resources, which `Test.Measures.Demo` reads. Every Monday, it builds and tests against the latest SDK release on nuget.org, so a release that breaks the demos shows up. A failed run on `main` or on the schedule posts to Slack when the repository secret `SLACK_WEBHOOK_URL` is set.
 
-## 7. Known limitations
+## 8. Known limitations
 
-- **Partial value set expansions.** The SDK refuses value sets whose expansion is incomplete, and one of the `Measures.Demo` input value sets is partial, so `Measures.Demo` stops while loading value sets.
+- **`BCSEHEDISMY2022` has no NCQA value sets.** It and the NCQA libraries it includes refer to 35 value sets under `https://www.ncqa.org/fhir/valueset/`, which NCQA licenses and the inputs do not hold, so the measure stops at the first one it evaluates. The other demo measures run.
 - **Two `Measures.Authoring` libraries do not regenerate.** With SDK 2.19.0, `QICoreCommon` (and `DocumentationofCurrentMedicationsFHIR`, which includes it) fail to compile, because two of its `isCommunity` overloads differ only by QI-Core profile ([firely-cql-sdk#1889](https://github.com/FirelyTeam/firely-cql-sdk/issues/1889)). Their checked-in C# comes from an earlier SDK; restore it after regenerating.
 
-## 8. License
+## 9. License
 
 BSD 3-Clause, the same as the SDK. See [LICENSE](LICENSE).
