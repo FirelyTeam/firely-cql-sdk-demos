@@ -7,7 +7,6 @@
  */
 
 using CommandLine;
-using Dumpify;
 using Hl7.Cql.Runtime;
 using Hl7.Cql.Runtime.Parsing;
 
@@ -155,16 +154,17 @@ namespace CLI.Helpers
             }
         }
 
-        public void DumpConsole()
+        public void WriteToConsole()
         {
-            new
+            var options = new
             {
                 Library,
                 AssemblySource,
                 DataDirectory,
                 ResourcesDirectory,
                 ValueSetsDirectory
-            }.DumpConsole("Options");
+            };
+            Console.WriteLine($"Options: {CliJson.Serialize(options)}");
         }
     }
 

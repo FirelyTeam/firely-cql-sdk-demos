@@ -6,7 +6,6 @@
  * available at https://raw.githubusercontent.com/FirelyTeam/firely-cql-sdk/main/LICENSE
  */
 
-using Dumpify;
 using Hl7.Cql.Conversion;
 using Hl7.Cql.Fhir;
 using Hl7.Cql.Packaging;
@@ -107,7 +106,7 @@ internal class ResourceHelper
             }
         }
 
-        parametersConverted.DumpConsole("Input Parameters");
+        Console.WriteLine($"Input parameters: {CliJson.Serialize(parametersConverted)}");
         return parametersConverted;
     }
 
