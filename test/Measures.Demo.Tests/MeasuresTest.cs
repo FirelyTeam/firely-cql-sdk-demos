@@ -18,7 +18,7 @@ using Hl7.Cql.Invocation.Toolkit;
 using Hl7.Cql.Invocation.Toolkit.Extensions;
 using Hl7.Cql.CodeGeneration.NET.Toolkit.Extensions;
 
-namespace Test
+namespace Measures.Demo.Tests
 {
     [TestClass]
     public class MeasuresTest
