@@ -8,6 +8,10 @@
 	</PropertyGroup>
 
 	<ItemGroup>
+		<InternalsVisibleTo Include="Test.Measures.Demo" />
+	</ItemGroup>
+
+	<ItemGroup>
 		<PackageReference Include="Hl7.Cql.Fhir" />
 		<PackageReference Include="Hl7.Cql.Invocation" />
 		<PackageReference Include="Hl7.Cql.Packaging" />

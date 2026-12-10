@@ -7,7 +7,6 @@
  */
 
 using CLI.Helpers;
-using Dumpify;
 using Hl7.Cql.CodeGeneration.NET;
 using Hl7.Cql.Fhir;
 using Hl7.Cql.Invocation.Toolkit;
@@ -15,7 +14,6 @@ using Hl7.Cql.Invocation.Toolkit.Extensions;
 using Hl7.Cql.Runtime;
 using Hl7.Cql.ValueSets;
 using Hl7.Fhir.Model;
-using Hl7.Fhir.Serialization;
 
 namespace CLI
 {
@@ -89,7 +87,7 @@ namespace CLI
 
             foreach (var testPatient in testPatients)
             {
-                testPatient.DumpConsole("PatientID");
+                Console.WriteLine($"Patient: {testPatient}");
 
                 var inputLocation = Path.Combine(testPatient, inputParameterFile);
                 if (File.Exists(inputLocation))
@@ -184,13 +182,12 @@ namespace CLI
                     continue;
                 }
 
-                var json2 = JsonSerializer.Serialize(invocationResult, new JsonSerializerOptions().ForFhir(new FhirJsonPocoDeserializerSettings { Validator = null }));
-                Console.WriteLine($"{definitionInvoker.DefinitionSignature.Name} : {json2} \n");
+                Console.WriteLine($"{definitionInvoker.DefinitionSignature.Name} : {CliJson.Serialize(invocationResult)} \n");
             }
 
             Console.WriteLine($"Results: {errors.Count} error(s), {values.Count} value(s)");
-            errors.DumpConsole("Errors");
-            values.DumpConsole("Values");
+            foreach (var (definition, exception) in errors)
+                Console.WriteLine($"Error in {definition}: {exception.Message}");
             WriteResults(testPatient, values);
             return values;
         }
@@ -230,8 +227,7 @@ namespace CLI
         private void WriteResultsAsNdjson(string testPatient, Dictionary<string, object> patientResults)
         {
             patientResults.Add("SourceFile", testPatient);
-            var json = JsonSerializer.Serialize(patientResults, new JsonSerializerOptions().ForFhir(ModelInfo.ModelInspector));
-            _writer?.WriteLine(json);
+            _writer?.WriteLine(CliJson.Serialize(patientResults));
             _writer?.Flush();
         }
 
@@ -239,8 +235,7 @@ namespace CLI
         {
             foreach (var result in patientResults)
             {
-                var json = JsonSerializer.Serialize(result.Value, new JsonSerializerOptions().ForFhir(ModelInfo.ModelInspector));
-                _writer?.WriteLine($"{result.Key} : {json}");
+                _writer?.WriteLine($"{result.Key} : {CliJson.Serialize(result.Value)}");
             }
         }
         #endregion Writing Output

@@ -46,7 +46,7 @@ public class Program
     private static void RunCommand(CommandLineOptions options)
     {
         CommandLineOptions.EnsureValidOptions(options);
-        options.DumpConsole();
+        options.WriteToConsole();
         var libraryRunner = new LibraryRunner(options);
 
         switch (options.AssemblySource)

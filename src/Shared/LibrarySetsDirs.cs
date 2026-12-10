@@ -18,6 +18,7 @@ internal static class LibrarySetsDirs
     {
         public static DirectoryInfo ElmDir { get; } = GetDir("LibrarySets", "Demo", "Elm");
         public static DirectoryInfo ResourcesDir { get; } = GetDir("LibrarySets", "Demo", "Resources");
+        public static DirectoryInfo InputDir { get; } = GetDir("src", "Measures.Demo", "input");
     }
 
     private static DirectoryInfo GetDir(params string[] subPaths)

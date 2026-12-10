@@ -31,6 +31,7 @@
     <PackageReference Include="Hl7.Cql.Packaging" />
     <PackageReference Include="Hl7.Cql" />
     <ProjectReference Include="..\Measures.Demo\Measures.Demo.csproj" />
+    <ProjectReference Include="..\CLI\CLI.csproj" />
   </ItemGroup>
 
 
