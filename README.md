@@ -35,7 +35,7 @@ The runners find their input relative to their own project folder, so start them
 ```sh
 dotnet build src/Measures.Demo
 cd src/Measures.Demo/bin/Debug/net10.0
-dotnet Measures.Demo.dll --l BCSEHEDISMY2022-1.0.0
+dotnet Measures.Demo.dll --l AdultOutpatientEncountersFHIR4-2.2.000
 ```
 
 `Properties/launchSettings.json` in each runner project lists the measures it is set up for; in Visual Studio or Rider, pick one as the launch profile.
@@ -77,7 +77,7 @@ The FHIR resources are not checked in.
 
 ## 7. Known limitations
 
-- **Partial value set expansions.** The SDK refuses value sets whose expansion is incomplete, and one of the `Measures.Demo` input value sets is partial, so `Measures.Demo` stops while loading value sets.
+- **`BCSEHEDISMY2022` has no NCQA value sets.** It and the NCQA libraries it includes refer to 35 value sets under `https://www.ncqa.org/fhir/valueset/`, which NCQA licenses and the inputs do not hold, so the measure stops at the first one it evaluates. The other demo measures run.
 - **Two `Measures.Authoring` libraries do not regenerate.** With SDK 2.19.0, `QICoreCommon` (and `DocumentationofCurrentMedicationsFHIR`, which includes it) fail to compile, because two of its `isCommunity` overloads differ only by QI-Core profile ([firely-cql-sdk#1889](https://github.com/FirelyTeam/firely-cql-sdk/issues/1889)). Their checked-in C# comes from an earlier SDK; restore it after regenerating.
 
 ## 8. License
