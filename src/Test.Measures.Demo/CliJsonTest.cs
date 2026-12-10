@@ -9,6 +9,8 @@
 using CLI.Helpers;
 using CoreTests;
 using Hl7.Cql.Fhir;
+using Hl7.Cql.Primitives;
+using Hl7.Fhir.Model;
 
 namespace Test
 {
@@ -32,9 +34,25 @@ namespace Test
                 .Fecal_Occult_Blood_Test_Display_Date__Result__Category__Status(context);
 
             Assert.AreEqual(
-                """[{"occultDate":"2023-03-10T08:30:00Z","occultResult":null,"occultCategoryCode":["laboratory"],"occultStatus":{"value":"final"}},"""
-                + """{"occultDate":"2023-02-10T08:30:00Z","occultResult":null,"occultCategoryCode":["laboratory"],"occultStatus":{"value":"final"}}]""",
+                """[{"occultDate":"2023-03-10T08:30:00Z","occultResult":null,"occultCategoryCode":["laboratory"],"occultStatus":"final"},"""
+                + """{"occultDate":"2023-02-10T08:30:00Z","occultResult":null,"occultCategoryCode":["laboratory"],"occultStatus":"final"}]""",
                 CliJson.Serialize(tuples));
+        }
+
+        [TestMethod]
+        public void Nested_tuples_and_fhir_primitives_are_written_by_name_and_value()
+        {
+            var innerMetadata = new CqlTupleMetadata([typeof(int?), typeof(FhirString)], ["count", "note"]);
+            (CqlTupleMetadata, int? count, FhirString note)? inner = (innerMetadata, 2, new FhirString("two"));
+
+            var outerMetadata = new CqlTupleMetadata(
+                [typeof(Code<ObservationStatus>), typeof((CqlTupleMetadata, int?, FhirString)?), typeof(List<(CqlTupleMetadata, int?, FhirString)?>)],
+                ["status", "inner", "list"]);
+            var outer = (outerMetadata, new Code<ObservationStatus>(ObservationStatus.Final), inner, new List<(CqlTupleMetadata, int? count, FhirString note)?> { inner, null });
+
+            Assert.AreEqual(
+                """{"status":"final","inner":{"count":2,"note":"two"},"list":[{"count":2,"note":"two"},null]}""",
+                CliJson.Serialize(outer));
         }
     }
 }
