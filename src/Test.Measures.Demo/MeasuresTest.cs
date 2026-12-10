@@ -47,7 +47,6 @@ namespace Test
         }
 
         [TestMethod]
-        [Ignore("Needs the FHIR Library resources that the build tooling generates; see https://github.com/FirelyTeam/firely-cql-sdk/issues/2055")]
         public void BCSEHEDIS2022_Numerator_FromResource_Passed()
         {
             var libraryIdentifier = CqlVersionedLibraryIdentifier.ParseFromIdentifierAndVersion("BCSEHEDISMY2022", "1.0.0");

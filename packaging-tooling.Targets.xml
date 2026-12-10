@@ -1,0 +1,6 @@
+<Project>
+
+	<Import Project="$(CqlToolingTargetsDir)CqlTooling.Targets.xml" />
+	<Import Project="$(CqlToolingTargetsDir)ElmTooling.Targets.xml" />
+
+</Project>

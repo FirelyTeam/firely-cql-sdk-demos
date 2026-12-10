@@ -15,7 +15,7 @@ namespace CLI.Helpers
 {
     internal class CommandLineOptions
     {
-        [Option('l', "library", Required = true, HelpText = "The name of a measure Library resource, which contains name and version.")]
+        [Option('l', "library", Required = true, HelpText = "The library's name and version, as <name>-<version>, e.g. BCSEHEDISMY2022-1.0.0.")]
         public string Library { get; set; } = "";
 
         public CqlVersionedLibraryIdentifier LibraryIdentifier => CqlVersionedLibraryIdentifier.Parse(Library);
@@ -29,7 +29,7 @@ namespace CLI.Helpers
         [Option('r', "resourcesDirectory", HelpText = "The directory where the library resources are stored.")]
         public string ResourcesDirectory { get; set; } = "";
 
-        public string LibraryFile => Path.Combine(ResourcesDirectory, $"{Library}.json");
+        public string LibraryFile => Path.Combine(ResourcesDirectory, $"Library-{Library}.json");
 
         public AssemblySource AssemblySource { get; private set; } = AssemblySource.Unspecified;
 
@@ -50,7 +50,7 @@ namespace CLI.Helpers
             CqlParseError? cqlParseError = null;
             if (!CqlVersionedLibraryIdentifier.TryParse(options.Library, out _, err => cqlParseError = err))
             {
-                throw new InvalidOperationException($"The name of the Library resource '{options.Library}' did not parse as a valid identifier ({cqlParseError}).");
+                throw new InvalidOperationException($"The library '{options.Library}' did not parse as <name>-<version> ({cqlParseError}).");
             }
 
             // Check if the data directory is set

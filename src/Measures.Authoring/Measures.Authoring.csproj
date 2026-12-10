@@ -45,6 +45,8 @@
 	</ItemGroup>
 
 
+	<Import Project="..\..\packaging-tooling.props" />
+
 	<PropertyGroup>
 		<LibrarySet>Measures.Authoring</LibrarySet>
 		<CqlDirectory>$(MSBuildProjectDirectory)/Input/cql</CqlDirectory>
@@ -53,5 +55,7 @@
 		<ResourcesDirectory>$(MSBuildProjectDirectory)/Resources</ResourcesDirectory>
 	</PropertyGroup>
 
+
+	<Import Project="..\..\packaging-tooling.Targets.xml" />
 
 </Project>
