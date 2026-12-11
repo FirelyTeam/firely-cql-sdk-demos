@@ -70,12 +70,12 @@ The FHIR resources are not checked in.
 
 1. Put the measure's CQL, and the CQL of any library it includes that is not there yet, in the project's CQL folder (table above). `Measures.Authoring` is the place to try out new CQL.
 2. Build the project with both switches, as in section 4. The ELM, the C# and the FHIR resources appear in the project's folders.
-3. Add test data under the project's `input/tests` folder (`Input/tests` in `Measures.Authoring`), and value sets under `input/vocabulary/ValueSet`.
+3. Add test data under the project's `input/tests` folder, and value sets under `input/vocabulary/ValueSet` (`input/vocabulary/valueset` in `Measures.Authoring`).
 4. Add a launch profile with `--l <library>-<version>` to the project's `Properties/launchSettings.json`, and run it as in section 3.
 
 ## 6. Update value sets from VSAC
 
-Each measure project keeps its value sets in `input/vocabulary/ValueSet`, one FHIR ValueSet resource per file, expansion included. The SDK accepts only complete expansions. [tools/Vsac/vsac_expand.py](tools/Vsac/vsac_expand.py) refreshes a file's expansion from the [VSAC FHIR terminology service](https://www.nlm.nih.gov/vsac/support/usingvsac/vsacfhirapi.html).
+Each measure project keeps its value sets in `input/vocabulary/ValueSet` (`input/vocabulary/valueset` in `Measures.Authoring`), one FHIR ValueSet resource per file, expansion included. The SDK accepts only complete expansions. [tools/Vsac/vsac_expand.py](tools/Vsac/vsac_expand.py) refreshes a file's expansion from the [VSAC FHIR terminology service](https://www.nlm.nih.gov/vsac/support/usingvsac/vsacfhirapi.html).
 
 1. **Get a UMLS API key.** Sign in at [uts.nlm.nih.gov](https://uts.nlm.nih.gov), which needs a UMLS license, and choose "Generate new API Key" under My Profile. The key is personal: keep it in the `UMLS_API_KEY` environment variable, never in a file in this repository.
 2. **Run the script on the file, with a VSAC release:**
