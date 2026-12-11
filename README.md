@@ -30,12 +30,11 @@ dotnet build firely-cql-sdk-demos.slnx -p:CqlSdkVersion=2.19.0
 
 ## 3. Run a measure
 
-The runners find their input relative to their own project folder, which they locate from their executable, so they run from any working directory:
+The runners find their input relative to their own project folder, which they locate from their executable, so they run from any working directory, for example the repository root:
 
 ```sh
 dotnet build src/Measures.Demo
-cd src/Measures.Demo/bin/Debug/net10.0
-dotnet Measures.Demo.dll --l AdultOutpatientEncountersFHIR4-2.2.000
+dotnet src/Measures.Demo/bin/Debug/net10.0/Measures.Demo.dll --l AdultOutpatientEncountersFHIR4-2.2.000
 ```
 
 `Properties/launchSettings.json` in each runner project lists the measures it is set up for; in Visual Studio or Rider, pick one as the launch profile.
