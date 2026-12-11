@@ -16,11 +16,6 @@ internal class Program
         var projectDirectory = new DirectoryInfo(AppContext.BaseDirectory).FindParentDirectoryContaining("*.csproj")
         ?? throw new DirectoryNotFoundException("Cannot find the parent directory containing the project file.");
 
-        var solutionDirectory =
-        new DirectoryInfo(AppContext.BaseDirectory)
-            .FindParentDirectoryContaining("*.slnx")
-        ?? throw new DirectoryNotFoundException("Cannot find the parent directory containing the solution file.");
-
         string[] newArgs = {
             "--a", $"{Assembly.GetExecutingAssembly().Location}",
             //"--r", $"{Path.Combine(projectDirectory.FullName,"resources")}",
