@@ -42,7 +42,7 @@ The CLI's launch profiles give their paths relative to the repository root: the 
 
 ## 4. Regenerate ELM, C# and FHIR resources
 
-The generated files are checked in, so a normal build needs no tooling. Two MSBuild switches regenerate them, in [tools/CqlTooling](tools/CqlTooling/):
+The generated ELM and C# are checked in, so a normal build needs no tooling; the FHIR resources are not (table below). Two MSBuild switches regenerate them, in [tools/CqlTooling](tools/CqlTooling/):
 
 | Switch | What it does | Needs |
 |---|---|---|
