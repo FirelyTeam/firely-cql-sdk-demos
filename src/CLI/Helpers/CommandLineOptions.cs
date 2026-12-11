@@ -45,6 +45,11 @@ namespace CLI.Helpers
 
         public static void EnsureValidOptions(CommandLineOptions options)
         {
+            options.DataDirectory = ResolveInputPath(options.DataDirectory);
+            options.ValueSetsDirectory = ResolveInputPath(options.ValueSetsDirectory);
+            options.ResourcesDirectory = ResolveInputPath(options.ResourcesDirectory);
+            options.AssemblyPath = ResolveInputPath(options.AssemblyPath);
+
             // Validate the library name format
             CqlParseError? cqlParseError = null;
             if (!CqlVersionedLibraryIdentifier.TryParse(options.Library, out _, err => cqlParseError = err))
@@ -99,6 +104,27 @@ namespace CLI.Helpers
             {
                 throw new InvalidOperationException($"AssemblySource '{options.AssemblySource}' is not a valid value. Valid options are Resource or Project.");
             }
+        }
+
+        /// <summary>
+        /// Resolves a relative input path that does not exist under the current directory against the
+        /// repository root, so launch profiles work whatever working directory the debugger starts in.
+        /// </summary>
+        internal static string ResolveInputPath(string path)
+        {
+            if (string.IsNullOrEmpty(path) || Path.IsPathRooted(path) || File.Exists(path) || Directory.Exists(path))
+                return path;
+
+            for (var dir = new DirectoryInfo(AppContext.BaseDirectory); dir is not null; dir = dir.Parent)
+            {
+                if (!dir.EnumerateFiles("*.slnx").Any())
+                    continue;
+
+                var fromRoot = Path.GetFullPath(path, dir.FullName);
+                return File.Exists(fromRoot) || Directory.Exists(fromRoot) ? fromRoot : path;
+            }
+
+            return path;
         }
 
         private static void ValidateLibraryFiles(CommandLineOptions options)
