@@ -40,6 +40,8 @@ dotnet Measures.Demo.dll --l AdultOutpatientEncountersFHIR4-2.2.000
 
 `Properties/launchSettings.json` in each runner project lists the measures it is set up for; in Visual Studio or Rider, pick one as the launch profile.
 
+The CLI's launch profiles give their paths relative to the repository root: the CLI resolves a relative path that does not exist from the current directory against the folder holding `firely-cql-sdk-demos.slnx`, so the profiles work whichever folder the debugger starts in. The `AdultOE_FromProject` profile loads `src/Measures.Demo/bin/Debug/net10.0/Measures.Demo.dll`, so it needs a Debug build of `Measures.Demo`.
+
 ## 4. Regenerate ELM, C# and FHIR resources
 
 The generated files are checked in, so a normal build needs no tooling. Two MSBuild switches regenerate them, in [tools/CqlTooling](tools/CqlTooling/):

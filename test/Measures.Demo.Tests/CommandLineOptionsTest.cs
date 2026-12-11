@@ -6,6 +6,7 @@
  * available at https://raw.githubusercontent.com/FirelyTeam/firely-cql-sdk/main/LICENSE
  */
 
+using System.Text.Json;
 using CLI.Helpers;
 using CoreTests;
 
@@ -17,8 +18,10 @@ namespace Measures.Demo.Tests
     [TestClass]
     public class CommandLineOptionsTest
     {
+        private static string RepositoryRoot => LibrarySetsDirs.Demo.ResourcesDir.Parent!.Parent!.Parent!.FullName;
+
         [TestMethod]
-        public void A_repository_relative_path_resolves_from_the_repository_root()
+        public void A_repository_relative_folder_resolves_from_the_repository_root()
         {
             var relative = Path.Combine("LibrarySets", "Demo", "Resources");
             Assert.IsFalse(Directory.Exists(relative), "The test needs a working directory outside the repository root.");
@@ -29,9 +32,38 @@ namespace Measures.Demo.Tests
         }
 
         [TestMethod]
+        public void A_repository_relative_file_resolves_from_the_repository_root()
+        {
+            var relative = Path.Combine("LibrarySets", "Demo", "Resources", "Library-AdultOutpatientEncountersFHIR4-2.2.000.json");
+            Assert.IsFalse(File.Exists(relative), "The test needs a working directory outside the repository root.");
+
+            var resolved = CommandLineOptions.ResolveInputPath(relative);
+
+            Assert.AreEqual(Path.Combine(RepositoryRoot, relative), resolved);
+        }
+
+        [TestMethod]
         public void A_path_that_exists_from_the_working_directory_is_kept()
         {
-            Assert.AreEqual(".", CommandLineOptions.ResolveInputPath("."));
+            // The same relative path exists under the repository root, so only the working directory check keeps it.
+            var relative = Path.Combine("LibrarySets", "Demo", "Resources");
+            Directory.CreateDirectory(relative);
+            try
+            {
+                Assert.AreEqual(relative, CommandLineOptions.ResolveInputPath(relative));
+            }
+            finally
+            {
+                Directory.Delete(Path.Combine(Directory.GetCurrentDirectory(), "LibrarySets"), recursive: true);
+            }
+        }
+
+        [TestMethod]
+        public void An_absolute_path_is_kept()
+        {
+            var absolute = Path.Combine(Path.GetTempPath(), "no-such-folder-" + Guid.NewGuid());
+
+            Assert.AreEqual(absolute, CommandLineOptions.ResolveInputPath(absolute));
         }
 
         [TestMethod]
@@ -40,6 +72,30 @@ namespace Measures.Demo.Tests
             var missing = Path.Combine("no", "such", "folder");
 
             Assert.AreEqual(missing, CommandLineOptions.ResolveInputPath(missing));
+        }
+
+        [TestMethod]
+        public void The_launch_profiles_use_repository_relative_paths()
+        {
+            var launchSettings = Path.Combine(RepositoryRoot, "src", "CLI", "Properties", "launchSettings.json");
+            using var json = JsonDocument.Parse(File.ReadAllText(launchSettings));
+
+            foreach (var profile in json.RootElement.GetProperty("profiles").EnumerateObject())
+            {
+                var args = profile.Value.GetProperty("commandLineArgs").GetString()!;
+                Assert.IsFalse(args.Contains("$("), $"Profile {profile.Name} uses an MSBuild macro: {args}");
+
+                var tokens = args.Split(' ', StringSplitOptions.RemoveEmptyEntries);
+                for (var i = 0; i + 1 < tokens.Length; i++)
+                {
+                    // The assembly (--a) exists only after a Debug build of Measures.Demo, so only the folders are checked.
+                    if (tokens[i] is not ("--d" or "--v" or "--r"))
+                        continue;
+
+                    var resolved = CommandLineOptions.ResolveInputPath(tokens[i + 1]);
+                    Assert.IsTrue(Directory.Exists(resolved), $"Profile {profile.Name}: {tokens[i]} {tokens[i + 1]} does not resolve.");
+                }
+            }
         }
     }
 }
