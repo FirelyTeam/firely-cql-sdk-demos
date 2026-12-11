@@ -26,22 +26,9 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<Content Include="Resources/*.*">
+		<Content Include="resources/*">
 			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
 		</Content>
-	</ItemGroup>
-
-	<ItemGroup>
-	  <Compile Remove="Resources\**" />
-	  <Content Remove="Resources\**" />
-	  <EmbeddedResource Remove="Resources\**" />
-	  <None Remove="Resources\**" />
-	</ItemGroup>
-
-	<ItemGroup>
-	  <Folder Include="CSharp\" />
-	  <Folder Include="Elm\" />
-	  <Folder Include="input\cql\" />
 	</ItemGroup>
 
 
@@ -50,9 +37,9 @@
 	<PropertyGroup>
 		<LibrarySet>Measures.Authoring</LibrarySet>
 		<CqlDirectory>$(MSBuildProjectDirectory)/input/cql</CqlDirectory>
-		<ElmDirectory>$(MSBuildProjectDirectory)/Elm</ElmDirectory>
-		<CSharpDirectory>$(MSBuildProjectDirectory)/CSharp</CSharpDirectory>
-		<ResourcesDirectory>$(MSBuildProjectDirectory)/Resources</ResourcesDirectory>
+		<ElmDirectory>$(MSBuildProjectDirectory)/elm</ElmDirectory>
+		<CSharpDirectory>$(MSBuildProjectDirectory)/csharp</CSharpDirectory>
+		<ResourcesDirectory>$(MSBuildProjectDirectory)/resources</ResourcesDirectory>
 	</PropertyGroup>
 
 

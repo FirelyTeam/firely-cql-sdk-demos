@@ -32,34 +32,19 @@
 	<Import Project="..\..\packaging-tooling.props" />
 
 	<PropertyGroup>
-		<LibrarySet>Demo</LibrarySet>
-		<LibrarySetRoot>$(CqlSolutionDir)LibrarySets/$(LibrarySet)</LibrarySetRoot>
-		<CqlDirectory>$(LibrarySetRoot)/Cql</CqlDirectory>
-		<ElmDirectory>$(LibrarySetRoot)/Elm</ElmDirectory>
-		<CSharpDirectory>$(MSBuildProjectDirectory)/CSharp</CSharpDirectory>
-		<ResourcesDirectory>$(LibrarySetRoot)/Resources</ResourcesDirectory>
+		<LibrarySet>Measures.Demo</LibrarySet>
+		<CqlDirectory>$(MSBuildProjectDirectory)/input/cql</CqlDirectory>
+		<ElmDirectory>$(MSBuildProjectDirectory)/elm</ElmDirectory>
+		<CSharpDirectory>$(MSBuildProjectDirectory)/csharp</CSharpDirectory>
 		<!--
-			ElmToolingEnabled: This must always be true on the build server,
-			so that resources (that are not checked in), can be build, in order
-			for the MeasureTest.BCSEHEDIS2022_Numerator_FromResource_Passed to run.
+			The resources are not checked in: build with ElmToolingEnabled=true to generate them.
+			The build server does, so that MeasuresTest.BCSEHEDIS2022_Numerator_FromResource_Passed can run.
 		-->
+		<ResourcesDirectory>$(MSBuildProjectDirectory)/resources</ResourcesDirectory>
 	</PropertyGroup>
 
 	<ItemGroup>
-		<Content Include="$(CqlDirectory)/*">
-			<Link>input/cql/%(Filename)%(Extension)</Link>
-		</Content>
-	</ItemGroup>
-
-	<ItemGroup>
-		<Content Include="$(ElmDirectory)/*">
-			<Link>Elm/%(Filename)%(Extension)</Link>
-		</Content>
-	</ItemGroup>
-
-	<ItemGroup>
-		<Content Include="$(ResourcesDirectory)/*">
-			<Link>Resources/%(Filename)%(Extension)</Link>
+		<Content Include="resources/*">
 			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
 		</Content>
 	</ItemGroup>

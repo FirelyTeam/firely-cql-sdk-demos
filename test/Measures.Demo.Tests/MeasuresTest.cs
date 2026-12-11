@@ -50,7 +50,7 @@ namespace Measures.Demo.Tests
         public void BCSEHEDIS2022_Numerator_FromResource_Passed()
         {
             var libraryIdentifier = CqlVersionedLibraryIdentifier.ParseFromIdentifierAndVersion("BCSEHEDISMY2022", "1.0.0");
-            var dir = LibrarySetsDirs.Demo.ResourcesDir;
+            var dir = DemoDirs.ResourcesDir;
             var loggerFactory = LoggerFactory.Create(lb => lb.AddConsole());
             using var librarySetInvoker = new InvocationToolkit(loggerFactory)
                                           .AddAssemblyBinariesFromFhirLibraryAndDependencies(
@@ -80,7 +80,7 @@ namespace Measures.Demo.Tests
         [TestMethod]
         public void BCSEHEDIS2022_Numerator_FromElm()
         {
-            var elmDir = LibrarySetsDirs.Demo.ElmDir;
+            var elmDir = DemoDirs.ElmDir;
             Assert.IsTrue(elmDir.Exists);
 
             var lib = "BCSEHEDISMY2022";

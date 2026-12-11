@@ -18,23 +18,23 @@ namespace Measures.Demo.Tests
     [TestClass]
     public class CommandLineOptionsTest
     {
-        private static string RepositoryRoot => LibrarySetsDirs.Demo.ResourcesDir.Parent!.Parent!.Parent!.FullName;
+        private static string RepositoryRoot => DemoDirs.ResourcesDir.Parent!.Parent!.Parent!.FullName;
 
         [TestMethod]
         public void A_repository_relative_folder_resolves_from_the_repository_root()
         {
-            var relative = Path.Combine("LibrarySets", "Demo", "Resources");
+            var relative = Path.Combine("src", "Measures.Demo", "resources");
             Assert.IsFalse(Directory.Exists(relative), "The test needs a working directory outside the repository root.");
 
             var resolved = CommandLineOptions.ResolveInputPath(relative);
 
-            Assert.AreEqual(LibrarySetsDirs.Demo.ResourcesDir.FullName, resolved);
+            Assert.AreEqual(DemoDirs.ResourcesDir.FullName, resolved);
         }
 
         [TestMethod]
         public void A_repository_relative_file_resolves_from_the_repository_root()
         {
-            var relative = Path.Combine("LibrarySets", "Demo", "Resources", "Library-AdultOutpatientEncountersFHIR4-2.2.000.json");
+            var relative = Path.Combine("src", "Measures.Demo", "resources", "Library-AdultOutpatientEncountersFHIR4-2.2.000.json");
             Assert.IsFalse(File.Exists(relative), "The test needs a working directory outside the repository root.");
 
             var resolved = CommandLineOptions.ResolveInputPath(relative);
@@ -46,8 +46,8 @@ namespace Measures.Demo.Tests
         public void A_path_that_exists_from_the_working_directory_is_kept()
         {
             // The same relative path exists under the repository root, so only the working directory check keeps it.
-            var relative = Path.Combine("LibrarySets", "Demo", "Resources");
-            Assert.IsFalse(Directory.Exists("LibrarySets"), "The test creates and deletes LibrarySets, so it needs a working directory without one.");
+            var relative = Path.Combine("src", "Measures.Demo", "resources");
+            Assert.IsFalse(Directory.Exists("src"), "The test creates and deletes src, so it needs a working directory without one.");
             Directory.CreateDirectory(relative);
             try
             {
@@ -55,7 +55,7 @@ namespace Measures.Demo.Tests
             }
             finally
             {
-                Directory.Delete(Path.Combine(Directory.GetCurrentDirectory(), "LibrarySets"), recursive: true);
+                Directory.Delete(Path.Combine(Directory.GetCurrentDirectory(), "src"), recursive: true);
             }
         }
 

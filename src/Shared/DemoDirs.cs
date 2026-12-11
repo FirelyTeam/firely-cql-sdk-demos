@@ -10,16 +10,16 @@ using Hl7.Cql.Runtime;
 
 namespace CoreTests;
 
-internal static class LibrarySetsDirs
+/// <summary>
+/// The folders of the Measures.Demo project: its inputs, and the ELM and FHIR resources generated from them.
+/// </summary>
+internal static class DemoDirs
 {
     private static DirectoryInfo SolutionDir { get; } = GetDir();
 
-    public static class Demo
-    {
-        public static DirectoryInfo ElmDir { get; } = GetDir("LibrarySets", "Demo", "Elm");
-        public static DirectoryInfo ResourcesDir { get; } = GetDir("LibrarySets", "Demo", "Resources");
-        public static DirectoryInfo InputDir { get; } = GetDir("src", "Measures.Demo", "input");
-    }
+    public static DirectoryInfo ElmDir { get; } = GetDir("src", "Measures.Demo", "elm");
+    public static DirectoryInfo ResourcesDir { get; } = GetDir("src", "Measures.Demo", "resources");
+    public static DirectoryInfo InputDir { get; } = GetDir("src", "Measures.Demo", "input");
 
     private static DirectoryInfo GetDir(params string[] subPaths)
     {

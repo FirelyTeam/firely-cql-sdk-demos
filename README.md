@@ -7,11 +7,10 @@ Demo projects for the [Firely CQL SDK](https://github.com/FirelyTeam/firely-cql-
 | Folder | What it is |
 |---|---|
 | `src/CLI` | A command-line runner: loads a measure's generated assembly, reads test patients and value sets, and prints or writes each definition's result. |
-| `src/Measures.Demo` | The demo measures (HEDIS and CMS samples), as checked-in generated C#. |
+| `src/Measures.Demo` | The demo measures (HEDIS and CMS samples): their CQL, the ELM and C# generated from it, and their test data and value sets. |
 | `src/Measures.Authoring` | A small set of example libraries for trying out CQL authoring. |
 | `src/Shared` | Small helpers the projects share. |
 | `test/Measures.Demo.Tests` | MSTest tests that evaluate a demo measure from its assembly and from its ELM, and check the CLI's JSON output. |
-| `LibrarySets/Demo` | The CQL and ELM the demo measures were generated from. |
 
 ## 2. Build and test
 
@@ -58,29 +57,33 @@ dotnet build src/Measures.Demo -p:CqlToolingEnabled=true -p:ElmToolingEnabled=tr
 
 Each regenerated `.g.cs` file carries the generator's version in its `GeneratedCode` attribute. When that line is the only change in a file, leave the file out of your commit.
 
-| Project | CQL | ELM | FHIR resources |
-|---|---|---|---|
-| `Measures.Demo` | `LibrarySets/Demo/Cql` | `LibrarySets/Demo/Elm` | `LibrarySets/Demo/Resources` |
-| `Measures.Authoring` | `src/Measures.Authoring/input/cql` | `src/Measures.Authoring/Elm` | `src/Measures.Authoring/Resources` |
+Both measure projects, `src/Measures.Demo` and `src/Measures.Authoring`, use the same lowercase folders:
 
-The FHIR resources are not checked in.
+| Folder | What it holds | Checked in |
+|---|---|---|
+| `input/cql` | The CQL. | Yes |
+| `input/tests` | Test patients, one folder per library. | Yes |
+| `input/vocabulary/valueset` | Value sets, one FHIR ValueSet resource per file. | Yes |
+| `elm` | ELM, generated from the CQL. | Yes |
+| `csharp` | C#, generated from the ELM. | Yes |
+| `resources` | FHIR Library resources, generated from the ELM. | No: they embed the compiled C#, which is not deterministic. |
 
 ## 5. Add a measure
 
-1. Put the measure's CQL, and the CQL of any library it includes that is not there yet, in the project's CQL folder (table above). `Measures.Authoring` is the place to try out new CQL.
+1. Put the measure's CQL, and the CQL of any library it includes that is not there yet, in the project's `input/cql` folder. `Measures.Authoring` is the place to try out new CQL.
 2. Build the project with both switches, as in section 4. The ELM, the C# and the FHIR resources appear in the project's folders.
-3. Add test data under the project's `input/tests` folder, and value sets under `input/vocabulary/ValueSet` (`input/vocabulary/valueset` in `Measures.Authoring`).
+3. Add test data under the project's `input/tests` folder, and value sets under `input/vocabulary/valueset`.
 4. Add a launch profile with `--l <library>-<version>` to the project's `Properties/launchSettings.json`, and run it as in section 3.
 
 ## 6. Update value sets from VSAC
 
-Each measure project keeps its value sets in `input/vocabulary/ValueSet` (`input/vocabulary/valueset` in `Measures.Authoring`), one FHIR ValueSet resource per file, expansion included. The SDK accepts only complete expansions. [tools/Vsac/vsac_expand.py](tools/Vsac/vsac_expand.py) refreshes a file's expansion from the [VSAC FHIR terminology service](https://www.nlm.nih.gov/vsac/support/usingvsac/vsacfhirapi.html).
+Each measure project keeps its value sets in `input/vocabulary/valueset`, one FHIR ValueSet resource per file, expansion included. The SDK accepts only complete expansions. [tools/Vsac/vsac_expand.py](tools/Vsac/vsac_expand.py) refreshes a file's expansion from the [VSAC FHIR terminology service](https://www.nlm.nih.gov/vsac/support/usingvsac/vsacfhirapi.html).
 
 1. **Get a UMLS API key.** Sign in at [uts.nlm.nih.gov](https://uts.nlm.nih.gov), which needs a UMLS license, and choose "Generate new API Key" under My Profile. The key is personal: keep it in the `UMLS_API_KEY` environment variable, never in a file in this repository.
 2. **Run the script on the file, with a VSAC release:**
 
    ```sh
-   python tools/Vsac/vsac_expand.py src/Measures.Demo/input/vocabulary/ValueSet/<oid>.json ecqm-update-2025-05-08
+   python tools/Vsac/vsac_expand.py src/Measures.Demo/input/vocabulary/valueset/<oid>.json ecqm-update-2025-05-08
    ```
 
    The script keeps the file's `ValueSet.version`, so the definition stays the one the measures were written against. It fetches every page of the expansion and writes the file only if it got all the concepts. It records the release as a `manifest` parameter in `expansion.parameter`, so anyone can fetch the same expansion again.
