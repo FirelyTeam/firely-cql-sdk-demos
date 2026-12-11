@@ -30,15 +30,16 @@ dotnet build firely-cql-sdk-demos.slnx -p:CqlSdkVersion=2.19.0
 
 ## 3. Run a measure
 
-The runners find their input relative to their own project folder, so start them from their output folder:
+The runners find their input relative to their own project folder, which they locate from their executable, so they run from any working directory, for example the repository root:
 
 ```sh
 dotnet build src/Measures.Demo
-cd src/Measures.Demo/bin/Debug/net10.0
-dotnet Measures.Demo.dll --l AdultOutpatientEncountersFHIR4-2.2.000
+dotnet src/Measures.Demo/bin/Debug/net10.0/Measures.Demo.dll --l AdultOutpatientEncountersFHIR4-2.2.000
 ```
 
 `Properties/launchSettings.json` in each runner project lists the measures it is set up for; in Visual Studio or Rider, pick one as the launch profile.
+
+The CLI's launch profiles give their paths relative to the repository root: the CLI resolves a relative path that does not exist from the current directory against the folder holding `firely-cql-sdk-demos.slnx`, so the profiles work whichever folder the debugger starts in. The `AdultOE_FromProject` profile loads `src/Measures.Demo/bin/Debug/net10.0/Measures.Demo.dll`, so it needs a Debug build of `Measures.Demo`.
 
 ## 4. Regenerate ELM, C# and FHIR resources
 
@@ -60,7 +61,7 @@ Each regenerated `.g.cs` file carries the generator's version in its `GeneratedC
 | Project | CQL | ELM | FHIR resources |
 |---|---|---|---|
 | `Measures.Demo` | `LibrarySets/Demo/Cql` | `LibrarySets/Demo/Elm` | `LibrarySets/Demo/Resources` |
-| `Measures.Authoring` | `src/Measures.Authoring/Input/cql` | `src/Measures.Authoring/Elm` | `src/Measures.Authoring/Resources` |
+| `Measures.Authoring` | `src/Measures.Authoring/input/cql` | `src/Measures.Authoring/Elm` | `src/Measures.Authoring/Resources` |
 
 The FHIR resources are not checked in.
 
@@ -68,12 +69,12 @@ The FHIR resources are not checked in.
 
 1. Put the measure's CQL, and the CQL of any library it includes that is not there yet, in the project's CQL folder (table above). `Measures.Authoring` is the place to try out new CQL.
 2. Build the project with both switches, as in section 4. The ELM, the C# and the FHIR resources appear in the project's folders.
-3. Add test data under the project's `input/tests` folder (`Input/tests` in `Measures.Authoring`), and value sets under `input/vocabulary/ValueSet`.
+3. Add test data under the project's `input/tests` folder, and value sets under `input/vocabulary/ValueSet` (`input/vocabulary/valueset` in `Measures.Authoring`).
 4. Add a launch profile with `--l <library>-<version>` to the project's `Properties/launchSettings.json`, and run it as in section 3.
 
 ## 6. Update value sets from VSAC
 
-Each measure project keeps its value sets in `input/vocabulary/ValueSet`, one FHIR ValueSet resource per file, expansion included. The SDK accepts only complete expansions. [tools/Vsac/vsac_expand.py](tools/Vsac/vsac_expand.py) refreshes a file's expansion from the [VSAC FHIR terminology service](https://www.nlm.nih.gov/vsac/support/usingvsac/vsacfhirapi.html).
+Each measure project keeps its value sets in `input/vocabulary/ValueSet` (`input/vocabulary/valueset` in `Measures.Authoring`), one FHIR ValueSet resource per file, expansion included. The SDK accepts only complete expansions. [tools/Vsac/vsac_expand.py](tools/Vsac/vsac_expand.py) refreshes a file's expansion from the [VSAC FHIR terminology service](https://www.nlm.nih.gov/vsac/support/usingvsac/vsacfhirapi.html).
 
 1. **Get a UMLS API key.** Sign in at [uts.nlm.nih.gov](https://uts.nlm.nih.gov), which needs a UMLS license, and choose "Generate new API Key" under My Profile. The key is personal: keep it in the `UMLS_API_KEY` environment variable, never in a file in this repository.
 2. **Run the script on the file, with a VSAC release:**

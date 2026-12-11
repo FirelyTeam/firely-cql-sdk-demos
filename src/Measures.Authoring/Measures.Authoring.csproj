@@ -4,7 +4,7 @@
 	<PropertyGroup>
 		<OutputType>Exe</OutputType>
 		<Configurations>Debug;Release</Configurations>
-		<TestResultsDirectory>$(MSBuildProjectDirectory)/Input/tests/results</TestResultsDirectory>
+		<TestResultsDirectory>$(MSBuildProjectDirectory)/input/tests/results</TestResultsDirectory>
 	</PropertyGroup>
 
 	<ItemGroup>
@@ -19,10 +19,10 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<Content Include="Input/**">
+		<Content Include="input/**">
 			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
 		</Content>
-		<Content Remove="Input/tests/results" />
+		<Content Remove="input/tests/results" />
 	</ItemGroup>
 
 	<ItemGroup>
@@ -41,7 +41,7 @@
 	<ItemGroup>
 	  <Folder Include="CSharp\" />
 	  <Folder Include="Elm\" />
-	  <Folder Include="Input\cql\" />
+	  <Folder Include="input\cql\" />
 	</ItemGroup>
 
 
@@ -49,7 +49,7 @@
 
 	<PropertyGroup>
 		<LibrarySet>Measures.Authoring</LibrarySet>
-		<CqlDirectory>$(MSBuildProjectDirectory)/Input/cql</CqlDirectory>
+		<CqlDirectory>$(MSBuildProjectDirectory)/input/cql</CqlDirectory>
 		<ElmDirectory>$(MSBuildProjectDirectory)/Elm</ElmDirectory>
 		<CSharpDirectory>$(MSBuildProjectDirectory)/CSharp</CSharpDirectory>
 		<ResourcesDirectory>$(MSBuildProjectDirectory)/Resources</ResourcesDirectory>
