@@ -30,7 +30,7 @@ dotnet build firely-cql-sdk-demos.slnx -p:CqlSdkVersion=2.19.0
 
 ## 3. Run a measure
 
-The runners find their input relative to their own project folder, so start them from their output folder:
+The runners find their input relative to their own project folder, which they locate from their executable, so they run from any working directory:
 
 ```sh
 dotnet build src/Measures.Demo
@@ -62,7 +62,7 @@ Each regenerated `.g.cs` file carries the generator's version in its `GeneratedC
 | Project | CQL | ELM | FHIR resources |
 |---|---|---|---|
 | `Measures.Demo` | `LibrarySets/Demo/Cql` | `LibrarySets/Demo/Elm` | `LibrarySets/Demo/Resources` |
-| `Measures.Authoring` | `src/Measures.Authoring/Input/cql` | `src/Measures.Authoring/Elm` | `src/Measures.Authoring/Resources` |
+| `Measures.Authoring` | `src/Measures.Authoring/input/cql` | `src/Measures.Authoring/Elm` | `src/Measures.Authoring/Resources` |
 
 The FHIR resources are not checked in.
 

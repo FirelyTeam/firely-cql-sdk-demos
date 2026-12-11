@@ -47,6 +47,7 @@ namespace Measures.Demo.Tests
         {
             // The same relative path exists under the repository root, so only the working directory check keeps it.
             var relative = Path.Combine("LibrarySets", "Demo", "Resources");
+            Assert.IsFalse(Directory.Exists("LibrarySets"), "The test creates and deletes LibrarySets, so it needs a working directory without one.");
             Directory.CreateDirectory(relative);
             try
             {
@@ -72,6 +73,28 @@ namespace Measures.Demo.Tests
             var missing = Path.Combine("no", "such", "folder");
 
             Assert.AreEqual(missing, CommandLineOptions.ResolveInputPath(missing));
+        }
+
+        [TestMethod]
+        [DataRow("Measures.Demo")]
+        [DataRow("Measures.Authoring")]
+        public void The_runner_launch_profiles_name_libraries_with_test_data(string project)
+        {
+            var projectDir = Path.Combine(RepositoryRoot, "src", project);
+            using var json = JsonDocument.Parse(File.ReadAllText(Path.Combine(projectDir, "Properties", "launchSettings.json")));
+
+            foreach (var profile in json.RootElement.GetProperty("profiles").EnumerateObject())
+            {
+                var args = profile.Value.GetProperty("commandLineArgs").GetString()!;
+                var tokens = args.Split(' ', StringSplitOptions.RemoveEmptyEntries);
+                var library = tokens[Array.IndexOf(tokens, "--l") + 1];
+                var libraryName = library[..library.LastIndexOf('-')];
+
+                // The runners read test data from input/tests/<library name>.
+                Assert.IsTrue(
+                    Directory.Exists(Path.Combine(projectDir, "input", "tests", libraryName)),
+                    $"Profile {profile.Name} of {project}: no test data for '{library}'.");
+            }
         }
 
         [TestMethod]

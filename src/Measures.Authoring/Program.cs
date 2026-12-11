@@ -14,14 +14,14 @@ internal class Program
 {
     static void Main(string[] args)
     {
-        var projectDirectory = new DirectoryInfo(Directory.GetCurrentDirectory()).FindParentDirectoryContaining("*.csproj")
+        var projectDirectory = new DirectoryInfo(AppContext.BaseDirectory).FindParentDirectoryContaining("*.csproj")
         ?? throw new DirectoryNotFoundException("Cannot find the parent directory containing the project file.");
 
         string[] newArgs = {
             "--a", $"{Assembly.GetExecutingAssembly().Location}",
              //"--r", $"{Path.Combine(projectDirectory.FullName,"Resources")}",
             "--d", $"{Path.Combine(projectDirectory.FullName,"input","tests")}",
-            "--v", $"{Path.Combine(projectDirectory.FullName,"input","vocabulary","ValueSet")}",
+            "--v", $"{Path.Combine(projectDirectory.FullName,"input","vocabulary","valueset")}",
             "--o", $"{Path.Combine(projectDirectory.FullName,"input","tests","results")}",
             "--t", "Text",
         };

@@ -13,11 +13,11 @@ internal class Program
 {
     static void Main(string[] args)
     {
-        var projectDirectory = new DirectoryInfo(Directory.GetCurrentDirectory()).FindParentDirectoryContaining("*.csproj")
+        var projectDirectory = new DirectoryInfo(AppContext.BaseDirectory).FindParentDirectoryContaining("*.csproj")
         ?? throw new DirectoryNotFoundException("Cannot find the parent directory containing the project file.");
 
         var solutionDirectory =
-        new DirectoryInfo(Directory.GetCurrentDirectory())
+        new DirectoryInfo(AppContext.BaseDirectory)
             .FindParentDirectoryContaining("*.slnx")
         ?? throw new DirectoryNotFoundException("Cannot find the parent directory containing the solution file.");
 
