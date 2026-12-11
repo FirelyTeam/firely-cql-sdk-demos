@@ -2,11 +2,11 @@
   "profiles": {
     "AdultOE_FromResources": {
       "commandName": "Project",
-      "commandLineArgs": "--l AdultOutpatientEncountersFHIR4-2.2.000 --d src/Measures.Demo/input/tests --v src/Measures.Demo/input/vocabulary/ValueSet --r LibrarySets/Demo/Resources"
+      "commandLineArgs": "--l AdultOutpatientEncountersFHIR4-2.2.000 --d src/Measures.Demo/input/tests --v src/Measures.Demo/input/vocabulary/valueset --r src/Measures.Demo/resources"
     },
     "AdultOE_FromProject": {
       "commandName": "Project",
-      "commandLineArgs": "--l AdultOutpatientEncountersFHIR4-2.2.000 --d src/Measures.Demo/input/tests --v src/Measures.Demo/input/vocabulary/ValueSet --a src/Measures.Demo/bin/Debug/net10.0/Measures.Demo.dll"
+      "commandLineArgs": "--l AdultOutpatientEncountersFHIR4-2.2.000 --d src/Measures.Demo/input/tests --v src/Measures.Demo/input/vocabulary/valueset --a src/Measures.Demo/bin/Debug/net10.0/Measures.Demo.dll"
     }
   }
 }

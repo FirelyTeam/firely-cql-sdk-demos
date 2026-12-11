@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Include="..\..\src\Shared\LibrarySetsDirs.cs" Link="LibrarySetsDirs.cs" />
+    <Compile Include="..\..\src\Shared\DemoDirs.cs" Link="DemoDirs.cs" />
   </ItemGroup>
 
   <ItemGroup>

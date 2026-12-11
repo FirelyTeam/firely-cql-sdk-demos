@@ -23,11 +23,11 @@ namespace Measures.Demo.Tests
         [TestMethod]
         public void Tuples_are_written_with_their_cql_element_names()
         {
-            var input = LibrarySetsDirs.Demo.InputDir.FullName;
+            var input = DemoDirs.InputDir.FullName;
             var patientDir = Path.Combine(input, "tests", "ColorectalCancerScreeningsFHIR", "test");
             var bundle = ResourceHelper.LoadBundle(Path.Combine(patientDir, "test.json"));
             var parameters = ResourceHelper.LoadInputParameters(Path.Combine(patientDir, "InputParameters.json"));
-            var valueSets = ResourceHelper.LoadValueSets(new DirectoryInfo(Path.Combine(input, "vocabulary", "ValueSet")));
+            var valueSets = ResourceHelper.LoadValueSets(new DirectoryInfo(Path.Combine(input, "vocabulary", "valueset")));
             var context = FhirCqlContext.ForBundle(bundle, parameters, valueSets);
 
             var tuples = ColorectalCancerScreeningsFHIR_0_0_003.Instance

@@ -52,7 +52,7 @@
 	        BeforeTargets="PreBuildEvent">
 
 		<PropertyGroup>
-			<CSharpDirectory>$(MSBuildProjectDirectory)/CSharp</CSharpDirectory>
+			<CSharpDirectory Condition="'$(CSharpDirectory)'==''">$(MSBuildProjectDirectory)/csharp</CSharpDirectory>
 
 			<!-- Comment out these if you don't need them -->
 			<CanonicalRootUrl>https://fire.ly/fhir/</CanonicalRootUrl>
@@ -81,7 +81,7 @@
 
 		<ItemGroup>
 			<!-- Keep relative path else complains about duplicates in msbuild meta tracking-->
-			<CSharpFiles Include="CSharp/**/*.cs" />
+			<CSharpFiles Include="csharp/**/*.cs" />
 			<ResourceFiles Include="$(ResourcesDirectory)/*.json" />
 		</ItemGroup>
 
@@ -94,7 +94,7 @@
 
 		<ItemGroup>
 			<!-- Keep relative path else complains about duplicates-->
-			<CSharpFiles Include="CSharp/**/*.cs" />
+			<CSharpFiles Include="csharp/**/*.cs" />
 			<Compile Include="@(CSharpFiles)" Exclude="@(Compile)" KeepDuplicates="false" />
 		</ItemGroup>
 
@@ -112,7 +112,7 @@
 	</Target>
 
 	<ItemGroup>
-		<CSharpFiles Include="CSharp/**/*.cs" />
+		<CSharpFiles Include="csharp/**/*.cs" />
 	</ItemGroup>
 
 	<Target Name="Delete CSharp"

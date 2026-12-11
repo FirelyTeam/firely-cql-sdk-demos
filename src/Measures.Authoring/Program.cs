@@ -19,7 +19,7 @@ internal class Program
 
         string[] newArgs = {
             "--a", $"{Assembly.GetExecutingAssembly().Location}",
-             //"--r", $"{Path.Combine(projectDirectory.FullName,"Resources")}",
+             //"--r", $"{Path.Combine(projectDirectory.FullName,"resources")}",
             "--d", $"{Path.Combine(projectDirectory.FullName,"input","tests")}",
             "--v", $"{Path.Combine(projectDirectory.FullName,"input","vocabulary","valueset")}",
             "--o", $"{Path.Combine(projectDirectory.FullName,"input","tests","results")}",

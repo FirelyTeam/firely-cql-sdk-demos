@@ -35,7 +35,7 @@ jobs:
 
       - name: Generate the demo's FHIR Library resources
         # Runs Hl7.Cql.Packager (installed from NuGet at the same SDK version) over the demo ELM;
-        # Measures.Demo.Tests reads the resources it writes to LibrarySets/Demo/Resources.
+        # Measures.Demo.Tests reads the resources it writes to src/Measures.Demo/resources.
         run: dotnet build src/Measures.Demo/Measures.Demo.csproj -c Release -p:ElmToolingEnabled=true ${{ steps.sdk.outputs.args }}
 
       - name: Build
