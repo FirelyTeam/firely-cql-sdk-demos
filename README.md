@@ -101,7 +101,7 @@ A file without a `manifest` parameter was expanded before this script existed, a
 ## 8. Known limitations
 
 - **`BCSEHEDISMY2022` has no NCQA value sets.** It and the NCQA libraries it includes refer to 35 value sets under `https://www.ncqa.org/fhir/valueset/`, which NCQA licenses and the inputs do not hold, so the measure stops at the first one it evaluates. The other demo measures run.
-- **Two `Measures.Authoring` libraries do not regenerate.** With SDK 2.19.0, `QICoreCommon` (and `DocumentationofCurrentMedicationsFHIR`, which includes it) fail to compile, because two of its `isCommunity` overloads differ only by QI-Core profile ([firely-cql-sdk#1889](https://github.com/FirelyTeam/firely-cql-sdk/issues/1889)). Their checked-in C# comes from an earlier SDK; restore it after regenerating.
+- **Two `Measures.Authoring` libraries do not regenerate.** Since SDK 2.19.0, `QICoreCommon` (and `DocumentationofCurrentMedicationsFHIR`, which includes it) fail to compile, because two of its `isCommunity` overloads differ only by QI-Core profile ([firely-cql-sdk#1889](https://github.com/FirelyTeam/firely-cql-sdk/issues/1889)). Their checked-in C# comes from an earlier SDK; restore it after regenerating.
 
 ## 9. License
 
